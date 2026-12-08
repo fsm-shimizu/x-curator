@@ -72,7 +72,7 @@ class Server(ThreadingHTTPServer):
     daemon_threads = True
 
     def __init__(self, data_dir, static_dir, test_token, now, idle_timeout, port, token=None, remote=None, send_ctx=None,
-                 spawn_add_url=False, host="127.0.0.1", app_url=None, feed_fetcher=None):
+                 spawn_add_url=False, host="127.0.0.1", app_url=None, feed_fetcher=None, reusable_token=False):
         super().__init__((host, port), Handler)
         # URL の追加の下書きを作る別のプロセスを起こす口。本物を起こすのは __main__ の serve が spawn_add_url=True を渡したときだけ。
         # それ以外（試験）は起こさず、候補の id を記録するだけ（試験が本物の取得と LLM を呼ばないように）
@@ -80,6 +80,7 @@ class Server(ThreadingHTTPServer):
         self.spawn = self._spawn_add_url if spawn_add_url else self.spawned.append
         self.feed_fetcher = feed_fetcher
         self.app_url = (app_url or "").strip().rstrip("/") or None
+        self.reusable_token = bool(reusable_token)
         # 段階 3 の Buffer の呼び出し口（call_buffer・key_path・notifier）。__main__ が本物を、試験が偽物を詰める。
         # 無ければキーの無い口になり、Buffer に触る操作は「読めない」で断る（止める印は書ける）
         self.send_ctx = send_ctx or {"call_buffer": None, "key_path": Path(data_dir) / ".no-buffer-key", "notifier": lambda t: None}
@@ -120,14 +121,16 @@ class Server(ThreadingHTTPServer):
 
 
 def make_server(data_dir, *, static_dir=STATIC_DIR, test_token=None, now=None, idle_timeout=1800, port=0, token=None,
-                remote=None, send_ctx=None, spawn_add_url=False, host="127.0.0.1", app_url=None, feed_fetcher=None) -> Server:
+                remote=None, send_ctx=None, spawn_add_url=False, host="127.0.0.1", app_url=None, feed_fetcher=None,
+                reusable_token=False) -> Server:
     if test_token and Path(data_dir).resolve().is_relative_to((store.PROD_ROOT / "data").resolve()):
         raise SystemExit("--test は実行用の記録を開かない")
     if remote is not None and not (isinstance(remote.get("host"), str) and remote["host"].endswith(".ts.net")
                                    and isinstance(remote.get("login"), str) and remote["login"]):
         raise ValueError("remote は host（*.ts.net）と login が要る")
     return Server(data_dir, static_dir, test_token, now, idle_timeout, port, token, remote, send_ctx,
-                  spawn_add_url and not test_token, host=host, app_url=app_url, feed_fetcher=feed_fetcher)
+                  spawn_add_url and not test_token, host=host, app_url=app_url, feed_fetcher=feed_fetcher,
+                  reusable_token=reusable_token)
 
 
 def _banner(conn, day: str) -> dict:
@@ -275,8 +278,9 @@ class Handler(BaseHTTPRequestHandler):
             if self._via_remote():
                 return self._send(403, "forbidden")
             with s.lock:
-                ok = not s.k_used and _same(q["k"][0], s.token)
-                s.k_used = s.k_used or ok
+                ok = (s.reusable_token or not s.k_used) and _same(q["k"][0], s.token)
+                if not s.reusable_token:
+                    s.k_used = s.k_used or ok
             if not ok:
                 return self._send(403, "forbidden")
             return self._send(302, "", extra={"Location": "/",

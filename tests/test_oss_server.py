@@ -102,6 +102,24 @@ class OssServerApiTest(unittest.TestCase):
         self.assertEqual(st, 200)
         self.assertEqual(day["profile"], {"name": "OSS User", "handle": "@oss_user"})
 
+    def test_reusable_token_allows_multiple_device_logins(self):
+        srv = server.make_server(self.data, token="admin-tok-123", now=datetime(2026, 12, 8, 9, 0, tzinfo=JST),
+                                 idle_timeout=0, port=0, reusable_token=True)
+        port = srv.server_address[1]
+        th = threading.Thread(target=srv.serve_forever, daemon=True)
+        th.start()
+        try:
+            for _ in range(3):
+                c = http.client.HTTPConnection("127.0.0.1", port, timeout=5)
+                c.request("GET", "/?k=admin-tok-123", headers={"Host": f"127.0.0.1:{port}"})
+                r = c.getresponse()
+                r.read()
+                c.close()
+                self.assertEqual(r.status, 302)
+        finally:
+            srv.shutdown()
+            srv.server_close()
+
 
 if __name__ == "__main__":
     unittest.main()

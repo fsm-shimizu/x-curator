@@ -84,7 +84,9 @@ def _data_dir(arg: str | None) -> Path:
         return Path(arg)
     if os.environ.get("X_CURATOR_DATA_DIR"):
         return Path(os.environ["X_CURATOR_DATA_DIR"])
-    return ROOT / "data"
+    if os.environ.get("X_CURATOR_PROD") == "1":
+        return ROOT / "data"
+    return Path.cwd() / "data"
 
 
 # 段階 3 の Buffer の口。送り先は buffer.ENDPOINT に固定し、命令・環境変数・設定ファイルに差し替えの口を作らない
@@ -301,6 +303,7 @@ def cmd_serve(a) -> int:
         remote = json.loads((data / "remote.json").read_text(encoding="utf-8"))
     send_ctx = None if a.test else {"call_buffer": call_buffer, "key_path": KEY_PATH, "notifier": notify}
     app_url = os.environ.get("X_CURATOR_APP_URL", "").strip() or None
+    persistent = bool(remote or a.scheduler or a.host != "127.0.0.1")
     srv = server.make_server(
         data,
         test_token=token if a.test else None,
@@ -308,11 +311,12 @@ def cmd_serve(a) -> int:
         port=a.port,
         token=None if a.test else token,
         remote=remote,
-        idle_timeout=0 if (remote or a.scheduler or a.host != "127.0.0.1") else 1800,
+        idle_timeout=0 if persistent else 1800,
         send_ctx=send_ctx,
         spawn_add_url=not a.test,
         host=a.host,
         app_url=app_url,
+        reusable_token=persistent and not remote,
     )
     sched = None
     if a.scheduler and not a.test:
