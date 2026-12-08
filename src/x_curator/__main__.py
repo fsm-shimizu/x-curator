@@ -397,7 +397,33 @@ def cmd_harness(a) -> int:
         conn.close()
 
 
+def _load_env_file(path: Path) -> None:
+    """権限 600 の .env ファイルを読み込み、未設定の環境変数だけ補う（launchd 常駐用）。"""
+    import stat
+    if not path.is_file():
+        return
+    st = path.stat()
+    if stat.S_IMODE(st.st_mode) != 0o600:
+        raise SystemExit(f"環境変数ファイルの権限を 600 にしてください: {path}")
+    for raw_line in path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        k = k.strip()
+        v = v.strip()
+        if len(v) >= 2 and v[0] == v[-1] and v[0] in ("'", '"'):
+            v = v[1:-1]
+        if k and k not in os.environ:
+            os.environ[k] = v
+
+
 def main(argv=None) -> int:
+    env_file = os.environ.get("X_CURATOR_ENV_FILE")
+    if env_file:
+        _load_env_file(Path(env_file))
+    elif os.environ.get("X_CURATOR_PROD") == "1":
+        _load_env_file(Path.home() / ".config/x-curator/prod.env")
     ap = argparse.ArgumentParser(prog="x-curator")
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run")
