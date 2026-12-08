@@ -12,11 +12,11 @@ AI-assisted X (Twitter) curation & publishing tool with a mobile-first PWA (styl
 
 ## Quick Start
 
-Choose either **Route A (Local Mac / PC + Cloudflare Tunnel + Subscription CLI)** or **Route B (Docker / PaaS + LLM API)**.
+Choose either **Route A (Local Mac / PC + Tailscale Serve + Subscription CLI)** or **Route B (Any Cloud / VPS / PaaS / Docker + LLM API)**.
 
-### Route A: Local Mac / PC + Cloudflare Tunnel (Zero VPS / Zero API Cost)
+### Route A: Local Mac / PC + Tailscale Serve (Recommended for Subscription Users)
 
-Run `x-curator` on your own Mac / Linux PC using your Claude Code (`claude -p`) or Grok (`grok`) subscription, and expose it over HTTPS to your iPhone with Cloudflare Tunnel (`cloudflared`):
+Run `x-curator` on your Mac / Linux PC using your Claude Code (`claude -p`) or Grok (`grok`) subscription. Tailscale Serve gives you a private, permanent `https://<machine>.<tailnet>.ts.net` URL with no custom domain and no public internet exposure:
 
 ```bash
 git clone https://github.com/fsm-shimizu/x-curator.git && cd x-curator
@@ -27,32 +27,37 @@ claude login
 
 # 2. Configure environment
 cp .env.example .env && chmod 600 .env
-# Edit .env: set X_CURATOR_LLM_PROVIDER=claude-cli and BUFFER_API_KEY=...
+# Edit .env:
+#   X_CURATOR_LLM_PROVIDER=claude-cli
+#   X_CURATOR_APP_URL=https://<your-machine>.<your-tailnet>.ts.net
+#   BUFFER_API_KEY=...
 
 # 3. Start web UI + built-in scheduler
 set -a && source .env && set +a
-PYTHONPATH=src python3 -m x_curator serve --host 0.0.0.0 --port 8781 --scheduler
+PYTHONPATH=src python3 -m x_curator serve --host 127.0.0.1 --port 8781 --scheduler
 ```
 
-In a second terminal, expose HTTPS to your iPhone (free):
+Expose privately over HTTPS with Tailscale Serve:
 
 ```bash
-# Quick test URL (temporary)
-cloudflared tunnel --url http://127.0.0.1:8781
-
-# Or permanent custom domain via Cloudflare Zero Trust Named Tunnel
-cloudflared tunnel run --token <YOUR_TUNNEL_TOKEN>
+tailscale serve --bg 8781
 ```
 
-Set `X_CURATOR_APP_URL` in `.env` to your `https://...` URL, restart `x-curator`, then open `https://<your-url>/?k=$(cat data/admin.token)` in iPhone Safari and tap **Share → Add to Home Screen** to enable Web Push notifications.
+Open `https://<your-machine>.<your-tailnet>.ts.net/?k=$(cat data/admin.token)` in iPhone Safari and tap **Share → Add to Home Screen** to enable Web Push notifications.
 
-### Route B: Docker / PaaS + LLM API (24/7 Cloud Hosting, BYOK)
+### Route B: Any Cloud Server / PaaS / Docker + LLM API (24/7 Cloud Hosting, BYOK)
 
-Deploy a single lightweight container on any VPS, Fly.io, or Railway with your own API key (`anthropic`, `xai`, or `openai`):
+Because `x-curator` is standard Python 3.11+ with SQLite and `cryptography` only, you can deploy it anywhere Python or Docker runs (VPS, Fly.io, Railway, Render, etc.) using your own API key (`anthropic`, `xai`, or `openai` compatible):
 
 ```bash
 cp .env.example .env
 # Edit .env: set X_CURATOR_LLM_PROVIDER=anthropic and ANTHROPIC_API_KEY=...
+
+# Run directly with Python:
+set -a && source .env && set +a
+PYTHONPATH=src python3 -m x_curator serve --host 0.0.0.0 --port 8781 --scheduler
+
+# Or with Docker:
 docker compose up -d
 ```
 
