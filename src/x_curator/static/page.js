@@ -742,7 +742,7 @@
     };
     const actionItem = (label, fn) => {
       const li = el("li", "menu-action"); li.setAttribute("role", "none");
-      const act = el("button", "ds-btn-primary menu-add-btn", label); act.type = "button"; act.setAttribute("role", "menuitem");
+      const act = el("button", "ds-btn ds-btn-primary menu-add-btn", label); act.type = "button"; act.setAttribute("role", "menuitem");
       act.addEventListener("click", () => { close(); fn(); });
       li.append(act); return li;
     };

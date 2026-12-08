@@ -233,12 +233,21 @@ body{font-family:var(--ds-font-sans);font-size:var(--ds-fs-body);line-height:var
 .side-top .tl-head{justify-content:flex-start}
 .tl-head .tl-meta{margin-left:auto}
 .menu-wrap{position:relative;flex:none;align-self:center}
-.menu-pop{right:0;left:auto;min-width:200px;width:max-content}
-.menu-pop li.menu-action{padding:var(--ds-sp-2) var(--ds-sp-2) var(--ds-sp-3);margin-bottom:var(--ds-sp-1);border-bottom:1px solid var(--ds-border);cursor:default}
+.menu-pop{right:0;left:auto;min-width:210px;width:max-content}
+.menu-pop li.menu-action{padding:4px 4px 8px;margin-bottom:4px;border-bottom:1px solid var(--ds-border);cursor:default}
 .menu-pop li.menu-action:hover{background:transparent}
-.menu-add-btn{width:100%;justify-content:center}
+.menu-add-btn{width:100%;justify-content:center;height:34px;font-size:13px}
 .menu-pop li[role="menuitem"]{display:flex;align-items:center;justify-content:space-between;gap:var(--ds-sp-3)}
-.menu-badge{font-size:var(--ds-fs-meta);color:var(--ds-accent);font-weight:600}
+.menu-badge{font-size:11px;padding:1px 6px;border-radius:var(--ds-r-full);background:var(--ds-fill);color:var(--ds-text);font-weight:600}
+.sources-list{max-height:320px;overflow-y:auto;margin:var(--ds-sp-3) 0}
+.ds-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.source-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px;border:1px solid var(--ds-border);border-radius:var(--ds-r-md);background:var(--ds-surface-sunken)}
+.source-meta{min-width:0;flex:1}
+.source-url{font-size:12px;color:var(--ds-text-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.source-status{font-size:12px;color:var(--ds-text-secondary);margin-top:2px}
+.profile-form{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.harness-body{display:flex;flex-direction:column;gap:12px;margin-top:8px;max-height:60vh;overflow-y:auto}
+.harness-eval,.harness-card{padding:12px;border:1px solid var(--ds-border);border-radius:var(--ds-r-md);background:var(--ds-surface-sunken);display:flex;flex-direction:column;gap:6px;font-size:13px}
 .add-dlg .add-row{margin-bottom:var(--ds-sp-3)}
 .add-dlg{width:min(480px,calc(100vw - 2 * var(--ds-sp-4)))}
 

@@ -1,34 +1,125 @@
-/* fsm-client の部品のつなぎの写し（/Users/yshimizu/Desktop/fsm/TOOLS/fsm-client/ui/ds-theme.css、fsm-client fa0d6c965d）。手で直さない。 */
-/* 共通のデザインシステム（TOOLS/design-system 0.4.2。写しは ui/vendor/ds-work.css）の部品を、fsm-client の値で描くための差し替え（T001）。
-   部品は --ds-* の名前だけを読む。色・書体・線・角丸・影は fsm-kernel の ui/tokens.css（--cmt-*）、文字の大きさは ui/type.css（--fc-fs-*）を正本とし、ここで名前をつなぐ。
-   scripts/build.ts が ds-work.css の直後・ui/app.css の前につなぐ。値の層なので ds-check は数えない（DESIGN/rules.contract.json の notInScope）。
-   ここに無い --ds-* の名前（accent-text・card-border・r-card・chip-h・badge-h など）は業務のテーマの値のまま使う。 */
+/* x-curator Theme — shadcn/ui Zinc component polish */
 :root{
-  /* 色 */
-  --ds-text:var(--cmt-text); --ds-text-secondary:var(--cmt-text-secondary); --ds-text-muted:var(--cmt-text-muted); --ds-text-inverse:var(--cmt-text-inverse);
-  --ds-surface:var(--cmt-surface); --ds-surface-sunken:var(--cmt-surface-sunken);
-  --ds-fill:var(--cmt-fill); --ds-fill-strong:var(--cmt-fill-strong);
-  --ds-border-subtle:var(--cmt-border-subtle); --ds-border:var(--cmt-border); --ds-backdrop:var(--cmt-backdrop);
-  --ds-accent:var(--cmt-accent); --ds-accent-hover:var(--cmt-accent-hover); --ds-accent-subtle:var(--cmt-accent-subtle); --ds-accent-light:var(--cmt-accent-light);
-  --ds-success:var(--cmt-success); --ds-success-surface:var(--cmt-success-surface);
-  --ds-warning:var(--cmt-warning); --ds-warning-surface:var(--cmt-warning-surface);
-  --ds-danger:var(--cmt-danger); --ds-danger-surface:var(--cmt-danger-surface);
-  --ds-info:var(--cmt-info); --ds-info-surface:var(--cmt-info-surface);
+  --ds-text:var(--cmt-text);
+  --ds-text-secondary:var(--cmt-text-secondary);
+  --ds-text-muted:var(--cmt-text-muted);
+  --ds-text-inverse:var(--cmt-text-inverse);
+  --ds-surface:var(--cmt-surface);
+  --ds-surface-sunken:var(--cmt-surface-sunken);
+  --ds-fill:var(--cmt-fill);
+  --ds-fill-strong:var(--cmt-fill-strong);
+  --ds-border-subtle:var(--cmt-border-subtle);
+  --ds-border:var(--cmt-border);
+  --ds-backdrop:var(--cmt-backdrop);
+  --ds-accent:var(--cmt-accent);
+  --ds-accent-hover:var(--cmt-accent-hover);
+  --ds-accent-subtle:var(--cmt-accent-subtle);
+  --ds-accent-light:var(--cmt-accent-light);
+  --ds-success:var(--cmt-success);
+  --ds-success-surface:var(--cmt-success-surface);
+  --ds-warning:var(--cmt-warning);
+  --ds-warning-surface:var(--cmt-warning-surface);
+  --ds-danger:var(--cmt-danger);
+  --ds-danger-surface:var(--cmt-danger-surface);
+  --ds-info:var(--cmt-info);
+  --ds-info-surface:var(--cmt-info-surface);
 
-  /* 書体と文字。fsm-client は数字の書体（Inter）を読み込まないので、数字も本文の書体で描く */
-  --ds-font-sans:var(--cmt-font-sans); --ds-font-mono:var(--cmt-font-mono); --ds-font-num:var(--cmt-font-sans); --ds-font-date:var(--cmt-font-date);
-  --ds-fs-meta:var(--fc-fs-meta); --ds-fs-sm:var(--fc-fs-sm); --ds-fs-body:var(--fc-fs-base); --ds-fs-title:var(--fc-fs-lg); --ds-fs-head:var(--fc-fs-title);
-  --ds-fs-input:var(--fc-fs-base); --ds-fs-btn:var(--fc-fs-sm);
-  --ds-lh-body:var(--cmt-lh-body); --ds-lh-tight:var(--cmt-lh-tight);
+  --ds-font-sans:var(--cmt-font-sans);
+  --ds-font-mono:var(--cmt-font-mono);
+  --ds-font-num:var(--cmt-font-sans);
+  --ds-font-date:var(--cmt-font-date);
+  --ds-fs-meta:var(--fc-fs-meta);
+  --ds-fs-sm:var(--fc-fs-sm);
+  --ds-fs-body:var(--fc-fs-base);
+  --ds-fs-title:var(--fc-fs-lg);
+  --ds-fs-head:var(--fc-fs-title);
+  --ds-fs-input:var(--fc-fs-base);
+  --ds-fs-btn:var(--fc-fs-sm);
+  --ds-lh-body:var(--cmt-lh-body);
+  --ds-lh-tight:var(--cmt-lh-tight);
 
-  /* 線・角丸・影・動き */
-  --ds-r-xs:var(--cmt-r-xs); --ds-r-sm:var(--cmt-r-sm); --ds-r-md:var(--cmt-r-md); --ds-r-full:var(--cmt-r-full);
-  --ds-shadow-xs:var(--cmt-shadow-xs); --ds-shadow-float:var(--cmt-shadow-float); --ds-shadow-overlay:var(--cmt-shadow-overlay);
+  --ds-r-xs:var(--cmt-r-xs);
+  --ds-r-sm:var(--cmt-r-sm);
+  --ds-r-md:var(--cmt-r-md);
+  --ds-r-full:var(--cmt-r-full);
+  --ds-shadow-xs:var(--cmt-shadow-xs);
+  --ds-shadow-float:var(--cmt-shadow-float);
+  --ds-shadow-overlay:var(--cmt-shadow-overlay);
   --ds-focus-outline:var(--cmt-focus-outline);
   --ds-touch-min:var(--cmt-tap);
-  /* 指で触る端末の入力の欄の字は 16px にしない（DESIGN-SYSTEM.md 3-2 の判断待ち。決まるまで今の 14px の段のまま） */
-  --ds-touch-input-size:var(--fc-fs-base);
+  --ds-touch-input-size:16px;
+  --ds-field-h-pc:36px;
+  --ds-btn-h-pc:36px;
+}
 
-  /* 部品の寸法。fsm-client の欄（.input）とボタン（.btn）はどちらも 32px */
-  --ds-field-h-pc:32px; --ds-btn-h-pc:32px;
+/* shadcn/ui button refinements */
+.ds-btn{
+  border-radius:var(--ds-r-sm);
+  font-weight:500;
+  letter-spacing:-0.01em;
+  transition:background-color 140ms ease,border-color 140ms ease,color 140ms ease,box-shadow 140ms ease;
+}
+.ds-btn-primary{
+  background:var(--zc-900);
+  color:var(--zc-50);
+  border:1px solid var(--zc-900);
+  box-shadow:var(--ds-shadow-xs);
+}
+.ds-btn-primary:hover:not(:disabled){
+  background:var(--zc-800);
+  border-color:var(--zc-800);
+}
+.ds-btn-secondary{
+  background:var(--zc-0);
+  color:var(--zc-900);
+  border:1px solid var(--zc-200);
+  box-shadow:var(--ds-shadow-xs);
+}
+.ds-btn-secondary:hover:not(:disabled){
+  background:var(--zc-100);
+}
+.ds-btn-quiet{
+  background:transparent;
+  color:var(--zc-600);
+  border:1px solid transparent;
+}
+.ds-btn-quiet:hover:not(:disabled){
+  background:var(--zc-100);
+  color:var(--zc-900);
+}
+
+/* Popover menu & dialogs */
+.ds-menu{
+  border:1px solid var(--zc-200);
+  border-radius:var(--ds-r-md);
+  box-shadow:var(--ds-shadow-float);
+  padding:4px;
+  background:var(--zc-0);
+}
+.ds-menu li[role="menuitem"]{
+  border-radius:var(--ds-r-xs);
+  font-size:13px;
+  font-weight:500;
+  color:var(--zc-800);
+  padding:7px 10px;
+}
+.ds-menu li[role="menuitem"]:hover{
+  background:var(--zc-100);
+  color:var(--zc-950);
+}
+.ds-dialog,.ds-modal{
+  border:1px solid var(--zc-200);
+  border-radius:12px;
+  box-shadow:var(--ds-shadow-overlay);
+}
+.ds-input{
+  border:1px solid var(--zc-200);
+  border-radius:var(--ds-r-sm);
+  background:var(--zc-0);
+  box-shadow:var(--ds-shadow-xs);
+}
+.ds-input:focus{
+  border-color:var(--zc-900);
+  box-shadow:0 0 0 2px rgb(24 24 27 / .12);
+  outline:none;
 }
