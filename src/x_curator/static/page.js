@@ -203,7 +203,6 @@
   // 通知（notify）は端末が通知を受けられるとき（ホーム画面のアプリ）だけ出す（2026-12-04 清水さん「推奨どおりで」。SPEC_notify）
   const menuItems = (send, canPush = false) => [
     "add",
-    "profile",
     "sources",
     ...(canPush ? ["notify"] : []),
     "analytics",
@@ -759,7 +758,6 @@
       menu = el("ul", "ds-menu menu-pop"); menu.setAttribute("role", "menu"); menu.setAttribute("aria-label", "メニュー");
       for (const k of menuItems(data && data.send, pushSupported())) {
         if (k === "add") menu.append(actionItem("URLを追加", openAddUrl));
-        else if (k === "profile") menu.append(item("プロフィール", openProfile));
         else if (k === "sources") menu.append(item("Webサイト", openSources));
         else if (k === "notify") menu.append(item("通知", togglePush, pushOn ? "ON" : ""));
         else if (k === "analytics") menu.append(item("アナリティクス", openAnalytics));
@@ -841,46 +839,6 @@
     d.addEventListener("close", () => d.remove());
     d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
     d.showModal(); renderList(); inp.focus();
-  }
-
-  // プロフィール・文体設定（SPEC_oss 3.1）
-  function openProfile() {
-    const d = el("dialog", "ds-dialog add-dlg"); d.setAttribute("aria-label", "プロフィール");
-    const h = el("h2", null, "プロフィール");
-    const form = el("form", "profile-form");
-    const mk = (label, tag = "input") => {
-      const f = el("label", "ds-field"); const i = el(tag, "ds-input");
-      f.append(el("span", "ds-label", label), i); return { f, i };
-    };
-    const fName = mk("表示名"); const fHandle = mk("X ハンドル（例: @curator）");
-    const fTopics = mk("関心トピック（カンマ区切り）"); const fTone = mk("下書きの文体ルール", "textarea");
-    const errBox = el("p", "ds-field-error"); errBox.hidden = true;
-    const saveBtn = btn("保存", "ds-btn-primary", () => {}); saveBtn.type = "submit";
-    const acts = el("div", "ds-row dialog-acts"); acts.append(btn("キャンセル", "ds-btn-quiet", () => d.close()), saveBtn);
-    form.append(fName.f, fHandle.f, fTopics.f, fTone.f, errBox, acts);
-    api("/api/profile").then((r) => {
-      if (r.status !== 200 || !r.js) return;
-      fName.i.value = r.js.author_name || ""; fHandle.i.value = r.js.handle || "";
-      fTopics.i.value = (r.js.topics || []).join(", "); fTone.i.value = (r.js.draft_style && r.js.draft_style.tone) || "";
-    });
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault(); errBox.hidden = true; saveBtn.disabled = true;
-      try {
-        const topics = fTopics.i.value.split(/[,、]/).map((s) => s.trim()).filter(Boolean);
-        const r = await api("/api/profile", {
-          author_name: fName.i.value.trim(), handle: fHandle.i.value.trim(),
-          topics, draft_style: { tone: fTone.i.value.trim() },
-        });
-        if (r.status === 200 && r.js) {
-          ME = { name: r.js.author_name, handle: r.js.handle };
-          d.close(); toast("プロフィールを保存しました"); render();
-        } else { errBox.textContent = (r.js && r.js.reason) || "保存できませんでした"; errBox.hidden = false; }
-      } finally { saveBtn.disabled = false; }
-    });
-    d.append(h, form); document.body.append(d);
-    d.addEventListener("close", () => d.remove());
-    d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
-    d.showModal();
   }
 
   // 自動改善ハーネス（提案の承認/見送り・版管理・ロールバック・答え合わせ評価。SPEC_feedback_4b・R-OSS-8）
