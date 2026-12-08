@@ -1,20 +1,23 @@
-/* x-curator Theme — shadcn/ui Zinc component polish */
+/* x-curator Theme — Basecoat CSS (shadcn/ui Zinc) integration */
 :root{
-  --ds-text:var(--cmt-text);
-  --ds-text-secondary:var(--cmt-text-secondary);
-  --ds-text-muted:var(--cmt-text-muted);
-  --ds-text-inverse:var(--cmt-text-inverse);
-  --ds-surface:var(--cmt-surface);
-  --ds-surface-sunken:var(--cmt-surface-sunken);
-  --ds-fill:var(--cmt-fill);
-  --ds-fill-strong:var(--cmt-fill-strong);
-  --ds-border-subtle:var(--cmt-border-subtle);
-  --ds-border:var(--cmt-border);
+  --ds-text:var(--zc-950);
+  --ds-text-secondary:var(--zc-600);
+  --ds-text-muted:var(--zc-500);
+  --ds-text-inverse:var(--zc-50);
+  --ds-surface:var(--zc-0);
+  --ds-surface-sunken:var(--zc-50);
+  --ds-fill:var(--zc-100);
+  --ds-fill-strong:var(--zc-200);
+  --ds-border-subtle:var(--zc-200);
+  --ds-border:var(--zc-200);
   --ds-backdrop:var(--cmt-backdrop);
-  --ds-accent:var(--cmt-accent);
-  --ds-accent-hover:var(--cmt-accent-hover);
-  --ds-accent-subtle:var(--cmt-accent-subtle);
-  --ds-accent-light:var(--cmt-accent-light);
+  --ds-accent:var(--zc-900);
+  --ds-accent-hover:var(--zc-800);
+  --ds-accent-text:var(--zc-900);
+  --ds-accent-border:var(--zc-900);
+  --ds-on-accent:var(--zc-50);
+  --ds-accent-subtle:var(--zc-100);
+  --ds-accent-light:var(--zc-200);
   --ds-success:var(--cmt-success);
   --ds-success-surface:var(--cmt-success-surface);
   --ds-warning:var(--cmt-warning);
@@ -45,50 +48,56 @@
   --ds-shadow-xs:var(--cmt-shadow-xs);
   --ds-shadow-float:var(--cmt-shadow-float);
   --ds-shadow-overlay:var(--cmt-shadow-overlay);
-  --ds-focus-outline:var(--cmt-focus-outline);
-  --ds-touch-min:var(--cmt-tap);
+  --ds-focus-outline:2px solid var(--zc-900);
+  --ds-touch-min:40px;
   --ds-touch-input-size:16px;
   --ds-field-h-pc:36px;
-  --ds-btn-h-pc:36px;
+  --ds-btn-h-pc:34px;
 }
 
-/* shadcn/ui button refinements */
-.ds-btn{
+/* Let Basecoat .btn own all button visuals cleanly */
+.btn.ds-btn{
   border-radius:var(--ds-r-sm);
+  font-size:13px;
   font-weight:500;
-  letter-spacing:-0.01em;
-  transition:background-color 140ms ease,border-color 140ms ease,color 140ms ease,box-shadow 140ms ease;
+  height:34px;
+  min-height:34px;
+  padding:0 12px;
 }
-.ds-btn-primary{
+.btn.ds-btn-primary{
   background:var(--zc-900);
   color:var(--zc-50);
-  border:1px solid var(--zc-900);
-  box-shadow:var(--ds-shadow-xs);
+  border-color:var(--zc-900);
 }
-.ds-btn-primary:hover:not(:disabled){
+.btn.ds-btn-primary:hover:not(:disabled){
   background:var(--zc-800);
-  border-color:var(--zc-800);
+  color:var(--zc-50);
 }
-.ds-btn-secondary{
+.btn.ds-btn-secondary{
   background:var(--zc-0);
   color:var(--zc-900);
-  border:1px solid var(--zc-200);
-  box-shadow:var(--ds-shadow-xs);
+  border-color:var(--zc-200);
 }
-.ds-btn-secondary:hover:not(:disabled){
+.btn.ds-btn-secondary:hover:not(:disabled){
   background:var(--zc-100);
+  color:var(--zc-950);
 }
-.ds-btn-quiet{
+.btn.ds-btn-quiet{
   background:transparent;
   color:var(--zc-600);
-  border:1px solid transparent;
+  border-color:transparent;
 }
-.ds-btn-quiet:hover:not(:disabled){
+.btn.ds-btn-quiet:hover:not(:disabled){
   background:var(--zc-100);
-  color:var(--zc-900);
+  color:var(--zc-950);
+}
+.btn.ds-btn-danger{
+  background:var(--cmt-danger);
+  color:var(--zc-50);
+  border-color:var(--cmt-danger);
 }
 
-/* Popover menu & dialogs */
+/* Basecoat-aligned popover menu (compact shadcn spacing, never overrides .btn text color) */
 .ds-menu{
   border:1px solid var(--zc-200);
   border-radius:var(--ds-r-md);
@@ -97,16 +106,19 @@
   background:var(--zc-0);
 }
 .ds-menu li[role="menuitem"]{
+  min-height:34px;
+  padding:6px 10px;
   border-radius:var(--ds-r-xs);
   font-size:13px;
   font-weight:500;
   color:var(--zc-800);
-  padding:7px 10px;
 }
 .ds-menu li[role="menuitem"]:hover{
   background:var(--zc-100);
   color:var(--zc-950);
 }
+
+/* Basecoat-aligned dialogs, inputs, tabs */
 .ds-dialog,.ds-modal{
   border:1px solid var(--zc-200);
   border-radius:12px;
@@ -122,4 +134,8 @@
   border-color:var(--zc-900);
   box-shadow:0 0 0 2px rgb(24 24 27 / .12);
   outline:none;
+}
+.ds-tabs > [aria-selected="true"]{
+  color:var(--zc-950);
+  border-bottom-color:var(--zc-900);
 }

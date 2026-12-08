@@ -308,7 +308,16 @@
   const fs = (s) => fmtSlot(s, data ? data.slots.start : 0);
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-  const btn = (label, cls, fn) => { const b = el("button", "ds-btn " + cls, label); b.type = "button"; b.addEventListener("click", fn); return b; };
+  const btn = (label, cls, fn) => {
+    const b = el("button", "btn ds-btn " + cls, label);
+    b.type = "button";
+    const v = cls.includes("ds-btn-primary") ? "primary" : cls.includes("ds-btn-danger") ? "destructive"
+      : cls.includes("ds-btn-quiet") ? "ghost" : "outline";
+    b.dataset.variant = v;
+    b.dataset.size = "sm";
+    b.addEventListener("click", fn);
+    return b;
+  };
   const wrap = (...kids) => { const w = el("div", "c-wrap"); w.append(...kids); return w; };
   const today = () => (data ? data.now.slice(0, 10) : "");
   const stage3 = () => Boolean(data && data.send && data.send.enabled);
@@ -742,8 +751,7 @@
     };
     const actionItem = (label, fn) => {
       const li = el("li", "menu-action"); li.setAttribute("role", "none");
-      const act = el("button", "ds-btn ds-btn-primary menu-add-btn", label); act.type = "button"; act.setAttribute("role", "menuitem");
-      act.addEventListener("click", () => { close(); fn(); });
+      const act = btn(label, "ds-btn-primary menu-add-btn", () => { close(); fn(); });
       li.append(act); return li;
     };
     b.addEventListener("click", () => {

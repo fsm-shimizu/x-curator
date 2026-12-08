@@ -21,6 +21,7 @@ JST = ZoneInfo("Asia/Tokyo")
 STATIC_DIR = Path(__file__).resolve().parent / "static"
 VERSION_FILE = Path(__file__).resolve().parents[1] / "VERSION"  # install が app/VERSION に書く（S2）
 STATIC_NAMES = {"page.js": "text/javascript; charset=utf-8", "page.css": "text/css; charset=utf-8",
+                "basecoat.css": "text/css; charset=utf-8",
                 "ds-work.css": "text/css; charset=utf-8", "fc-tokens.css": "text/css; charset=utf-8",
                 "fc-theme.css": "text/css; charset=utf-8", "avatar.jpg": "image/jpeg",
                 # ホーム画面に追加して使う形（SPEC 3.6.2）。記録を含まないので合言葉なしで配る
