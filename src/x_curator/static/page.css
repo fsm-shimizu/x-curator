@@ -234,6 +234,11 @@ body{font-family:var(--ds-font-sans);font-size:var(--ds-fs-body);line-height:var
 .tl-head .tl-meta{margin-left:auto}
 .menu-wrap{position:relative;flex:none;align-self:center}
 .menu-pop{right:0;left:auto;min-width:200px;width:max-content}
+.menu-pop li.menu-action{padding:var(--ds-sp-2) var(--ds-sp-2) var(--ds-sp-3);margin-bottom:var(--ds-sp-1);border-bottom:1px solid var(--ds-border);cursor:default}
+.menu-pop li.menu-action:hover{background:transparent}
+.menu-add-btn{width:100%;justify-content:center}
+.menu-pop li[role="menuitem"]{display:flex;align-items:center;justify-content:space-between;gap:var(--ds-sp-3)}
+.menu-badge{font-size:var(--ds-fs-meta);color:var(--ds-accent);font-weight:600}
 .add-dlg .add-row{margin-bottom:var(--ds-sp-3)}
 .add-dlg{width:min(480px,calc(100vw - 2 * var(--ds-sp-4)))}
 

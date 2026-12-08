@@ -201,7 +201,15 @@
    * @param {{enabled: boolean, paused: boolean}|null|undefined} send @returns {string[]}
    */
   // 通知（notify）は端末が通知を受けられるとき（ホーム画面のアプリ）だけ出す（2026-12-04 清水さん「推奨どおりで」。SPEC_notify）
-  const menuItems = (send, canPush = false) => ["add", "analytics", ...(canPush ? ["notify"] : []), ...(send && send.enabled && !send.paused ? ["pause"] : [])];
+  const menuItems = (send, canPush = false) => [
+    "add",
+    "profile",
+    "sources",
+    ...(canPush ? ["notify"] : []),
+    "analytics",
+    "harness",
+    ...(send && send.enabled && !send.paused ? ["pause"] : []),
+  ];
 
   /** 数字の見せ方（3 桁ごとの区切り。無ければ「—」）。 @param {number|null|undefined} n @returns {string} */
   const fmtNum = (n) => (n == null ? "—" : Number(n).toLocaleString("en-US"));
@@ -727,14 +735,29 @@
     const close = () => { if (menu) { menu.remove(); menu = null; b.setAttribute("aria-expanded", "false"); document.removeEventListener("click", outside, true); document.removeEventListener("keydown", esc); } };
     const outside = (e) => { if (menu && !box.contains(e.target)) close(); };
     const esc = (e) => { if (e.key === "Escape") { close(); b.focus(); } };
-    const item = (label, fn) => { const li = el("li", null, label); li.setAttribute("role", "menuitem"); li.tabIndex = 0;
-      const go = () => { close(); fn(); }; li.addEventListener("click", go); li.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } }); return li; };
+    const item = (label, fn, badge = "") => {
+      const li = el("li", null, label); li.setAttribute("role", "menuitem"); li.tabIndex = 0;
+      if (badge) li.append(el("span", "menu-badge", badge));
+      const go = () => { close(); fn(); }; li.addEventListener("click", go); li.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } }); return li;
+    };
+    const actionItem = (label, fn) => {
+      const li = el("li", "menu-action"); li.setAttribute("role", "none");
+      const act = el("button", "ds-btn-primary menu-add-btn", label); act.type = "button"; act.setAttribute("role", "menuitem");
+      act.addEventListener("click", () => { close(); fn(); });
+      li.append(act); return li;
+    };
     b.addEventListener("click", () => {
       if (menu) { close(); return; }
       menu = el("ul", "ds-menu menu-pop"); menu.setAttribute("role", "menu"); menu.setAttribute("aria-label", "メニュー");
-      for (const k of menuItems(data && data.send, pushSupported())) menu.append(k === "add" ? item("URL を追加", openAddUrl) : k === "analytics" ? item("アナリティクス", openAnalytics)
-        : k === "notify" ? item(pushOn ? "通知をオフにする" : "通知をオンにする", togglePush) : item(texts().pause, pauseNow));
-      menu.append(item("巡回サイト", openSources), item("プロフィール設定", openProfile), item("改善ハーネス", openHarness));
+      for (const k of menuItems(data && data.send, pushSupported())) {
+        if (k === "add") menu.append(actionItem("URLを追加", openAddUrl));
+        else if (k === "profile") menu.append(item("プロフィール", openProfile));
+        else if (k === "sources") menu.append(item("Webサイト", openSources));
+        else if (k === "notify") menu.append(item("通知", togglePush, pushOn ? "ON" : ""));
+        else if (k === "analytics") menu.append(item("アナリティクス", openAnalytics));
+        else if (k === "harness") menu.append(item("ハーネス", openHarness));
+        else if (k === "pause") menu.append(item(texts().pause, pauseNow));
+      }
       box.append(menu); b.setAttribute("aria-expanded", "true");
       document.addEventListener("click", outside, true); document.addEventListener("keydown", esc);
       const first = menu.querySelector("[role=menuitem]"); if (first) first.focus();
@@ -745,7 +768,7 @@
 
   // 「URL を追加」の面。記事の URL を渡すと、毎朝の候補と同じ形で下書きを作る（11:19 の機能。入口をメニューへ移した）
   function openAddUrl() {
-    const d = el("dialog", "ds-dialog add-dlg"); d.setAttribute("aria-label", "URL を追加");
+    const d = el("dialog", "ds-dialog add-dlg"); d.setAttribute("aria-label", "URLを追加");
     const form = addUrlRow(() => d.close());
     const no = btn("キャンセル", "ds-btn-quiet", () => d.close());
     const acts = el("div", "ds-row dialog-acts"); acts.append(no);
@@ -757,8 +780,8 @@
 
   // 巡回サイトの追加（即時 RSS/Atom 検証）と登録済みサイト一覧（SPEC_oss 2.4）
   function openSources() {
-    const d = el("dialog", "ds-dialog add-dlg"); d.setAttribute("aria-label", "巡回サイト");
-    const h = el("h2", null, "巡回サイト");
+    const d = el("dialog", "ds-dialog add-dlg"); d.setAttribute("aria-label", "Webサイト");
+    const h = el("h2", null, "Webサイト");
     const form = el("form", "add-row");
     const f = el("label", "ds-field"); const inp = el("input", "ds-input"); inp.type = "url"; inp.inputMode = "url"; inp.required = true; inp.placeholder = "https://example.com";
     const hit = el("span", "ds-input-hit"); hit.append(inp); f.append(el("span", "ds-label", "Web サイト / RSS の URL"), hit);
@@ -814,8 +837,8 @@
 
   // プロフィール・文体設定（SPEC_oss 3.1）
   function openProfile() {
-    const d = el("dialog", "ds-dialog add-dlg"); d.setAttribute("aria-label", "プロフィール設定");
-    const h = el("h2", null, "プロフィール設定");
+    const d = el("dialog", "ds-dialog add-dlg"); d.setAttribute("aria-label", "プロフィール");
+    const h = el("h2", null, "プロフィール");
     const form = el("form", "profile-form");
     const mk = (label, tag = "input") => {
       const f = el("label", "ds-field"); const i = el(tag, "ds-input");
@@ -854,8 +877,8 @@
 
   // 自動改善ハーネス（提案の承認/見送り・版管理・ロールバック・答え合わせ評価。SPEC_feedback_4b・R-OSS-8）
   function openHarness() {
-    const d = el("dialog", "ds-dialog add-dlg"); d.setAttribute("aria-label", "改善ハーネス");
-    const h = el("h2", null, "改善ハーネス");
+    const d = el("dialog", "ds-dialog add-dlg"); d.setAttribute("aria-label", "ハーネス");
+    const h = el("h2", null, "ハーネス");
     const body = el("div", "harness-body");
     const fmtPct = (v) => v == null ? "—" : Math.round(v * 100) + "%";
     const renderHarness = async () => {

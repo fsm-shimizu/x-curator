@@ -174,12 +174,12 @@ test("スマートフォンの採用済みのタブでは却下・予約・下�
   assert.equal(P.showActButtons("cand", true), true);
 });
 
-test("右上のメニュー：URL の追加はいつも、投稿を止めるは有効で止めていない間だけ（2026-12-03 清水さん）", () => {
-  assert.equal(JSON.stringify(P.menuItems({ enabled: true, paused: false })), JSON.stringify(["add", "analytics", "pause"]));
-  assert.equal(JSON.stringify(P.menuItems({ enabled: true, paused: true })), JSON.stringify(["add", "analytics"]));
-  assert.equal(JSON.stringify(P.menuItems({ enabled: false, paused: false })), JSON.stringify(["add", "analytics"]));
-  assert.equal(JSON.stringify(P.menuItems(null)), JSON.stringify(["add", "analytics"]));
-  assert.equal(JSON.stringify(P.menuItems({ enabled: true, paused: false }, true)), JSON.stringify(["add", "analytics", "notify", "pause"])); // 通知は投稿を止めるの前
+test("右上のメニュー：URLを追加・プロフィール・Webサイト・(通知)・アナリティクス・ハーネスの順、投稿を止めるは有効で止めていない間だけ", () => {
+  assert.equal(JSON.stringify(P.menuItems({ enabled: true, paused: false })), JSON.stringify(["add", "profile", "sources", "analytics", "harness", "pause"]));
+  assert.equal(JSON.stringify(P.menuItems({ enabled: true, paused: true })), JSON.stringify(["add", "profile", "sources", "analytics", "harness"]));
+  assert.equal(JSON.stringify(P.menuItems({ enabled: false, paused: false })), JSON.stringify(["add", "profile", "sources", "analytics", "harness"]));
+  assert.equal(JSON.stringify(P.menuItems(null)), JSON.stringify(["add", "profile", "sources", "analytics", "harness"]));
+  assert.equal(JSON.stringify(P.menuItems({ enabled: true, paused: false }, true)), JSON.stringify(["add", "profile", "sources", "notify", "analytics", "harness", "pause"]));
 });
 
 test("投稿の数字：3 桁ごとの区切り、無ければ「—」、列で並べ替え、棒の高さ（2026-12-03 清水さん「見本ok」）", () => {
