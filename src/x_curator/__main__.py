@@ -205,7 +205,17 @@ def cmd_buffer_setup(a) -> int:
 def cmd_daily(a) -> int:
     cfg = _config()
     ua = cfg["user_agent"]
-    allowed = {urlsplit(s["url"]).hostname for s in cfg["sources"]}
+    data = _data_dir(a.data)
+    now = datetime.now(JST)
+    conn = store.open_db(data / "state.sqlite")
+    try:
+        store.seed_sources(conn, cfg.get("sources", []), now)
+        active_sources = store.list_sources(conn, enabled_only=True)
+    finally:
+        conn.close()
+    allowed = {urlsplit(s["url"]).hostname for s in active_sources if urlsplit(s["url"]).hostname}
+    if any(s.get("kind") == "tldr" for s in active_sources):
+        allowed.add("tldr.tech")
     headers = {"User-Agent": ua}
 
     def fetch_source(entry, url):
@@ -214,7 +224,7 @@ def cmd_daily(a) -> int:
             raise OSError(f"HTTP {status}")
         return body
 
-    return run.daily(data_dir=_data_dir(a.data), now=datetime.now(JST), sources=cfg["sources"], fetch_source=fetch_source,
+    return run.daily(data_dir=data, now=now, sources=active_sources, fetch_source=fetch_source,
                      fetch_article=lambda u: fetch.fetch_article(u, user_agent=ua), runner=llm.subprocess_runner,
                      notifier=notify, code_version=_version(), sleep=time.sleep, llm_config=_llm_config())  # 打ち切りは run.daily の既定（120 分）
 
