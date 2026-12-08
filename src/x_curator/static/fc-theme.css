@@ -119,7 +119,8 @@
 }
 
 /* Basecoat-aligned dialogs, inputs, tabs */
-.ds-dialog,.ds-modal{
+dialog.ds-dialog,dialog.ds-modal{
+  margin:auto;
   border:1px solid var(--zc-200);
   border-radius:12px;
   box-shadow:var(--ds-shadow-overlay);
