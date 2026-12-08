@@ -1,0 +1,11 @@
+services:
+  x-curator:
+    build: .
+    ports:
+      - "8781:8781"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./config:/app/config
+    restart: unless-stopped

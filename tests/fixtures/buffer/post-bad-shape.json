@@ -1,0 +1,29 @@
+{
+ "query": "{ post(input: {id: \"not-an-id\"}) { id } }",
+ "variables": {},
+ "http": 200,
+ "headers": {
+  "content-type": "application/json; charset=utf-8",
+  "ratelimit": "\"30d\"; r=983; t=2582178",
+  "ratelimit-policy": "\"30d\"; q=1000; w=2592000; pk=:YTU4OTVjYmZjNmQw:"
+ },
+ "ratelimit_lines": [
+  "\"15m\"; r=144; t=899",
+  "\"24h\"; r=583; t=76578",
+  "\"30d\"; r=983; t=2582178"
+ ],
+ "body": {
+  "errors": [
+   {
+    "message": "Variable \"$input\" got invalid value \"not-an-id\" at \"input.id\"; Invalid PostId format.",
+    "path": [
+     "post"
+    ],
+    "extensions": {
+     "code": "BAD_USER_INPUT"
+    }
+   }
+  ],
+  "data": null
+ }
+}

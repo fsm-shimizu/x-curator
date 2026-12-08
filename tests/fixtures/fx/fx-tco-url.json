@@ -1,0 +1,107 @@
+{
+ "code": 200,
+ "message": "OK",
+ "tweet": {
+  "url": "https://x.com/atsuonakayama/status/1887468209579970671",
+  "id": "1887468209579970671",
+  "text": "オタク経済調査\nVTuber（99万人）：￥29,887は納得だけど\nTCGはこれだと市場の半分\nトレーディングカードゲーム（51万人）：￥32,365\n\nポケカは枠外、ということなのだろうか #NewsPicks https://npx.me/A9v2/y1Le?from=twitter&comment=true",
+  "raw_text": {
+   "text": "オタク経済調査\nVTuber（99万人）：￥29,887は納得だけど\nTCGはこれだと市場の半分\nトレーディングカードゲーム（51万人）：￥32,365\n\nポケカは枠外、ということなのだろうか #NewsPicks https://t.co/DDZAdz097U",
+   "display_text_range": [
+    0,
+    131
+   ],
+   "facets": [
+    {
+     "type": "hashtag",
+     "indices": [
+      97,
+      107
+     ],
+     "original": "NewsPicks"
+    },
+    {
+     "type": "url",
+     "indices": [
+      108,
+      131
+     ],
+     "original": "https://t.co/DDZAdz097U",
+     "replacement": "https://npx.me/A9v2/y1Le?from=twitter&comment=true",
+     "display": "npx.me/A9v2/y1Le?from…"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "atsuonakayama",
+   "url": "https://x.com/atsuonakayama",
+   "id": "829271294",
+   "followers": 7694,
+   "following": 2032,
+   "likes": 8048,
+   "media_count": 1113,
+   "name": "中山淳雄＠『エンタメビジネスの教科書 講義編』新刊発売",
+   "description": "エンタメ社会学者。コンテンツ海外展開がライフワーク。事業家（エンタメ企業のコンサルを行うRe entertainment創業(http://reentertainment.online)）と教員（日芸・慶應・立命館）、行政（経産省/内閣府/総務省委員)を兼任。取材コンサル依頼atsuo.no@keio.jp",
+   "raw_description": {
+    "text": "エンタメ社会学者。コンテンツ海外展開がライフワーク。事業家（エンタメ企業のコンサルを行うRe entertainment創業(https://t.co/KA0VtyWdEk)）と教員（日芸・慶應・立命館）、行政（経産省/内閣府/総務省委員)を兼任。取材コンサル依頼atsuo.no@keio.jp",
+    "facets": [
+     {
+      "type": "url",
+      "indices": [
+       63,
+       86
+      ],
+      "original": "https://t.co/KA0VtyWdEk",
+      "replacement": "http://reentertainment.online",
+      "display": "reentertainment.online"
+     }
+    ]
+   },
+   "location": "Japan",
+   "banner_url": "https://pbs.twimg.com/profile_banners/829271294/1588224329",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2048585624857501696/cCJxz3n4_200x200.jpg",
+   "joined": "Mon Sep 17 15:28:06 +0000 2012",
+   "protected": false,
+   "website": {
+    "url": "https://twpro.jp/atsuonakayama",
+    "display_url": "twpro.jp/atsuonakayama"
+   },
+   "verification": {
+    "verified": false,
+    "verified_at": null,
+    "type": null
+   },
+   "avatar_color": null
+  },
+  "replies": 0,
+  "retweets": 1,
+  "likes": 8,
+  "bookmarks": 3,
+  "quotes": 1,
+  "created_at": "Thu Feb 06 11:47:43 +0000 2025",
+  "created_timestamp": 1738842463,
+  "possibly_sensitive": false,
+  "views": 1834,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "replying_to_status": null,
+  "source": "NewsPicks",
+  "card": {
+   "url": "https://npx.me/A9v2/y1Le?from=twitter&comment=true",
+   "title": "年間2桁万円を超えるのは？カテゴリ別で見る「オタクの支出額」矢野経済が調査報告 (オタク総研（アニメ/ゲーム業界情報）)",
+   "description": "矢野経済研究所は5日、国内の「オタク」に関する市場調査として、消費者アンケート調査の結果を発表した。同調査は2024年7月に15歳から69歳までの男女1万人を対象に実施したもの。",
+   "domain": "newspicks.com",
+   "image": {
+    "width": 640,
+    "height": 335,
+    "url": "https://pbs.twimg.com/card_img/2123536948258045952/PWmnRlga?format=jpg&name=800x419"
+   }
+  },
+  "twitter_card": "tweet",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+ }
+}

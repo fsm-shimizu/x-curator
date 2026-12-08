@@ -1,0 +1,17 @@
+{
+ "query": "mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename ... on VoidMutationError { message } } }",
+ "variables": {
+  "i": {
+   "id": "6b0fc4e1ed720a9923e2aab4"
+  }
+ },
+ "http": 200,
+ "body": {
+  "data": {
+   "deletePost": {
+    "__typename": "DeletePostSuccess"
+   }
+  },
+  "errors": null
+ }
+}

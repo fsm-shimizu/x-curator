@@ -1,0 +1,32 @@
+{
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) x-curator/0.1",
+  "sources": [
+    {"id": "hn", "kind": "hn", "url": "https://hn.algolia.com/api/v1/search?tags=story&numericFilters=points%3E%3D200,created_at_i%3E{start},created_at_i%3C{end}&hitsPerPage=100", "window": "24-72h", "min_score": 200},
+    {"id": "lobsters", "kind": "lobsters", "url": "https://lobste.rs/hottest.json", "window": "24-72h", "min_score": 30},
+    {"id": "hatena", "kind": "hatena", "url": "https://b.hatena.ne.jp/hotentry/it.rss", "window": "prev_day", "min_score": 50},
+    {"id": "tldr-marketing", "kind": "tldr", "url": "https://tldr.tech/api/rss/marketing", "window": "prev_day", "min_score": null},
+    {"id": "tldr-design", "kind": "tldr", "url": "https://tldr.tech/api/rss/design", "window": "prev_day", "min_score": null},
+    {"id": "tldr-data", "kind": "tldr", "url": "https://tldr.tech/api/rss/data", "window": "prev_day", "min_score": null},
+    {"id": "sidebar", "kind": "feed", "url": "https://sidebar.io/feed.xml", "window": "prev_day", "min_score": null},
+    {"id": "dataengineeringweekly", "kind": "feed", "url": "https://www.dataengineeringweekly.com/feed", "window": "prev_day", "min_score": null},
+    {"id": "lennys", "kind": "feed", "url": "https://www.lennysnewsletter.com/feed", "window": "prev_day", "min_score": null},
+    {"id": "seroundtable", "kind": "feed", "url": "https://www.seroundtable.com/index.xml", "window": "prev_day", "min_score": null},
+    {"id": "nngroup", "kind": "feed", "url": "https://www.nngroup.com/feed/rss/", "window": "prev_day", "min_score": null},
+    {"id": "uxcollective", "kind": "feed", "url": "https://uxdesign.cc/feed", "window": "prev_day", "min_score": null},
+    {"id": "smashing", "kind": "feed", "url": "https://www.smashingmagazine.com/feed/", "window": "prev_day", "min_score": null},
+    {"id": "motherduck", "kind": "feed", "url": "https://motherduck.com/rss.xml", "window": "prev_day", "min_score": null},
+    {"id": "simonwillison", "kind": "feed", "url": "https://simonwillison.net/atom/everything/", "window": "prev_day", "min_score": null},
+    {"id": "latentspace", "kind": "feed", "url": "https://latent.space/feed", "window": "prev_day", "min_score": null},
+    {"id": "leaddev", "kind": "feed", "url": "https://leaddev.com/feed", "window": "prev_day", "min_score": null},
+    {"id": "pragmaticengineer", "kind": "feed", "url": "https://newsletter.pragmaticengineer.com/feed", "window": "prev_day", "min_score": null},
+    {"id": "tldr-ai", "kind": "tldr", "url": "https://tldr.tech/api/rss/ai", "window": "prev_day", "min_score": null},
+    {"id": "techcrunch-ai", "kind": "feed", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "window": "prev_day", "min_score": null},
+    {"id": "the-decoder", "kind": "feed", "url": "https://the-decoder.com/feed/", "window": "prev_day", "min_score": null},
+    {"id": "openai-news", "kind": "feed", "url": "https://openai.com/news/rss.xml", "window": "prev_day", "min_score": null},
+    {"id": "mittr-ai", "kind": "feed", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "window": "prev_day", "min_score": null},
+    {"id": "huggingface", "kind": "feed", "url": "https://huggingface.co/blog/feed.xml", "window": "prev_day", "min_score": null},
+    {"id": "verge-ai", "kind": "feed", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "window": "prev_day", "min_score": null},
+    {"id": "arstechnica-ai", "kind": "feed", "url": "https://arstechnica.com/ai/feed/", "window": "prev_day", "min_score": null},
+    {"id": "google-ai", "kind": "feed", "url": "https://blog.google/technology/ai/rss/", "window": "prev_day", "min_score": null}
+  ]
+}

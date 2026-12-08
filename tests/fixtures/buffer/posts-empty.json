@@ -1,0 +1,49 @@
+{
+ "query": "query($i: PostsInput!, $f: Int, $a: String) { posts(input: $i, first: $f, after: $a) { edges { node { id status dueAt sentAt externalLink text channelId error { message } metadata { ... on TwitterPostMetadata { threadCount thread { text } } } } } pageInfo { hasNextPage endCursor } } }",
+ "variables": {
+  "i": {
+   "organizationId": "6b0f7240a60bac4d08df823d",
+   "filter": {
+    "channelIds": [
+     "6b0f74ba8541f09ecb144e1e"
+    ],
+    "status": [
+     "draft",
+     "error",
+     "needs_approval",
+     "scheduled",
+     "sending",
+     "sent"
+    ],
+    "dueAt": {
+     "start": "2026-12-03T00:00:00.000Z",
+     "end": "2026-12-05T00:00:00.000Z"
+    }
+   }
+  },
+  "f": 100,
+  "a": null
+ },
+ "http": 200,
+ "headers": {
+  "content-type": "application/json; charset=utf-8",
+  "ratelimit": "\"30d\"; r=985; t=2582179",
+  "ratelimit-policy": "\"30d\"; q=1000; w=2592000; pk=:YTU4OTVjYmZjNmQw:"
+ },
+ "ratelimit_lines": [
+  "\"15m\"; r=146; t=900",
+  "\"24h\"; r=585; t=76579",
+  "\"30d\"; r=985; t=2582179"
+ ],
+ "body": {
+  "data": {
+   "posts": {
+    "edges": [],
+    "pageInfo": {
+     "hasNextPage": false,
+     "endCursor": null
+    }
+   }
+  }
+ }
+}

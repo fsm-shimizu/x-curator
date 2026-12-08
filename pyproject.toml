@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x-curator"
+version = "0.2.0"
+description = "AI-assisted X (Twitter) curation & publishing tool with a mobile-first PWA and self-improving harness"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = [
+    "cryptography>=42.0.0",
+]
+
+[project.scripts]
+x-curator = "x_curator.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+x_curator = ["samples.md", "static/*"]

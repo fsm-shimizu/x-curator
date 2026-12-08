@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#ffffff">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>x-curator</title>
+<link rel="manifest" href="/static/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/static/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="x-curator">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="/static/fc-tokens.css">
+<link rel="stylesheet" href="/static/ds-work.css">
+<link rel="stylesheet" href="/static/fc-theme.css">
+<link rel="stylesheet" href="/static/page.css">
+</head>
+<body>
+<main class="split loading">
+  <aside class="side">
+    <div class="side-top">
+    <header class="tl-head">
+      <div class="day-wrap"><h1 class="ds-h2"><button class="day-btn" type="button" id="day" aria-haspopup="dialog" title="カレンダー"></button></h1></div>
+      <span class="tl-meta" id="meta"></span>
+    </header>
+    <div id="banners" class="banners"></div>
+    <div class="ds-tabs" role="tablist" aria-label="表示" id="tabs"></div>
+    <div class="bulk" id="bulk" hidden>
+      <label class="ds-row check"><input type="checkbox" id="pick-all" aria-label="すべて選ぶ">すべて</label>
+      <button class="ds-btn ds-btn-primary" type="button" id="bulk-go"></button>
+    </div>
+    </div>
+    <nav id="list" class="side-list" aria-label="候補"></nav>
+  </aside>
+  <section id="preview" class="pane"><span class="ds-spinner" role="status" aria-label="読み込み中"></span></section>
+</main>
+<dialog class="ds-modal cal-dlg" id="cal-dlg" aria-labelledby="cal-t">
+  <div class="ds-modal-head"><h2 id="cal-t"></h2><div class="cal-nav"><button class="ds-icon-btn" type="button" id="cal-prev" aria-label="前の月" title="前の月"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg></button><button class="ds-icon-btn" type="button" id="cal-next" aria-label="次の月" title="次の月"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button><button class="ds-icon-btn" type="button" aria-label="閉じる" id="cal-close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></div></div>
+  <div class="ds-modal-body" id="cal-body"></div>
+</dialog>
+<dialog class="ds-modal" id="bulk-dlg" aria-labelledby="bulk-t">
+  <div class="ds-modal-head"><h2 id="bulk-t">まとめて予約</h2><button class="ds-icon-btn" type="button" aria-label="閉じる" id="bulk-close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></div>
+  <div class="ds-modal-body" id="bulk-body"></div>
+  <div class="ds-panel-foot modal-foot" id="bulk-foot"></div>
+</dialog>
+<dialog class="ds-modal" id="slots-dlg" aria-labelledby="slots-t">
+  <div class="ds-modal-head"><h2 id="slots-t">投稿の時間帯</h2><button class="ds-icon-btn" type="button" aria-label="閉じる" id="slots-close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></div>
+  <div class="ds-modal-body" id="slots-body"></div>
+  <div class="ds-panel-foot modal-foot" id="slots-foot"></div>
+</dialog>
+<script src="/static/page.js"></script>
+</body>
+</html>

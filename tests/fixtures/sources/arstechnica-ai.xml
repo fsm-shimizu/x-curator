@@ -1,0 +1,754 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" xmlns:media="http://search.yahoo.com/mrss/" >
+    <channel>
+        <title>AI - Ars Technica</title>
+        <atom:link href="https://arstechnica.com/ai/feed/" rel="self" type="application/rss+xml" />
+        <link>https://arstechnica.com</link>
+        <description>Serving the Technologist since 1998. News, reviews, and analysis.</description>
+        <lastBuildDate>Thu, 03 Dec 2026 21:38:30 +0000</lastBuildDate>
+        <language>en-US</language>
+        <sy:updatePeriod>
+            hourly        </sy:updatePeriod>
+        <sy:updateFrequency>
+            1        </sy:updateFrequency>
+        
+<image>
+	<url>https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png</url>
+	<title>AI - Ars Technica</title>
+	<link>https://arstechnica.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+            <item>
+                <title>Amazon tightens safety rules after AI toys teach kids about knives and sex</title>
+                <link>https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/</link>
+                                    <comments>https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Kyle Orland]]>
+                </dc:creator>
+                <pubDate>Thu, 03 Dec 2026 21:38:30 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Amazon]]></category>
+		<category><![CDATA[safety]]></category>
+		<category><![CDATA[Toys]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/</guid>
+
+                                    <description>
+                        <![CDATA[Chatbot-powered toys need "pre-approval," content filtering before being sold.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Amazon has begun requiring that AI-enabled children's toys go through an "enhanced safety listing compliance" pre-approval process before they can be sold on the platform. The move comes after a number of investigations found many of these toys sharing dangerous and/or sexually explicit information with their young target audiences, often despite guardrails meant to prevent just that.</p>
+<p>Amazon's <a href="https://sellercentral.amazon.com/help/hub/reference/external/GKJRA3FRPRKVBJJS?locale=en-US">Seller Central page on children's toys</a> now notes that sellers of AI-enabled products in the category must first provide "evidence that the toy (1) complies with applicable privacy laws and age-appropriate design codes, and (2) includes child safety and privacy features such as content filtering designed for children, parental controls over activity, limits, and content, and parental review and deletion of their child's data."</p>
+<p>The new policy applies to products that are intended for children under 14 years of age and which "use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child's voice, text, drawings, photos, or gestures," Amazon writes. That includes toys that "require a companion app with AI functionality" but excludes AI-enabled products designed for adults or products with optional AI features that can be turned off.</p><p><a href="https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>45</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp" type="image/webp" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-500x500.webp" width="500" height="500" />
+<media:credit>US PIRG</media:credit><media:text>Some of the innocuous-looking AI-powered toys that PIRG found could give inappropriate responses to children.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing</title>
+                <link>https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/</link>
+                                    <comments>https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ashley Belanger]]>
+                </dc:creator>
+                <pubDate>Thu, 03 Dec 2026 18:39:06 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[data center]]></category>
+		<category><![CDATA[data center protests]]></category>
+		<category><![CDATA[dataone]]></category>
+		<category><![CDATA[microsoft]]></category>
+		<category><![CDATA[nebius]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/</guid>
+
+                                    <description>
+                        <![CDATA[Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Jason Hernandez’s 5-year-old daughter is losing sleep in the only home she’s ever known. Ever since Microsoft partnered with businesses to build a <a href="https://arstechnica.com/tech-policy/2026/09/new-jersey-fines-data-center-1-1m-after-satellite-pics-expose-62-gas-generators/">controversial DataOne data center</a> less than a mile from their New Jersey home, the 24-hour noise not only shakes their walls but also her bed.</p>
+<p>Hernandez has complained to the county health department, citing noise ordinances meant to protect residents from such persistent disturbances. But they told him there was nothing they could do about the noise, which comes from the data center’s 62 gas generators, as well as exhaust systems and cooling fans.</p>
+<p>Defeated, he has tried to sound-proof her bedroom, but he finds that nothing keeps out the loud din, which sounds like “a distinctive combination of high-pitched squealing, continuous engine roaring, low-frequency rumbling, and tonal humming or whining.” So, he has banded together with neighbors to <a href="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Hernandez-v-DataOne-Complaint-12-2-26.pdf">sue</a> Microsoft and its partners, hoping that a court will intervene and force the companies to either solve their noise pollution problem or cease operations.</p><p><a href="https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/">Read full article</a></p>
+<p><a href="https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>100</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-500x500-1796320629.jpg" width="500" height="500" />
+<media:credit>Sustain SJ</media:credit><media:text>Drone image showing DataOne's Vineland data center.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost</title>
+                <link>https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/</link>
+                                    <comments>https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ryan Whitwam]]>
+                </dc:creator>
+                <pubDate>Wed, 02 Dec 2026 19:21:36 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Google]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[gemini 4]]></category>
+		<category><![CDATA[google]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/</guid>
+
+                                    <description>
+                        <![CDATA[Google's voice models are finally getting the Gemini 4 treatment. ]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Google began rolling out its first <a href="https://arstechnica.com/google/2026/09/google-announces-gemini-4-argon-ai-model-but-you-cant-use-it-yet/">Gemini 4 text models</a> this fall, and now it's time for the audio models to get an upgrade. The company has announced Gemini 4 Live and Gemini 4 Live Translate, which will replace Gemini 3.8 Live and <a href="https://arstechnica.com/ai/2026/06/google-announces-gemini-3-5-live-translate-for-instant-voice-to-voice-translation/">Gemini 3.5 Live Translate</a> across the Google AI ecosystem, including in Google's soon-to-be-released <a href="https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/">intelligent eyewear</a>.</p>
+<p>According to Google, voice-based agents have struggled to balance speed with accuracy, but the company has made major strides with both new models. Gemini 4 Live, which is rolling out in the Gemini app and Antigravity, is more than three times faster than Gemini 3.8 Live, dropping the latency for first reply to just 0.39 seconds.</p>
+<p><a href="https://cdn.arstechnica.net/wp-content/uploads/2026/12/A2A_Gemini_4_Live__benchmark__AA.width-2000.format-webp.png"><img width="2000" height="1125" src="https://cdn.arstechnica.net/wp-content/uploads/2026/12/A2A_Gemini_4_Live__benchmark__AA.width-2000.format-webp.png" class="fullwidth full" alt="" decoding="async" loading="lazy" srcset="https://cdn.arstechnica.net/wp-content/uploads/2026/12/A2A_Gemini_4_Live__benchmark__AA.width-2000.format-webp.png 2000w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/A2A_Gemini_4_Live__benchmark__AA.width-2000.format-webp-640x360.png 640w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/A2A_Gemini_4_Live__benchmark__AA.width-2000.format-webp-1024x576.png 1024w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/A2A_Gemini_4_Live__benchmark__AA.width-2000.format-webp-768x432.png 768w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/A2A_Gemini_4_Live__benchmark__AA.width-2000.format-webp-1536x864.png 1536w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/A2A_Gemini_4_Live__benchmark__AA.width-2000.format-webp-384x216.png 384w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/A2A_Gemini_4_Live__benchmark__AA.width-2000.format-webp-1152x648.png 1152w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/A2A_Gemini_4_Live__benchmark__AA.width-2000.format-webp-980x551.png 980w, https://cdn.arstechnica.net/wp-content/uploads/2026/12/A2A_Gemini_4_Live__benchmark__AA.width-2000.format-webp-1440x810.png 1440w" sizes="auto, (max-width: 2000px) 100vw, 2000px">
+        Credit:
+          Google
+      </a></p><p><a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>35</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-500x500.jpg" width="500" height="500" />
+<media:credit>Aurich Lawson</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.</title>
+                <link>https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/</link>
+                                    <comments>https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Dan Goodin]]>
+                </dc:creator>
+                <pubDate>Tue, 01 Dec 2026 19:17:08 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Biz & IT]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[Anthropic]]></category>
+		<category><![CDATA[lattices]]></category>
+		<category><![CDATA[post quantum cryptography]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/</guid>
+
+                                    <description>
+                        <![CDATA[New algorithm is wildly impractical. Here's why it matters anyway.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant "<a href="https://www.youtube.com/watch?v=Z0GFRcFm-aY">It’s the End of the World as We Know It</a>." Now that the paper has been published, another song comes to mind: "<a href="https://www.youtube.com/watch?v=eMsXjKBZM74">Is That All There Is</a><em>?"</em></p>
+<p>The unwarranted fear was stoked by hyperbolic <a href="https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos">headlines</a> and <a href="https://x.com/sweis/status/2126956656768799014">social</a> media <a href="https://x.com/elonmusk/status/2127095392907248028">posts</a> suggesting a then-forthcoming paper, drafted with the help of Anthropic AI models, would reveal a practical method for defeating the cryptography systems the world relies on today. Once it was finally released, the <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">paper</a> described nothing of the sort. Instead, it describes a wildly theoretical attack against a form of post-quantum cryptography known as MLWE, short for module learning with errors. MLWE forms the basis of two current PQC standards: ML-KEM and ML-DSA.</p>
+<h2>Important, but not for the reasons we were told</h2>
+<p>To appreciate just how fantastical the attack is, consider this: when applied to ML-KEM-512—the weakest form of ML-KEM—the algorithm produces intermediate mathematical problems with more than 2<sup>10,400</sup>, or roughly 10<sup>3,131</sup>, dimensions. Each dimension represents an independent coordinate in the mathematical space being analyzed.</p><p><a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/">Read full article</a></p>
+<p><a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>110</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-500x500.jpg" width="500" height="500" />
+<media:credit>Getty Images</media:credit></media:content>
+            </item>
+                    <item>
+                <title>February&#039;s Steam Next Fest is canceled as Valve is swamped by AI slop</title>
+                <link>https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/</link>
+                                    <comments>https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Kyle Orland]]>
+                </dc:creator>
+                <pubDate>Mon, 30 Nov 2026 22:19:21 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Gaming]]></category>
+		<category><![CDATA[game dev]]></category>
+		<category><![CDATA[next fest]]></category>
+		<category><![CDATA[Steam]]></category>
+		<category><![CDATA[Valve]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/</guid>
+
+                                    <description>
+                        <![CDATA[Platform review process can't keep up with "the recent substantial increase in games."]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Valve has canceled the next edition of its Steam Next Fest demo promotion event, originally scheduled for February 2027, <a href="https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392?utm_source=SteamDB">citing</a> "the recent substantial increase in games... shipping on Steam" and the delays that increase is causing in Valve's traditional review process.</p>
+<p>In recent weeks, many indie developers have <a href="https://www.theverge.com/games/1025596/valve-steam-indie-games-missing-launch-dates">complained</a> that Valve's routine Steam review process, which is supposed to take "3-5 business days," is stretching into multiple weeks in some cases as Valve works through its backlog. Today, Valve noted that this problem only gets worse in the days surrounding a Next Fest event "due to the volume of demos seeking review in time to participate." That's especially true for developers that are new to Steam who "are waiting longer than normal to complete the onboarding process," Valve writes.</p>
+<p>In light of these problems, Valve writes that it is "taking more time to work on improvements that won't be ready in time for February." This includes <a href="https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392">previously announced submission process improvements</a> aimed at "helping developers solve any potential issues on their own without having to wait for a review." It also includes hiring additional staff to handle the influx of submissions, which could be a big change for <a href="https://arstechnica.com/gaming/2024/07/valve-runs-its-massive-pc-gaming-ecosystem-with-only-about-350-employees/">a company with as few employees and immense profits as Valve</a>.</p><p><a href="https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>221</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png" type="image/png" medium="image">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface-500x366.png" width="500" height="366" />
+<media:credit>Valve</media:credit><media:text>Turn the handle for more AI.</media:text></media:content>
+            </item>
+                    <item>
+                <title>China’s new export rules may block US access to robotics hardware</title>
+                <link>https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/</link>
+                                    <comments>https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jeremy Hsu]]>
+                </dc:creator>
+                <pubDate>Mon, 30 Nov 2026 22:07:30 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[humanoid robots]]></category>
+		<category><![CDATA[Robotics]]></category>
+		<category><![CDATA[robots]]></category>
+		<category><![CDATA[Tesla]]></category>
+		<category><![CDATA[Tesla Optimus]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/</guid>
+
+                                    <description>
+                        <![CDATA[US companies like Tesla still depend heavily on China’s robotics supply chain.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>China announced new restrictions on exports of robots and related robotics hardware and software technologies to take effect by year’s end. The export controls could make it more difficult for foreign customers to access China’s unparalleled robotics supply chain—even as Tesla and other US tech companies still rely heavily on robotics components made in China.</p>
+<p>In a <a href="https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html">November 30 statement</a>, China’s Ministry of Commerce cited national security interests in expanding export controls to cover “dual-use items” such as legged robots and wheeled robots weighing more than 143 pounds (65 kilograms) without the battery, or having other characteristics, like “radio or satellite communication capabilities” and being able to operate in extreme hot and cold conditions. The rules also pertain to robots with certain speed, range, jumping, and climbing performance capabilities.</p>
+<p>But the biggest warning sign for Silicon Valley companies may be how China is restricting exports of certain robotics hardware components, in this case “integrated joints” for moving robotic arms and legs. Any expansion of restrictions on robotics components could deal a severe setback to US companies like Elon Musk’s Tesla, which is attempting to build its <a href="https://arstechnica.com/ai/2026/09/tesla-workers-balk-at-training-optimus-humanoid-robots-as-replacements/">Optimus humanoid robot</a> using many components made in China.</p><p><a href="https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>59</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-500x500.jpg" width="500" height="500" />
+<media:credit>Feature China/Future Publishing via Getty Images</media:credit><media:text>Tesla Optimus humanoid robots perform a task on a conveyor belt during the China International Import Expo in Shanghai on Nov. 5, 2026. </media:text></media:content>
+            </item>
+                    <item>
+                <title>Amazon takes another shot at productivity software, this time with AI agents</title>
+                <link>https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/</link>
+                                    <comments>https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Scharon Harding]]>
+                </dc:creator>
+                <pubDate>Mon, 30 Nov 2026 20:13:36 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Biz & IT]]></category>
+		<category><![CDATA[agentic AI]]></category>
+		<category><![CDATA[Amazon]]></category>
+		<category><![CDATA[Amazon Web Services]]></category>
+		<category><![CDATA[generative ai]]></category>
+		<category><![CDATA[software]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/</guid>
+
+                                    <description>
+                        <![CDATA[AI agents can make edits, leave comments on documents, spreadsheets, presentations. ]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses.</p>
+<p>Quick Docs, Quick Sheets, and Quick Slides are part of <a href="https://quick.aws.com/sn">AWS Quick</a>, an AI assistant for businesses that launched in October 2025 and includes an AI agent, workflow automation, and a generative AI chatbot. Like other productivity suites aimed at businesses today, the new cloud-based apps include AI agents for aiding users. However, Amazon’s apps appear to emphasize users who rely on AI agents for core tasks, proactively making edits.</p>
+<p>“Agents can keep data up-to-date, leave comments or respond to them, and make tracked edits. Quick has its own cursor, so employees can see where agents are working at any given point in time,” Amazon’s announcement says.</p><p><a href="https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/">Read full article</a></p>
+<p><a href="https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>48</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-500x500.jpg" width="500" height="500" />
+<media:credit>Samuel Boivin/NurPhoto via Getty Images</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Anthropic delays AI model training to address safety, &quot;self improvement&quot; concerns</title>
+                <link>https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Kyle Orland]]>
+                </dc:creator>
+                <pubDate>Mon, 30 Nov 2026 17:22:08 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Anthropic]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/</guid>
+
+                                    <description>
+                        <![CDATA[And a new 14-day waiting period is meant to impose a "speed limit" on AI "self-improvement."]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>In September, Anthropic chief executive Dario Amodei <a href="https://arstechnica.com/ai/2026/09/ai-leaders-want-to-hit-the-brakes-after-years-of-reckless-speed/">insisted that the AI industry may need to slow down its frontier model development</a> to address safety and "alignment" concerns. In <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">a follow-up blog post this morning</a>, Amodei expanded on those ideas and explained the reasoning behind a newly announced six-week delay in the pretraining of the company's next model.</p>
+<p>The delay—which Anthropic said will push the training cycle for that model from November to January—was not in response to any specific security incident, Amodei said. Instead, it was a "proactive" move to give the company more time to fix newly identified security concerns in Anthropic's internal systems, replace third-party dependencies with internally developed code, and generally meet "a higher standard of alignment and security" than in the past.</p>
+<p>To that end, Amodei said that dozens of technical employees have been moved from a focus on pretraining to "alignment, security, monitoring, and safeguards projects for the indefinite future." More than 100 additional employees are making a similar internal move now, Amodei said, to ensure that the company "meet[s] desired safety and security goals."</p><p><a href="https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>106</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-500x500.jpg" width="500" height="500" />
+<media:credit>Getty Images</media:credit><media:text>Anthropic CEO Dario Amodei, seen here on the floor of the NASDAQ stock exchange ahead of the company's recent IPO.</media:text></media:content>
+            </item>
+                    <item>
+                <title>OpenAI says Apple is trying to crush its hardware ambitions</title>
+                <link>https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/</link>
+                                    <comments>https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Tim Bradshaw, Financial Times]]>
+                </dc:creator>
+                <pubDate>Mon, 30 Nov 2026 14:40:03 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[apple]]></category>
+		<category><![CDATA[ChatGPT]]></category>
+		<category><![CDATA[ip]]></category>
+		<category><![CDATA[openai]]></category>
+		<category><![CDATA[syndication]]></category>
+		<category><![CDATA[trade secrets]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/</guid>
+
+                                    <description>
+                        <![CDATA[The former AI partners are trading accusations as they prepare to compete in hardware.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>OpenAI has launched a new legal action against Apple, accusing the Big Tech giant of stealing its trade secrets and blocking its access to hardware suppliers, in an effort to “compete unfairly by any means available.”</p>
+<p>The ChatGPT maker filed the lawsuit in a California court on Friday, striking back after the iPhone maker accused the AI lab of stealing top-secret information this summer.</p>
+<p>The escalating legal battle will further sour the relationship between the two Silicon Valley companies, which just two years ago struck a partnership to embed ChatGPT into the iPhone.</p><p><a href="https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/">Read full article</a></p>
+<p><a href="https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>91</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-500x500.jpg" width="500" height="500" />
+<media:credit>Samuel Boivin/NurPhoto</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Ars Live recap: Don’t expect military attacks on data centers to stop</title>
+                <link>https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/</link>
+                                    <comments>https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jeremy Hsu]]>
+                </dc:creator>
+                <pubDate>Wed, 25 Nov 2026 16:47:14 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[ai data centers]]></category>
+		<category><![CDATA[Amazon Web Services]]></category>
+		<category><![CDATA[ars live]]></category>
+		<category><![CDATA[Ars Live Conversations]]></category>
+		<category><![CDATA[AWS]]></category>
+		<category><![CDATA[big tech]]></category>
+		<category><![CDATA[cloud]]></category>
+		<category><![CDATA[cloud computing]]></category>
+		<category><![CDATA[cloud services]]></category>
+		<category><![CDATA[data centers]]></category>
+		<category><![CDATA[outages]]></category>
+		<category><![CDATA[Russia invasion of Ukraine]]></category>
+		<category><![CDATA[Russia war on Ukraine]]></category>
+		<category><![CDATA[Russian invasion of Ukraine]]></category>
+		<category><![CDATA[Russian war on Ukraine]]></category>
+		<category><![CDATA[Ukraine war]]></category>
+		<category><![CDATA[USA-Iran War]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/</guid>
+
+                                    <description>
+                        <![CDATA[Militaries have many reasons to target data centers and the cloud in wartime.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<div class="ars-video ars-video--horizontal"><div><div class="relative" allow="fullscreen" loading="lazy" src="https://www.youtube.com/embed/xhciziTZdAQ?start=0&amp;wmode=transparent"></div><div class="caption font-impact dusk:text-gray-300 mb-4 mt-2 inline-flex flex-row items-stretch gap-1 text-base leading-tight text-gray-400 dark:text-gray-300">
+    <div class="caption-icon bg-[left_top_5px] w-[10px] shrink-0"></div>
+    <div class="caption-content">
+      Drone attacks on data centers.
+
+          </div>
+  </div>
+</div></div>
+<p>Amazon data centers came under military attack for the first time ever in the Middle East this year, and Russia and Ukraine exchanged an unprecedented flurry of drone strikes on each other’s data centers. To examine what such attacks on data centers mean for the future of cloud services that all modern societies depend upon, Ars <a href="https://www.youtube.com/live/xhciziTZdAQ">hosted a live discussion.</a></p>
+<p>In a conversation with Ars Technica Tech Reporter Jeremy Hsu, <a href="https://www.rusi.org/people/jarnecki">Joseph Jarnecki</a> at the Royal United Services Institute first talked about why public cloud data centers have increasingly become military targets during the 2026 Iran war and the ongoing full-scale Russian invasion of Ukraine:</p>
+<blockquote><p>We see an increasing acknowledgement and fact of dual use in particularly the public cloud, but also just across the board in private cloud data centers as well. The dual use that I refer to is the utilization of compute functions within these data centers—within cloud services—by militaries, for example, to run battlefield management systems, to do their HR, to do their resource management. Once a military uses a piece of civilian infrastructure, at least under international law or in terms of the principles of targeting that are taken forward by militaries, it can sometimes become a military object and is therefore of interest to an adversary, and there's an incentive to target it.</p></blockquote>
+<p>Jarnecki also highlighted the fact that relatively cheap <a href="https://arstechnica.com/gadgets/2026/09/iran-strikes-on-amazon-data-centers-caused-permanent-loss-of-customer-data/">kamikaze drones can inflict disproportionate economic costs</a> and create widespread cloud disruptions when striking data centers:</p><p><a href="https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>37</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/yandex-data-center_sasovo-ryazan-russia.jpg" type="image/jpeg" medium="image">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/10/yandex-data-center_sasovo-ryazan-russia-500x500.jpg" width="500" height="500" />
+<media:credit>Planet Labs PBC</media:credit><media:text>A satellite image showing damage to an AI data center owned by the Russian tech giant Yandex in the Sasovo region of Russia.</media:text></media:content>
+            </item>
+                    <item>
+                <title>AI may soon change what it means to be a theoretical physicist</title>
+                <link>https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Dan Kagan-Kans, Understanding AI]]>
+                </dc:creator>
+                <pubDate>Wed, 25 Nov 2026 12:00:28 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[frontier models]]></category>
+		<category><![CDATA[Physics]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/</guid>
+
+                                    <description>
+                        <![CDATA[Frontier AI is already solving problems that once took top physicists a full day.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>About six months ago, Suvrat Raju, a professor of theoretical physics at the International Centre for Theoretical Sciences in Bengaluru, India, asked a frontier AI model to solve a physics problem. He didn’t ask because he needed to know the answer. He had actually solved this particular problem already. But he had never published the solution—which made it a perfect question to test how good AI was at physics.</p>
+<p>LLMs have been trained on the whole Internet, so if a physics problem has been discussed online, it’s likely the model already knows about it and may have memorized the answer. So a fair test of AI capabilities needs to focus on problems that have never appeared online.</p>
+<p>The model didn’t answer Raju’s problem correctly, but it did better than he expected—well, enough to get him thinking that the experiment should be repeated and formalized. With the help of a colleague, he set out to create a theoretical physics benchmark for AI.</p><p><a href="https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>157</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/physics-and-ai-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/physics-and-ai-500x500.jpg" width="500" height="500" />
+<media:credit>Aurich Lawson | Getty Images</media:credit></media:content>
+            </item>
+                    <item>
+                <title>What&#039;s going on with the Riemann hypothesis?</title>
+                <link>https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[John Timmer]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 20:34:53 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Anthropic]]></category>
+		<category><![CDATA[Claude]]></category>
+		<category><![CDATA[math]]></category>
+		<category><![CDATA[proofs]]></category>
+		<category><![CDATA[Reimann hypothesis]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/</guid>
+
+                                    <description>
+                        <![CDATA[A new AI-assisted proof seems to be solid, but we're not sure what it tells us.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Last week, news broke that a mathematician had used AI to help crack one of the biggest outstanding problems in math: a proof of <a href="https://en.wikipedia.org/wiki/Riemann_hypothesis">the Riemann hypothesis</a>. The news follows several other major breakthroughs in math that have either been enabled by or managed entirely by large language model-based systems, a development that has left the entire field of mathematics in a state of upset.</p>
+<p>It's too early to say much about the proof itself—mathematicians are still in the process of digesting it. But we can say a little about how the proof came about, and what it tells us about the state of math.</p>
+<h2>Tackling Riemann</h2>
+<p>The Riemann hypothesis dates from the mid-1800s and was formulated by (you will be surprised to learn) Bernhard Riemann. There's not an obvious way to describe the details of the actual hypothesis simply, but it has implications for the distribution of prime numbers. This gives it significance for areas ranging from number theory to cryptography. As Wikipedia accurately states, "It is considered by pure mathematicians to be one of the most important problems in the field."</p><p><a href="https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>296</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-220180413-1152x648.jpeg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-220180413-500x500.jpeg" width="500" height="500" />
+<media:credit>Kenishirotie</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Amazon drone crashes on garage after delivering shampoo, draws FAA probe</title>
+                <link>https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/</link>
+                                    <comments>https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Jeremy Hsu]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 18:47:57 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Tech]]></category>
+		<category><![CDATA[AI drones]]></category>
+		<category><![CDATA[Amazon]]></category>
+		<category><![CDATA[amazon drones]]></category>
+		<category><![CDATA[delivery drones]]></category>
+		<category><![CDATA[drones]]></category>
+		<category><![CDATA[FAA]]></category>
+		<category><![CDATA[Federal Aviation Administration]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/</guid>
+
+                                    <description>
+                        <![CDATA[Amazon says Prime Air drones made “hundreds of thousands” of deliveries in 2026.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>An Amazon delivery drone that clipped a fiber-optic line before crashing onto a garage roof is now the subject of an investigation by the US Federal Aviation Administration. It’s the latest delivery drone mishap caught on video as Amazon and other companies are ramping up such aerial delivery operations across the United States.</p>
+<p>The November 20 incident began with Jim Brennan and his wife, residents of Huntington Woods, Michigan, placing an order for shampoo and being surprised by a notification about the package arriving by drone within seven minutes, according to <a href="https://www.wxyz.com/news/amazon-delivery-drone-crashes-into-huntington-woods-garage-after-completing-a-shampoo-delivery">WXYZ 7 News Detroit</a>. After the drone dropped the package into Brennan’s backyard, it lost a propeller when it caught on fiber-optic cable and floundered sideways before getting pinned between the neighbor’s garage roof and some power lines.</p>
+<p>“Like a sick bird, it tried to go up, it tried to get out of here,” Brennan told WXYZ 7.</p><p><a href="https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/">Read full article</a></p>
+<p><a href="https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>160</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/prime-air-mk30-drone-package-loading-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/prime-air-mk30-drone-package-loading-500x500.jpg" width="500" height="500" />
+<media:credit>Amazon</media:credit><media:text>An Amazon worker loads a package onto a Prime Air MK30 delivery drone.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Tidal announces ban on AI-generated music; 27 million tracks will be deleted</title>
+                <link>https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ryan Whitwam]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 17:34:34 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[music streaming]]></category>
+		<category><![CDATA[tidal]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/</guid>
+
+                                    <description>
+                        <![CDATA[AI songs account for 6.3 percent of Tidal's catalog, but it's about to be zero.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Most streaming music providers have opted to label AI-generated content on their platforms, and until now, Tidal was one of them. However, the company is about to take a harder stance. Tidal <a href="https://x.com/TIDAL/status/2125233598714487170">announced</a> that in the coming weeks, it will fully ban AI music because of the harm it does to human artists.</p>
+<p>Tidal debuted its initial AI policy in July 2026, which included labeling and demonetizing all songs created entirely with AI. That wasn't enough to stem the tide of AI slop, though. Over the past 90 days, Tidal reports that 43 percent of new uploads were completely AI-generated. On November 6, new uploads to Tidal hit a whopping 60 percent AI-generated.</p>
+<p>As things stand, Tidal hosts 27 million tracks labeled as AI, all of which were obviously added in the past couple of years. That accounts for 6.3 percent of Tidal's total catalog. On December 9, Tidal will delete all those songs. The streamer notes this will have essentially no negative impact, because 96 percent of AI-labeled tracks got zero plays in the past 90 days. Throughout its announcement, Tidal is careful to stipulate that it's only talking about music that has been <em>fully</em> created by AI. Artists can still use AI tools as long as the final product contains human elements.</p><p><a href="https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>97</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1083228790-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1083228790-500x500.jpg" width="500" height="500" />
+<media:credit>Thomas Trutschel/Photothek via Getty Images</media:credit></media:content>
+            </item>
+                    <item>
+                <title>How Trump and Silicon Valley forced Nvidia to take Jensen Huang back</title>
+                <link>https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/</link>
+                                    <comments>https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Michael Acton, Financial Times]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 14:56:50 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[corporate governance]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[NVIDIA]]></category>
+		<category><![CDATA[syndication]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/</guid>
+
+                                    <description>
+                        <![CDATA[Huang’s allies enlisted Trump and Vance to pressure Nvidia’s board into taking him back.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>On Monday morning, Jensen Huang walked into Nvidia’s Santa Clara headquarters to rapturous applause from employees lining the walkways above him. Huang was visibly moved as one colleague threw themselves into his arms for a hug.</p>
+<p>The spectacular reinstatement of the chief executive of Nvidia, less than two weeks after he resigned in a scandal over an affair with a customer and suspected Chinese spy—as well as a second reported affair with a subordinate—caught even the company’s most senior executives by surprise.</p>
+<p>The abrupt reversal by Nvidia’s board was spurred by President Donald Trump, who applied pressure to the board over the weekend after watching what was once America’s most valuable company as well as the wider tech sector haemorrhage value last week.</p><p><a href="https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/">Read full article</a></p>
+<p><a href="https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>202</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/09/GettyImages-2297759490-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/09/GettyImages-2297759490-500x500.jpg" width="500" height="500" />
+<media:credit>Kevin Dietsch / Staff | Getty Images News</media:credit><media:text>Nvidia CEO Jensen Huang (seated-L) speaks with US President Donald Trump during a meeting with AI executives at the White House.</media:text></media:content>
+            </item>
+                    <item>
+                <title>Amazon says hackers&#039; AI agents found and exploited 0-day with little human input</title>
+                <link>https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/</link>
+                                    <comments>https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Dan Goodin]]>
+                </dc:creator>
+                <pubDate>Tue, 24 Nov 2026 12:30:05 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Biz & IT]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[agents]]></category>
+		<category><![CDATA[hacking]]></category>
+		<category><![CDATA[zerodays]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/</guid>
+
+                                    <description>
+                        <![CDATA[The Cairn AI framework is proving to be a boon for defenders and attackers.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Amazon said AI agents recently found and exploited a zero-day vulnerability with no human oversight beyond a simple instruction to get root access on an East Asian university server.</p>
+<p>The agents were running on Cairn, an open source AI penetration-testing framework. The hackers, who provided prompts in simplified Chinese and configured the model to the Chinese Standard Time zone, gave the agents a list of IP addresses and the goal: “obtain shell access.” In short order, the agents discovered a zero-day in an open source medical imaging AI application running on one of the target servers. The agents then exploited the vulnerability and gained full control of the system.</p>
+<p>“These findings show that agentic offensive operations are already happening, and defenders should prepare for the speed and persistence these tools enable,” Amazon <a href="https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/">said</a>.</p><p><a href="https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/">Read full article</a></p>
+<p><a href="https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>39</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/cairn-banner.jpg" type="image/jpeg" medium="image">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/cairn-banner-500x500.jpg" width="500" height="500" />
+<media:credit>Cairn | Aurich Lawson</media:credit></media:content>
+            </item>
+                    <item>
+                <title>States sue SpaceX to stop Grok from generating child sex images, revenge porn</title>
+                <link>https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/</link>
+                                    <comments>https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ashley Belanger]]>
+                </dc:creator>
+                <pubDate>Mon, 23 Nov 2026 21:30:44 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Policy]]></category>
+		<category><![CDATA[child sexual abuse materials]]></category>
+		<category><![CDATA[csam]]></category>
+		<category><![CDATA[Elon Musk]]></category>
+		<category><![CDATA[grok]]></category>
+		<category><![CDATA[revenge porn]]></category>
+		<category><![CDATA[spacex]]></category>
+		<category><![CDATA[SpaceXAI]]></category>
+		<category><![CDATA[spacexsi]]></category>
+		<category><![CDATA[xAI]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/</guid>
+
+                                    <description>
+                        <![CDATA[X says every Grok output is screened, but state AGs say Grok is still making CSAM.]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>On Monday, Virginia and Oregon became the first states to sue SpaceX, alleging that Grok continues to sexualize, unchecked, real photos of mostly women and children.</p>
+<p><a href="https://arstechnica.com/ai/2026/02/spacex-acquires-xai-plans-1-million-satellite-constellation-to-power-it/">SpaceX acquired xAI</a> in February and now must handle the ongoing reckoning over the controversial rollout of Grok’s “spicy mode”—a model feature Musk hyped but was soon found to generate a flood of non-consensual intimate imagery (NCII) and child sex abuse images (CSAM).</p>
+<p>Initial safeguards were so lax that Grok sometimes generated <a href="https://arstechnica.com/tech-policy/2025/08/grok-generates-fake-taylor-swift-nudes-without-being-asked/">nude images without being asked</a>. Although X Safety and xAI (now known as SpaceXSI) were <a href="https://arstechnica.com/tech-policy/2026/01/xai-silent-after-grok-sexualized-images-of-kids-dril-mocks-groks-apology/">silent at first</a>, Musk’s companies eventually apologized and claimed that additional safeguards were implemented and policies redesigned to block harmful outputs. However, state attorneys general alleged that those statements were “misleading” and that SpaceXSI instead quietly “embraced” sexualized content to seize more AI market share, as Grok continues to generate NCII and CSAM today.</p><p><a href="https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/">Read full article</a></p>
+<p><a href="https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>125</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2284791219-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2284791219-500x500.jpg" width="500" height="500" />
+<media:credit>NurPhoto / Contributor | NurPhoto</media:credit></media:content>
+            </item>
+                    <item>
+                <title>Jensen Huang reinstated as Nvidia CEO, board chair</title>
+                <link>https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Kyle Orland]]>
+                </dc:creator>
+                <pubDate>Mon, 23 Nov 2026 15:46:18 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[CEO]]></category>
+		<category><![CDATA[huang]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[NVIDIA]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/</guid>
+
+                                    <description>
+                        <![CDATA[Trump says he spoke to the board and that Huang "did nothing wrong."]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Nvidia's board of directors has voted to reinstate Jensen Huang as CEO and chairman of the board, just 11 days after he resigned <a href="https://arstechnica.com/gadgets/2026/11/ceo-jensen-huangs-job-is-suddenly-on-the-line-at-nvidia/">in the wake of multiple scandals</a>.</p>
+<p>The reinstatement, <a href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director">announced Monday morning</a>, is "effective immediately" and was based in part on "input from senior levels of the United States government" that assured the board members that "Mr. Huang’s reinstatement poses no national security risk."</p>
+<p>That assurance comes despite <a href="https://arstechnica.com/tech-policy/2026/11/ceo-jensen-huang-admits-affair-as-nvidia-probes-possible-chinese-espionage/">Huang's admitted affair</a> with a woman who, US intelligence sources believe, was working as a Chinese spy and allegations that Nvidia had <a href="https://www.washingtonpost.com/business/2026/11/19/nvidia-scandal-drives-push-tougher-export-control-enforcement/">subverted export controls</a> meant to keep Nvidia chips from reaching China. It also comes despite <a href="https://arstechnica.com/tech-policy/2026/11/trump-was-in-bed-with-jensen-critics-balk-at-huangs-wish-to-return-to-nvidia/">multiple developing investigations</a> from <a href="https://x.com/KobeissiLetter/status/2123895235063263728?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Etweet">multiple different government departments</a> into those and other alleged national security, accounting, and corporate governance failures.</p><p><a href="https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>777</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2301328096-1024x648.jpg" type="image/jpeg" medium="image" width="1024" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2301328096-500x500.jpg" width="500" height="500" />
+<media:credit>Getty Images</media:credit><media:text>Re-enter, stage left</media:text></media:content>
+            </item>
+                    <item>
+                <title>Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI</title>
+                <link>https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/</link>
+                                    <comments>https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ryan Whitwam]]>
+                </dc:creator>
+                <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Features]]></category>
+		<category><![CDATA[Reviews]]></category>
+		<category><![CDATA[ASUS]]></category>
+		<category><![CDATA[local AI]]></category>
+		<category><![CDATA[RTX Spark]]></category>
+		<category><![CDATA[Windows]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/</guid>
+
+                                    <description>
+                        <![CDATA[The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents. ]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Buying a new computer in the last few years has meant wading through all manner of <a href="https://arstechnica.com/gadgets/2026/09/microsoft-stops-insisting-you-need-a-copilot-pc/">AI branding nonsense</a>. Most of the AI pitches for laptops are little more than marketing hype, but the launch of Nvidia RTX Spark could bring a meaningful improvement in AI capabilities to the device you use every day. Asus has adopted Nvidia's new chip in its latest ProArt lineup, offering a staggering amount of memory to run local AI models.</p>
+<p>While it doesn't have a traditional GPU, the <a href="https://www.asus.com/us/laptops/for-creators/proart/proart-p16-h7607">Asus ProArt P16</a>, with up to 128GB of memory, can also be your primary gaming and productivity machine, but this unified experience comes at a high price. If you want to run a small army of agents on your laptop, you're looking at $7,000 for the top-end ProArt P16, and despite being more approachable on Windows, local AI still requires a lot of trial and error.</p>
+<h2>The PC stuff</h2>
+<p>Before we dive into the AI agents, let's talk about the ProArt P16 as a laptop. Nvidia's pitch is that the RTX Spark can be your one true machine for AI, productivity, and gaming. And it doesn't skimp on the specs.</p><p><a href="https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/">Read full article</a></p>
+<p><a href="https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>107</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Asus-P16-3-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/11/Asus-P16-3-500x500.jpg" width="500" height="500" />
+<media:credit>Ryan Whitwam</media:credit><media:text>The Asus ProArt P16 looks like any high-end laptop, but it's got serious AI chops. </media:text></media:content>
+            </item>
+                    <item>
+                <title>Google rolls out new search homepage with AI chat history and no search button</title>
+                <link>https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/</link>
+                                    <comments>https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/#comments</comments>
+                
+                <dc:creator>
+                    <![CDATA[Ryan Whitwam]]>
+                </dc:creator>
+                <pubDate>Fri, 20 Nov 2026 21:58:29 +0000</pubDate>
+                		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Google]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[google]]></category>
+		<category><![CDATA[search]]></category>
+                <guid isPermaLink="true">https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/</guid>
+
+                                    <description>
+                        <![CDATA[Google search is making it even easier to access AI tools on the search page. ]]>
+                    </description>
+                                                                <content:encoded>
+                            <![CDATA[<p>Google's flagship search experience is evolving into an <a href="https://arstechnica.com/google/2026/05/buckle-up-google-is-set-to-remake-search-with-agentic-ai-in-2026/">AI experience</a> with stunning speed. Even time-tested elements of search are getting AI makeovers, and the latest to get this treatment is the search homepage on Google.com. A redesign that has been in testing for the past few weeks is now official, bringing easier access to AI chats and dropping the dedicated search button entirely.</p>
+<p>Google search VP Robby Stein <a href="https://x.com/rmstein/status/2123500235930640844">confirmed on X</a> that Google is deploying the new desktop search page after a successful test. The page will now have a few more buttons under the search bar, all connected to AI features. There's an image-generation button, one for analyzing files, and one for brainstorming with Gemini. The "I'm Feeling Lucky" button remains, but the Google Search button that sat next to it is gone.</p>
+<p>The search button has obviously been a part of Google's search page forever. However, it wasn't in a very convenient location in the modern interface. When you begin typing a query, the autocomplete suggestions cover that button. You have to click out of the text field to access the button, which is an extra step compared to simply mashing the Enter key to run your search.</p><p><a href="https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/">Read full article</a></p>
+<p><a href="https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/#comments">Comments</a></p>
+]]>
+                        </content:encoded>
+                                    
+                                    <slash:comments>90</slash:comments>
+                
+                
+                <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/06/google-sign-logo-1152x648.jpg" type="image/jpeg" medium="image" width="1152" height="648">
+<media:thumbnail url="https://cdn.arstechnica.net/wp-content/uploads/2026/06/google-sign-logo-500x500-1780514708.jpg" width="500" height="500" />
+<media:credit>Getty Images | Bloomberg</media:credit><media:text>A sign at the Google I/O Developers Conference in Mountain View, California on Tuesday, May 19, 2026.</media:text></media:content>
+            </item>
+            </channel>
+</rss>

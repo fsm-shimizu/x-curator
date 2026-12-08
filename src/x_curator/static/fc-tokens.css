@@ -1,0 +1,158 @@
+/* fsm-client の値の写し（/Users/yshimizu/Desktop/fsm/TOOLS/fsm-client/docs/design-system/tokens.css、fsm-client fa0d6c965d）。手で直さない。写し直すときはファイルごと差し替える。 */
+/* fsm-client の値の写し（node docs/design-system/build.mjs が作る。手で直さない）。
+   正本は TOOLS/fsm-kernel/ui/type.css・tokens.css と TOOLS/fsm-client/ui/app.css の冒頭の :root。
+   書体の読み込み（Noto Sans JP）は fonts.css に分けた。 */
+
+/* ---- fsm-kernel/ui/type.css ---- */
+:root{
+  --fc-font-sans:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",Meiryo,sans-serif;
+  --fc-fs-meta:12px;
+  --fc-fs-sm:13px;
+  --fc-fs-base:14px;
+  --fc-fs-lg:17px;
+  --fc-fs-title:22px;
+  --fc-fw-regular:400;
+  --fc-fw-medium:500;
+  --fc-fw-bold:700;
+}
+
+/* 共通 UI ガイド（web-ui-baseline.md）の基本。詳細度 0 なので製品の指定が勝つ */
+:where(html,body){overscroll-behavior-y:none;}
+
+/* ---- fsm-kernel/ui/tokens.css ---- */
+/* fsm-kernel の共有値。commentor/runtime/tokens.css の --cmt-* を写し、文字の段だけは ui/type.css に置く。 */
+:root{
+  /* 1. 基本の値 */
+  --cmt-blue-600:#3045B1;
+  --cmt-blue-700:#2441B1;
+  --cmt-white:#FFFFFF;
+  --cmt-neutral-950:#171717;
+  --cmt-neutral-700:#525252;
+  --cmt-neutral-500:#666666;
+  --cmt-neutral-450:#737373;
+  --cmt-neutral-200:#E5E5E5;
+  --cmt-neutral-50:#FAFAFA;
+  --cmt-neutral-900:#1A1A1A;
+  --cmt-green-700:#1F7A55;
+  --cmt-green-50:#E7F3EC;
+  --cmt-amber-700:#8A5A00;
+  --cmt-amber-50:#FBF3DC;
+  --cmt-red-700:#C0242F;
+  --cmt-red-50:#FCEBEC;
+  --cmt-accent-rgb:48 69 177;
+  --cmt-shadow-rgb:0 0 0;
+  --cmt-white-rgb:255 255 255;
+  --cmt-mark-rgb:255 218 92;
+  --cmt-mark-edge-rgb:199 139 20;
+
+  /* 2. 色の意味の名前（明るい面） */
+  --cmt-text:var(--cmt-neutral-950);
+  --cmt-text-secondary:var(--cmt-neutral-700);
+  --cmt-text-muted:var(--cmt-neutral-500);
+  --cmt-text-inverse:var(--cmt-white);
+  --cmt-surface:var(--cmt-white);
+  --cmt-surface-sunken:var(--cmt-neutral-50);
+  --cmt-fill:rgb(var(--cmt-shadow-rgb) / .04);
+  --cmt-fill-strong:rgb(var(--cmt-shadow-rgb) / .07);
+  --cmt-border-subtle:rgb(var(--cmt-shadow-rgb) / .07);
+  --cmt-border:rgb(var(--cmt-shadow-rgb) / .11);
+  --cmt-backdrop:rgb(var(--cmt-shadow-rgb) / .4);
+  --cmt-accent:var(--cmt-blue-600);
+  --cmt-accent-hover:var(--cmt-blue-700);
+  --cmt-accent-subtle:rgb(var(--cmt-accent-rgb) / .08);
+  --cmt-accent-light:rgb(var(--cmt-accent-rgb) / .25);
+  --cmt-success:var(--cmt-green-700);
+  --cmt-success-surface:var(--cmt-green-50);
+  --cmt-warning:var(--cmt-amber-700);
+  --cmt-warning-surface:var(--cmt-amber-50);
+  --cmt-danger:var(--cmt-red-700);
+  --cmt-danger-surface:var(--cmt-red-50);
+  --cmt-info:var(--cmt-accent);
+  --cmt-info-surface:var(--cmt-accent-subtle);
+  --cmt-closed:var(--cmt-neutral-450);
+  --cmt-mark:rgb(var(--cmt-mark-rgb) / .36);
+
+  /* 3. 暗い面 */
+  --cmt-dark-surface:var(--cmt-neutral-900);
+  --cmt-dark-text:var(--cmt-white);
+  --cmt-dark-text-secondary:rgb(var(--cmt-white-rgb) / .72);
+  --cmt-dark-text-muted:rgb(var(--cmt-white-rgb) / .6);
+  --cmt-dark-line:rgb(var(--cmt-white-rgb) / .12);
+  --cmt-dark-fill:rgb(var(--cmt-white-rgb) / .08);
+  --cmt-dark-fill-strong:rgb(var(--cmt-white-rgb) / .14);
+  --cmt-dark-focus-outline:2px solid var(--cmt-white);
+
+  /* 4. 書体以外の共有値。文字の段は ui/type.css に置く。 */
+  --cmt-font-sans:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",Meiryo,sans-serif;
+  --cmt-font-mono:ui-monospace,"SF Mono",Menlo,monospace;
+  --cmt-font-date:var(--cmt-font-sans);
+  --cmt-lh-body:1.65;
+  --cmt-lh-tight:1.3;
+  --cmt-tracking-head:-.02em;
+  --cmt-fw-regular:400;
+  --cmt-fw-medium:500;
+  --cmt-fw-bold:700;
+  --cmt-fw-num:600;
+  --cmt-sp-0h:2px;
+  --cmt-sp-1:4px;
+  --cmt-sp-1h:6px;
+  --cmt-sp-2:8px;
+  --cmt-sp-2h:10px;
+  --cmt-sp-3:12px;
+  --cmt-sp-4:16px;
+  --cmt-sp-5:20px;
+  --cmt-sp-6:24px;
+  --cmt-sp-8:32px;
+  --cmt-r-xs:4px;
+  --cmt-r-sm:6px;
+  --cmt-r-md:10px;
+  --cmt-r-full:9999px;
+  --cmt-float-edge:1.5px solid var(--cmt-white);
+  --cmt-dark-float-edge:1px solid rgb(var(--cmt-white-rgb) / .16);
+  --cmt-shadow-xs:0 1px 2px rgb(var(--cmt-shadow-rgb) / .04);
+  --cmt-shadow-float:0 2px 6px rgb(var(--cmt-shadow-rgb) / .22);
+  --cmt-shadow-header:0 1px 0 var(--cmt-border), 0 4px 12px rgb(var(--cmt-shadow-rgb) / .12);
+  --cmt-shadow-overlay:0 8px 24px rgb(var(--cmt-shadow-rgb) / .24);
+  --cmt-toolbar-h:40px;
+  --cmt-toolbar-clearance:calc(var(--cmt-sp-4) + var(--cmt-toolbar-h) + var(--cmt-sp-2));
+  --cmt-tap:44px;
+  --cmt-focus-outline:2px solid var(--cmt-accent);
+  --cmt-dur-fast:120ms;
+  --cmt-dur-base:200ms;
+  --cmt-ease-out:cubic-bezier(.22,1,.36,1);
+  --cmt-scale-press:.96;
+
+  /* 5. 重なり順 */
+  --cmt-z-version-sidebar:2147482000;
+  --cmt-z-section-layer:2147482997;
+  --cmt-z-pin-layer:2147482999;
+  --cmt-z-panel:2147483000;
+  --cmt-z-toolbar:2147483001;
+  --cmt-z-modal:2147483002;
+  --cmt-z-notice:2147483003;
+  --cmt-z-popover:2147483010;
+  --cmt-z-modal-over-popover:2147483020;
+  --cmt-z-apply-rejected:2147483300;
+  --cmt-z-mode-frame:2147483647;
+}
+
+@media (max-width: 760px){
+  :root{ --cmt-toolbar-clearance:0px; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  :root{ --cmt-dur-fast:0ms; --cmt-dur-base:0ms; --cmt-scale-press:1; }
+}
+
+/* ---- fsm-client/ui/app.css の画面の寸法 ---- */
+:root{--z-1:1;--z-10:10;--z-15:15;--z-2:2;--z-20:20;--z-25:25;--z-3:3;--z-30:30;--z-4:4;--z-40:40;--z-45:45;--z-46:46;--z-50:50;--z-55:55;--z-70:70;}
+/* fsm-client の画面の CSS（SPEC §5・§5-7）。色・余白・角丸・影・動きは fsm-kernel の ui/tokens.css（--cmt-*）、文字の段は ui/type.css（--fc-fs-*）の名前だけを使う。
+   形は DESIGN/MOCKUPS/mockup_v2_spec.html と DESIGN/assets/fsm-client.css を写した（段階 2・3 の画面・「見本」の札・モック専用のステータスの切り替えは除いた）。
+   文字の段の対応: --fc-fs-meta 12・--fc-fs-sm 13・--fc-fs-base 14・--fc-fs-lg 17・--fc-fs-title 22。
+   画面ごとの CSS は ui/views/<name>.css に置く（scripts/build.ts がこの後ろにつなぐ）。 */
+:root{
+  /* 画面の寸法（色と文字ではない枠の値。T089 と SPEC §5-1） */
+  --app-side-w:232px; --app-head-h:56px; --app-row-h:48px; --app-max-w:1400px;
+  --fc-detail-w:440px; --fc-spin-dur:800ms; --idw:44px;
+  --cmt-select-caret:var(--cmt-text-muted);
+}

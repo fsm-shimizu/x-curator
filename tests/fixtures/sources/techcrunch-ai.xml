@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>AI News &amp; Artificial Intelligence | TechCrunch</title>
+	<atom:link href="https://techcrunch.com/category/artificial-intelligence/feed/" rel="self" type="application/rss+xml" />
+	<link>https://techcrunch.com/category/artificial-intelligence/</link>
+	<description>Startup and Technology News</description>
+	<lastBuildDate>Fri, 04 Dec 2026 01:08:28 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.9.12</generator>
+
+<image>
+	<url>https://techcrunch.com/wp-content/uploads/2015/02/cropped-cropped-favicon-gradient.png?w=32</url>
+	<title>AI News &amp; Artificial Intelligence | TechCrunch</title>
+	<link>https://techcrunch.com/category/artificial-intelligence/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate</title>
+		<link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/</link>
+		
+		<dc:creator><![CDATA[Rebecca Bellan]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 00:35:52 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Enterprise]]></category>
+		<category><![CDATA[Government & Policy]]></category>
+		<category><![CDATA[AI chips]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[nvidia]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3195196</guid>
+
+					<description><![CDATA[Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Jensen Huang lied to Congress and should be prosecuted, Warren says</title>
+		<link>https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/</link>
+		
+		<dc:creator><![CDATA[Tim Fernholz]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 00:14:12 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3195185</guid>
+
+					<description><![CDATA[The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Vibe-coding startups look to advertising for growth, but spam risks loom</title>
+		<link>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</link>
+		
+		<dc:creator><![CDATA[Jagmeet Singh]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 22:22:38 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Startups]]></category>
+		<category><![CDATA[emergent]]></category>
+		<category><![CDATA[Google]]></category>
+		<category><![CDATA[Google Ads]]></category>
+		<category><![CDATA[Replit]]></category>
+		<category><![CDATA[vibe coding]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194990</guid>
+
+					<description><![CDATA[Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>The most important indicator in AI hasn&#8217;t turned red yet</title>
+		<link>https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/</link>
+		
+		<dc:creator><![CDATA[Tim Fernholz]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 19:59:55 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194410</guid>
+
+					<description><![CDATA[Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia. ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling</title>
+		<link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/</link>
+		
+		<dc:creator><![CDATA[Amanda Silberling]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 19:52:11 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Government & Policy]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[nvidia]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194858</guid>
+
+					<description><![CDATA[Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>&#8216;The board did not ask me to leave,’ Jensen Huang says</title>
+		<link>https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/</link>
+		
+		<dc:creator><![CDATA[Amanda Silberling]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 17:36:34 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Government & Policy]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[nvidia]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194874</guid>
+
+					<description><![CDATA[Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Huang explains why Nvidia banned Megaspeed in June 2025</title>
+		<link>https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/</link>
+		
+		<dc:creator><![CDATA[Rebecca Bellan]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 16:40:08 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Government & Policy]]></category>
+		<category><![CDATA[AI chips]]></category>
+		<category><![CDATA[In Brief]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[Megaspeed]]></category>
+		<category><![CDATA[nvidia]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194880</guid>
+
+					<description><![CDATA[Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Aikido quadruples its valuation to $4B, becoming Europe&#8217;s most valuable cybersecurity startup</title>
+		<link>https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/</link>
+		
+		<dc:creator><![CDATA[Jagmeet Singh]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 16:27:49 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Security]]></category>
+		<category><![CDATA[Startups]]></category>
+		<category><![CDATA[Aikido]]></category>
+		<category><![CDATA[PSG]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194863</guid>
+
+					<description><![CDATA[Aikido's revenue has grown 400% in 10 months to about $100 million.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Warren tears into Nvidia’s Huang over China chip sales and Trump ties</title>
+		<link>https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/</link>
+		
+		<dc:creator><![CDATA[Rebecca Bellan]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 15:48:02 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Government & Policy]]></category>
+		<category><![CDATA[AI chips]]></category>
+		<category><![CDATA[China]]></category>
+		<category><![CDATA[elizabeth warren]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[nvidia]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194851</guid>
+
+					<description><![CDATA[Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Dew&#8217;s new web browser is an Arc alternative with AI agents</title>
+		<link>https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/</link>
+		
+		<dc:creator><![CDATA[Ivan Mehta]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 15:17:42 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Apps]]></category>
+		<category><![CDATA[Arc browser]]></category>
+		<category><![CDATA[browsers]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194749</guid>
+
+					<description><![CDATA[Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Amid reorganization, Automattic buys an AI design tool for WordPress</title>
+		<link>https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/</link>
+		
+		<dc:creator><![CDATA[Ivan Mehta]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 14:20:33 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Commerce]]></category>
+		<category><![CDATA[Automattic]]></category>
+		<category><![CDATA[design]]></category>
+		<category><![CDATA[websites]]></category>
+		<category><![CDATA[WordPress]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194755</guid>
+
+					<description><![CDATA[Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>OpenAI reverses Cursor cutoff after new deal with SpaceX</title>
+		<link>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</link>
+		
+		<dc:creator><![CDATA[Julie Bort]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 02:10:36 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[cursor]]></category>
+		<category><![CDATA[In Brief]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<category><![CDATA[SpaceX]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194696</guid>
+
+					<description><![CDATA[Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Congress to &#8216;prevent a catastrophe for humanity&#8217;</title>
+		<link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
+		
+		<dc:creator><![CDATA[Amanda Silberling]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 20:46:53 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Government & Policy]]></category>
+		<category><![CDATA[bernie sanders]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194381</guid>
+
+					<description><![CDATA[The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Perplexity caught an autonomous AI hacker trying to steal tokens</title>
+		<link>https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/</link>
+		
+		<dc:creator><![CDATA[Russell Brandom]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 19:29:16 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[cybersecurity]]></category>
+		<category><![CDATA[In Brief]]></category>
+		<category><![CDATA[Perplexity]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194462</guid>
+
+					<description><![CDATA[The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>AI software factories still need human help, says Sonar CEO Tariq Shaukat</title>
+		<link>https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/</link>
+		
+		<dc:creator><![CDATA[Russell Brandom]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 17:02:00 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[ai coding]]></category>
+		<category><![CDATA[conference]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194377</guid>
+
+					<description><![CDATA["At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context."]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Nvidia CEO Jensen Huang’s hearing in a word: Yikes</title>
+		<link>https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</link>
+		
+		<dc:creator><![CDATA[Rebecca Bellan]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 16:55:23 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Enterprise]]></category>
+		<category><![CDATA[Government & Policy]]></category>
+		<category><![CDATA[AI chips]]></category>
+		<category><![CDATA[China]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[nvidia]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194388</guid>
+
+					<description><![CDATA[In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him. ]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Instagram cracks down on undisclosed realistic AI-generated content</title>
+		<link>https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/</link>
+		
+		<dc:creator><![CDATA[Aisha Malik]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Apps]]></category>
+		<category><![CDATA[Social]]></category>
+		<category><![CDATA[Instagram]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3193981</guid>
+
+					<description><![CDATA[AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>OpenAI rolls out Dots agent to ChatGPT Plus</title>
+		<link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</link>
+		
+		<dc:creator><![CDATA[Ivan Mehta]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 14:35:00 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[ChatGPT]]></category>
+		<category><![CDATA[dots]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194280</guid>
+
+					<description><![CDATA[OpenAI is also updating ChatGPT mobile app's design with a tab for dots.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>AWS is making Anthropic Claude available on-premises for the first time</title>
+		<link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
+		
+		<dc:creator><![CDATA[Julie Bort]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Enterprise]]></category>
+		<category><![CDATA[Amazon]]></category>
+		<category><![CDATA[Anthropic]]></category>
+		<category><![CDATA[AWS]]></category>
+		<category><![CDATA[Claude]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3193596</guid>
+
+					<description><![CDATA[By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.]]></description>
+		
+		
+		
+			</item>
+		<item>
+		<title>Ambani&#8217;s Jio takes aim at the US enterprise AI market in $480M venture with Accenture</title>
+		<link>https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/</link>
+		
+		<dc:creator><![CDATA[Jagmeet Singh]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 13:01:50 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Accenture]]></category>
+		<category><![CDATA[Mukesh Ambani]]></category>
+		<category><![CDATA[reliance jio]]></category>
+		<category><![CDATA[Jio Platforms]]></category>
+		<guid isPermaLink="false">https://techcrunch.com/?p=3194281</guid>
+
+					<description><![CDATA[The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.]]></description>
+		
+		
+		
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,969 @@
+/* design-system 0.4.3 work */
+/* ── 層: 共通の層（src/tokens.css） ── */
+/* 共通の層。製品の性格に左右されない値だけを置く（SPEC §0 S4）。
+   出典: commentor runtime/tokens.css sha256 d35b38cee5c91f58aa2416fcaa25a4d761becef9992bc9da124bb52894d10014（名前の頭を --cmt- から --ds- に替えた）。
+   足した名前: --ds-sp-10・--ds-sp-12（SPEC §0 S5）。改めた名前: --cmt-tap → --ds-touch-min。 */
+:root{
+  /* 指で触るとき（幅 760px 以下とポインタが粗い端末）の下限 */
+  --ds-touch-min:44px;
+  --ds-touch-input-size:16px;  /* 16px 未満だと iOS の Safari が入力のたびに画面を拡大する */
+
+  /* 文字の太さ */
+  --ds-fw-regular:400; --ds-fw-medium:500; --ds-fw-bold:700;
+  --ds-fw-num:600;             /* 数字だけの文 */
+
+  /* 余白の段（12 段） */
+  --ds-sp-0h:2px; --ds-sp-1:4px; --ds-sp-1h:6px; --ds-sp-2:8px; --ds-sp-2h:10px; --ds-sp-3:12px;
+  --ds-sp-4:16px; --ds-sp-5:20px; --ds-sp-6:24px; --ds-sp-8:32px; --ds-sp-10:40px; --ds-sp-12:48px;
+
+  /* 動き */
+  --ds-dur-fast:120ms; --ds-dur-base:200ms;
+  --ds-ease-out:cubic-bezier(.22,1,.36,1);     /* 入る物・面が出る */
+  --ds-ease-exit:cubic-bezier(.3,0,1,1);       /* 出ていく物（ちびコレ VOICE の --ease-exit） */
+  --ds-ease-settle:cubic-bezier(.25,1,.5,1);   /* 指を離した後に止まる。行き過ぎない（ちびサポ T335 の SETTLE_EASING） */
+  --ds-enter-y:8px;                            /* 面が出るときの下からの移動の量（トースト・面・シート） */
+  --ds-scale-press:.96;
+
+  /* 重なりの順（下から: 画面に固定した帯・浮かぶ丸 → 横から出る面 → 中央の面 → 知らせ → 浮かぶ面 → ツールチップ）。数を部品に直接書かない */
+  --ds-z-float:2147482990;     /* 下のナビ・浮かぶ丸・一括の操作の帯 */
+  --ds-z-panel:2147483000;     /* 右の面・引き出しの左の列とその暗い所 */
+  --ds-z-modal:2147483002;
+  --ds-z-notice:2147483003;
+  --ds-z-popover:2147483010;
+  --ds-z-tooltip:2147483020;
+}
+@media (prefers-reduced-motion: reduce){
+  :root{ --ds-dur-fast:0ms; --ds-dur-base:0ms; --ds-scale-press:1; --ds-enter-y:0px; } /* 位置決めの transform は動きではないので触らない */
+}
+/* ── 層: テーマ（src/themes/work.css） ── */
+/* テーマ｜業務（work）。
+   出典: commentor runtime/tokens.css sha256 d35b38cee5c91f58aa2416fcaa25a4d761becef9992bc9da124bb52894d10014。
+   基本の色の名前（blue-600 など）は契約に入れず、意味の名前へ値を直接書いた。
+   部品の高さは commentor の部品の見本 docs/design-system/components.css の .input 32px・.btn 28px。
+   書体: Noto Sans JP（400・500・700）と Inter（数字。600）。取り込み先が読み込む。 */
+:root{
+  /* 色 */
+  --ds-text:#171717;
+  --ds-text-secondary:#525252;
+  --ds-text-muted:#666666;
+  --ds-text-inverse:#FFFFFF;
+  --ds-surface:#FFFFFF;
+  --ds-surface-sunken:#FAFAFA;
+  --ds-fill:rgb(0 0 0 / .04);
+  --ds-fill-strong:rgb(0 0 0 / .07);
+  --ds-border-subtle:rgb(0 0 0 / .07);
+  --ds-border:rgb(0 0 0 / .11);
+  --ds-backdrop:rgb(0 0 0 / .4);
+  --ds-accent:#3045B1;
+  --ds-accent-hover:#2441B1;
+  --ds-accent-subtle:rgb(48 69 177 / .08);
+  --ds-accent-light:rgb(48 69 177 / .25);
+  --ds-on-accent:#FFFFFF;
+  --ds-accent-text:#3045B1;               /* 主色を文字に使うとき（リンク・今いる所・人の印）。白で 8.0:1 */
+  --ds-card-border:rgb(0 0 0 / .07);      /* 器の線（commentor の border-subtle） */
+  --ds-accent-border:#3045B1;             /* 主ボタンの枠 */
+  --ds-success:#1F7A55; --ds-success-surface:#E7F3EC;
+  --ds-warning:#8A5A00; --ds-warning-surface:#FBF3DC;
+  --ds-danger:#C0242F;  --ds-danger-surface:#FCEBEC;
+  --ds-info:#3045B1;    --ds-info-surface:rgb(48 69 177 / .08);
+
+  /* 暗い面の組 */
+  --ds-dark-surface:#1A1A1A;
+  --ds-dark-text:#FFFFFF;
+  --ds-dark-text-secondary:rgb(255 255 255 / .72);
+  --ds-dark-text-muted:rgb(255 255 255 / .6);
+  --ds-dark-line:rgb(255 255 255 / .12);
+  --ds-dark-fill:rgb(255 255 255 / .08);
+  --ds-dark-fill-strong:rgb(255 255 255 / .14);
+  --ds-dark-focus-outline:2px solid #FFFFFF;
+  --ds-dark-danger:#FF8A8A;
+  --ds-dark-warning:#F2B544;
+
+  /* 書体と文字 */
+  --ds-font-sans:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",Meiryo,sans-serif;
+  --ds-font-head:var(--ds-font-sans);
+  --ds-font-mono:ui-monospace,"SF Mono",Menlo,monospace;
+  --ds-font-num:"Inter",var(--ds-font-sans);
+  --ds-font-date:var(--ds-font-num);
+  --ds-fs-meta:11px; --ds-fs-sm:12px; --ds-fs-body:13px; --ds-fs-title:15px; --ds-fs-head:20px;
+  --ds-fs-input:13px;
+  --ds-fs-btn:12px;
+  --ds-lh-body:1.65; --ds-lh-tight:1.3;
+  --ds-tracking-head:-.02em;
+
+  /* 線・角丸・影 */
+  --ds-line-w:1px;
+  --ds-r-xs:4px; --ds-r-sm:6px; --ds-r-md:10px; --ds-r-full:9999px;
+  --ds-r-card:10px; --ds-r-field:6px; --ds-r-btn:6px; --ds-r-day:4px;
+  --ds-float-edge:1.5px solid #FFFFFF;
+  --ds-dark-float-edge:1px solid rgb(255 255 255 / .16);
+  --ds-shadow-xs:0 1px 2px rgb(0 0 0 / .04);
+  --ds-shadow-card:0 1px 2px rgb(0 0 0 / .04);
+  --ds-shadow-float:0 2px 6px rgb(0 0 0 / .22);
+  --ds-shadow-header:0 1px 0 rgb(0 0 0 / .11), 0 4px 12px rgb(0 0 0 / .12);
+  --ds-shadow-overlay:0 8px 24px rgb(0 0 0 / .24);
+  --ds-focus-outline:2px solid #3045B1;
+
+  /* 部品の寸法（PC の密度） */
+  --ds-field-h-pc:32px;
+  --ds-btn-h-pc:28px;
+  --ds-day-h-pc:28px;
+  --ds-badge-h:18px;
+  --ds-disabled-opacity:.45;   /* 〔仮〕commentor は灰色の地と弱い字（RULES の押せない状態）。濃さで表すかは清水さんの確認待ち */
+  --ds-chip-h:28px;            /* 外せる札の高さ（家庭向けは 32px。裁定 2026-11-23 Y10） */
+  --ds-toast-ms:2000;          /* commentor の保存の知らせ 2 秒 */
+}
+/* ── 層: 部品（src/components.css） ── */
+/* 部品の層。値は --ds-* の名前だけを使う。各節の頭の『』は、規則の文の正本 ~/.claude/guides/web-ui-baseline.md の行の書き出し（SPEC §0 S11）。 */
+
+/* 和文と欧文・数字の間｜『和文と欧文・数字の間は』 文言に半角の空白を入れず CSS で空ける。詳細度 0 なので製品の指定が勝つ */
+:where(html){text-autospace:normal;}
+/* 日本語の文字組み・バウンス防止｜『日本語の文字組みは』『実際に読み込まれるグローバル CSS へ』 本文・一覧・表・ボタンは CSS だけで組む。詳細度 0 なので製品の指定が勝つ */
+:where(html){font-feature-settings:"pkna";text-spacing-trim:trim-start;line-break:strict;}
+/* font の一括指定は font-feature-settings を既定へ戻すので、部品で font: を書いた宣言には必ず font-feature-settings:inherit を続け、html の字詰め（製品が替えた値を含む）を部品の中でも保つ（2026-11-26 またねっとの取り込みで見つかった。tests/font-feature.test.mjs が数える） */
+:where(html,body){overscroll-behavior-y:none;}
+
+/* 実際に効く高さ。テーマより後に連結されるので、テーマの PC の値を読んでから決まる（SPEC §4.1） */
+:root{
+  --ds-field-h:var(--ds-field-h-pc);
+  --ds-btn-h:var(--ds-btn-h-pc);
+  --ds-day-h:var(--ds-day-h-pc);
+  --ds-input-size:var(--ds-fs-input);
+  /* チェックの箱。PC の入力欄が 32px の密なテーマ（業務）は 16px、44px のテーマは 18px（Carbon・Fluent の 16px。2026-11-25 清水さん採用） */
+  --ds-check-box:clamp(16px,calc(var(--ds-field-h-pc) - 16px),18px);
+  --ds-field-visual-h:var(--ds-field-h); /* 包み .ds-input-hit の中の欄の見た目の高さ（下の節） */
+}
+@media (max-width:760px),(pointer:coarse){
+  :root{
+    --ds-field-h:max(var(--ds-field-h-pc),var(--ds-touch-min));
+    --ds-btn-h:max(var(--ds-btn-h-pc),var(--ds-touch-min));
+    --ds-day-h:max(var(--ds-day-h-pc),var(--ds-touch-min));
+    --ds-input-size:max(var(--ds-fs-input),var(--ds-touch-input-size));
+    --ds-check-box:18px;
+    /* 指で触る端末の欄の見た目は 36px（44 − sp-2）まで下げ、押せる面は包み .ds-input-hit の上下の余白で 44px に保つ（2026-11-26 清水さん 案 2）。PC で 44px のテーマは変わらない */
+    --ds-field-visual-h:max(var(--ds-field-h-pc),calc(var(--ds-touch-min) - var(--ds-sp-2)));
+  }
+}
+
+/* 器 */
+.ds-card{position:relative;background:var(--ds-surface);border:var(--ds-line-w) solid var(--ds-card-border);
+  border-radius:var(--ds-r-card);box-shadow:var(--ds-shadow-card);padding:var(--ds-sp-4);}
+
+/* 角の印｜『角丸を入れ子にするときは』
+   器の外の縁から測った位置 = 器の角丸 − 印の高さ ÷ 2。top・right は線の内側から測るので線の太さを引く。
+   外の縁から測った値が 6px 未満のテーマ（業務）は .ds-badge-plain を使う。 */
+.ds-badge{position:absolute;
+  top:calc(var(--ds-r-card) - var(--ds-badge-h) / 2 - var(--ds-line-w));
+  right:calc(var(--ds-r-card) - var(--ds-badge-h) / 2 - var(--ds-line-w));
+  height:var(--ds-badge-h);padding:0 var(--ds-sp-2);border-radius:calc(var(--ds-badge-h) / 2);
+  background:var(--ds-accent);color:var(--ds-on-accent);
+  font:var(--ds-fw-num) var(--ds-fs-meta)/var(--ds-badge-h) var(--ds-font-num);font-feature-settings:inherit;}
+.ds-badge.ds-badge-plain{top:var(--ds-sp-4);right:var(--ds-sp-4);padding:0;background:none;color:var(--ds-accent);}
+
+/* 欄の見出し */
+.ds-field{display:flex;flex-direction:column;gap:var(--ds-sp-1h);}
+.ds-label{font:var(--ds-fw-bold) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;color:var(--ds-text-secondary);}
+
+/* 文字の入力 */
+.ds-input,.ds-select{box-sizing:border-box;width:100%;height:var(--ds-field-h);
+  border:var(--ds-line-w) solid var(--ds-border);border-radius:var(--ds-r-field);
+  background-color:var(--ds-surface);color:var(--ds-text);
+  font-family:var(--ds-font-sans);font-size:var(--ds-input-size);padding:0 var(--ds-sp-3);}
+.ds-input::placeholder{color:var(--ds-text-muted);}
+.ds-input[aria-invalid="true"],.ds-select[aria-invalid="true"]{border-color:var(--ds-danger);}
+.ds-input:disabled,.ds-select:disabled{background-color:var(--ds-surface-sunken);color:var(--ds-text-muted);cursor:not-allowed;}
+
+/* 欄の押せる面の包み｜指で触る端末では、欄を label.ds-input-hit で包むと、欄の見た目を 36px に下げ、包みの上下の余白で押せる面を 44px に保つ（2026-11-26 清水さん「見た目だけ詰める」案 2）。
+   余白と同じだけ負の margin を付けるので、場所は見た目の高さの分しか取らない。包まない欄は 44px のまま（付け忘れても押せる面は割れない）。
+   幅を決める欄は、欄でなく包みに幅を付ける（押せる面が横へ広がらない）。検索の欄（.ds-search）と複数行の欄は対象外 */
+.ds-input-hit{display:block;position:relative;cursor:text;}
+@media (max-width:760px),(pointer:coarse){
+  .ds-input-hit{padding-block:max(0px,calc((var(--ds-touch-min) - var(--ds-field-visual-h)) / 2));margin-block:min(0px,calc((var(--ds-field-visual-h) - var(--ds-touch-min)) / 2));}
+  .ds-input-hit > :is(.ds-input,.ds-select){height:var(--ds-field-visual-h);}
+}
+
+/* プルダウン｜『プルダウン（`select`）は』
+   標準の矢印を消し、矢印の右端を線の内側から 12px（欄の外の縁からは 12px＋線の太さ）、右の余白を 36px にする。
+   背景は欄の外の縁から測る（background-origin:border-box）ので、外の縁からの距離は --ds-select-caret-x = sp-3 + 線の太さで置く。 */
+.ds-select{--ds-select-caret:var(--ds-text-muted);
+  -webkit-appearance:none;appearance:none;cursor:pointer;
+  background-image:linear-gradient(45deg,transparent 50%,var(--ds-select-caret) 50%),
+                   linear-gradient(135deg,var(--ds-select-caret) 50%,transparent 50%);
+  background-origin:border-box;background-repeat:no-repeat;
+  background-size:5px 5px,5px 5px;
+  --ds-select-caret-x:calc(var(--ds-sp-3) + var(--ds-line-w));
+  padding-right:max(36px,calc(var(--ds-select-caret-x) + 10px + var(--ds-sp-2)));
+  background-position:right calc(var(--ds-select-caret-x) + 5px) center,right var(--ds-select-caret-x) center;}
+/* 矢印の右の距離は、欄の左の余白（線＋sp-3）より狭くしない。幅を決めたプルダウンで最長の選択肢が入らないときは、
+   矢印の余白を削らずに欄の幅を広げる。background の一括指定を後から書かない（矢印の画像が消える）（commentor RULES 112-122・またねっと RULES 198-202） */
+
+/* ボタン｜『保存・送信などの操作のボタンは』 頁を移るボタン（前へ・次へなど）は a に付けてよく、下線は出さない（0.4.2。commentor T213） */
+.ds-btn{position:relative;flex:none;display:inline-flex;align-items:center;justify-content:center;gap:var(--ds-sp-1h);box-sizing:border-box;
+  height:var(--ds-btn-h);min-width:var(--ds-btn-h);padding:0 var(--ds-sp-3);
+  border:var(--ds-line-w) solid var(--ds-border);border-radius:var(--ds-r-btn);
+  background:var(--ds-surface);color:var(--ds-text);
+  font:var(--ds-fw-medium) var(--ds-fs-btn) var(--ds-font-sans);font-feature-settings:inherit;white-space:nowrap;text-decoration:none;cursor:pointer;
+  transition:background-color var(--ds-dur-fast) var(--ds-ease-out),transform var(--ds-dur-fast) var(--ds-ease-out);}
+.ds-btn:active:not(:disabled){transform:scale(var(--ds-scale-press));}
+@media (hover:hover){ .ds-btn:hover:not(:disabled):not([aria-disabled="true"]){background:var(--ds-fill);} }
+.ds-btn-primary{background:var(--ds-accent);border-color:var(--ds-accent-border);color:var(--ds-on-accent);font-weight:var(--ds-fw-bold);}
+@media (hover:hover){ .ds-btn-primary:hover:not(:disabled):not([aria-disabled="true"]){background:var(--ds-accent-hover);} }
+.ds-btn-secondary{background:var(--ds-surface);}
+/* 指で触る端末の見た目の高さ｜押せる面は 44px（--ds-touch-min）のまま ::before で上下左右に足し、見た目は 36px（44 − sp-2）まで下げる。
+   業務のテーマ（PC 28px）で 12px の語に 44px の箱が付き、縦に長すぎたため（2026-11-25 清水さん「ボタンの縦幅長すぎ」）。PC で 44px のテーマは変わらない */
+.ds-btn::before{content:"";position:absolute;top:min(0%,calc((100% - var(--ds-touch-min)) / 2));bottom:min(0%,calc((100% - var(--ds-touch-min)) / 2));
+  left:min(0%,calc((100% - var(--ds-touch-min)) / 2));right:min(0%,calc((100% - var(--ds-touch-min)) / 2));}
+@media (max-width:760px),(pointer:coarse){
+  .ds-btn{height:max(var(--ds-btn-h-pc),calc(var(--ds-touch-min) - var(--ds-sp-2)));min-width:max(var(--ds-btn-h-pc),calc(var(--ds-touch-min) - var(--ds-sp-2)));}
+}
+.ds-btn-quiet{background:transparent;border-color:transparent;color:var(--ds-text-secondary);}
+/* アイコンだけのボタン｜枠のあるボタンの形のまま、語の代わりに 16px の線のアイコンを置いた正方形（幅 = 高さ。指で触る端末でも幅が高さに付いていく）。
+   ページ送りの ‹ › など、並ぶ操作の 1 つとして枠を見せたい所に使う。枠の無い補助の操作と閉じるは .ds-icon-btn。aria-label は必須で、語はツールチップに出す（0.4.3。commentor .cmt-pager-step） */
+.ds-btn-icon{padding:0;}
+.ds-btn-icon svg{flex:none;width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+.ds-btn-danger{background:var(--ds-danger);border-color:var(--ds-danger);color:var(--ds-text-inverse);font-weight:var(--ds-fw-bold);}
+@media (hover:hover){ .ds-btn-danger:hover:not(:disabled):not([aria-disabled="true"]){background:var(--ds-danger);filter:brightness(.92);} }
+.ds-btn:disabled,.ds-btn[aria-disabled="true"]{opacity:var(--ds-disabled-opacity);cursor:not-allowed;}
+.ds-btn[aria-disabled="true"]:active{transform:none;}
+.ds-actions{display:flex;justify-content:flex-end;align-items:center;gap:var(--ds-sp-2);flex-wrap:wrap;}
+
+/* 削除の置き場｜web-ui-baseline.md の『詳細の面の削除は』 削除は左端に静かな形（.ds-btn-quiet と .ds-danger-text）で置き、保存など主の操作は右端。
+   同じ幅で並べず、保存の下にも積まない（2026-11-25 清水さん U40。G5 を改めた）。確認の面（.ds-dialog）では使わない */
+:is(.ds-actions,.ds-panel-foot) > .ds-actions-start{margin-right:auto;}
+/* 静かな形は枠が見えないので、字の頭を器の中身の左端にそろえる（G14。押せる面は左へはみ出す） */
+:is(.ds-actions,.ds-panel-foot) > .ds-btn-quiet.ds-actions-start{margin-left:calc(-1 * (var(--ds-sp-3) + var(--ds-line-w)));}
+
+/* フォーカス */
+.ds-input:focus-visible,.ds-select:focus-visible,.ds-btn:focus-visible,.ds-date-cal button:focus-visible{
+  outline:var(--ds-focus-outline);outline-offset:2px;}
+
+/* 日付の欄｜『日付の欄に』
+   文字の欄と、欄のすぐ下の小さなカレンダー。標準の input type="date" と showPicker() は使わない。 */
+.ds-date{display:flex;flex-direction:column;gap:var(--ds-sp-2);}
+.ds-date-err{margin:0;color:var(--ds-danger);font:var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-date-err[hidden]{display:none;}
+.ds-date-cal{box-sizing:border-box;max-width:340px;padding:var(--ds-sp-2);
+  border:var(--ds-line-w) solid var(--ds-border);border-radius:var(--ds-r-field);background:var(--ds-surface);}
+.ds-date-cal[hidden]{display:none;}
+.ds-date-cal-hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--ds-sp-1);}
+.ds-date-cal-title{font:var(--ds-fw-bold) var(--ds-fs-sm) var(--ds-font-sans);font-feature-settings:inherit;color:var(--ds-text);}
+.ds-date-cal-mv,.ds-date-cal-day{height:var(--ds-day-h);min-width:var(--ds-day-h);border:0;background:none;
+  border-radius:var(--ds-r-day);color:var(--ds-text);cursor:pointer;}
+.ds-date-cal-mv{font-size:var(--ds-fs-title);}
+.ds-date-cal-grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;}
+.ds-date-cal-wd{padding:var(--ds-sp-0h) 0;color:var(--ds-text-muted);font:var(--ds-fs-meta) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-date-cal-day{min-width:0;font:var(--ds-fs-sm) var(--ds-font-num);font-feature-settings:inherit;}
+@media (hover:hover){ .ds-date-cal-day:hover:not(:disabled):not([aria-disabled="true"]){background:var(--ds-fill);} }
+.ds-date-cal-day[aria-current="date"]{box-shadow:inset 0 0 0 1.5px var(--ds-text);}
+.ds-date-cal-day[aria-pressed="true"]{background:var(--ds-accent);color:var(--ds-on-accent);font-weight:var(--ds-fw-bold);}
+.ds-date-cal-day:disabled{opacity:.3;cursor:not-allowed;}
+
+/* ===== 各ツールの裁定から足した部品（WORKS/rulings-harvest/SYNTHESIS.md の「部品にした」の行） ===== */
+
+/* 並べる器｜間隔は親の gap が持ち、子の margin で作らない（commentor・ちびサポ・またねっと） */
+.ds-stack{display:flex;flex-direction:column;gap:var(--ds-stack-gap,var(--ds-sp-4));}
+.ds-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ds-row-gap,var(--ds-sp-2));}
+
+/* 数字｜日時・件数・番号は桁をそろえる（commentor・fsm-client・ちびコレ・ちびサポ） */
+.ds-num{font-variant-numeric:tabular-nums;}
+.ds-date-cal-day{font-variant-numeric:tabular-nums;}
+
+/* 長い文字｜一覧の 1 行は省略記号で切り（全文は title）、改行の無い語は途中で折る（commentor・fsm-client・またねっと） */
+.ds-truncate{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+.ds-wrap{overflow-wrap:anywhere;}
+
+/* 切り替え｜1 つの器をいちばん長い項目に合わせて等分し、選んだ区画だけを塗る。選んでも大きさと位置を変えない（commentor・ちびサポ・ちびコレ VOICE・CLOTH） */
+.ds-seg{display:inline-grid;grid-auto-flow:column;grid-auto-columns:1fr;align-self:flex-start;max-width:100%;gap:var(--ds-sp-0h);padding:var(--ds-sp-0h);box-sizing:border-box;
+  background:var(--ds-fill);border-radius:calc(var(--ds-r-btn) + var(--ds-sp-0h));
+  overflow-x:auto;scrollbar-width:none;} /* 項目は折らず縮めもしない（G19）。器より広いときは中で横に送り、周りの面を押し広げない（250px で 214px が縮まずカードの列ごと広げた） */
+.ds-seg > button{white-space:nowrap;height:var(--ds-btn-h);padding:0 var(--ds-sp-3);
+  border:0;border-radius:var(--ds-r-btn);background:transparent;color:var(--ds-text);
+  font:var(--ds-fw-medium) var(--ds-fs-btn) var(--ds-font-sans);font-feature-settings:inherit;cursor:pointer;}
+.ds-seg > button[aria-pressed="true"],.ds-seg > button[aria-selected="true"]{background:var(--ds-surface);box-shadow:0 0 0 var(--ds-line-w) var(--ds-border);}
+@media (hover:hover){ .ds-seg > button:not([aria-pressed="true"]):not([aria-selected="true"]):hover{background:var(--ds-fill-strong);} }
+.ds-seg > button:focus-visible{outline:var(--ds-focus-outline);outline-offset:-2px;} /* 器が横に送る（overflow）ので、外へ出る輪は切れる。内側に描く */
+
+/* アイコンのボタン｜補助の操作と閉じるは文字でなく 16px の線のアイコン。aria-label は必須（commentor・fsm-client・ちびサポ・ちびコレ・またねっと） */
+.ds-icon-btn{display:inline-flex;align-items:center;justify-content:center;flex:none;box-sizing:border-box;
+  width:var(--ds-btn-h);height:var(--ds-btn-h);padding:0;border:0;border-radius:var(--ds-r-btn);
+  background:transparent;color:var(--ds-text-secondary);text-decoration:none;cursor:pointer;}
+.ds-icon-btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+@media (hover:hover){ .ds-icon-btn:hover:not(:disabled){background:var(--ds-fill);color:var(--ds-text);} }
+.ds-icon-btn:focus-visible{outline:var(--ds-focus-outline);outline-offset:2px;}
+.ds-icon-btn:disabled,.ds-icon-btn[aria-disabled="true"]{opacity:var(--ds-disabled-opacity);cursor:not-allowed;}
+
+/* 処理中｜ボタンは大きさを変えず、語を透明にして同じ場所に回る印を重ねる。印は動きを控える設定でも回す（commentor・fsm-client・またねっと） */
+.ds-btn[aria-busy="true"]{color:transparent !important;pointer-events:none;}
+.ds-btn[aria-busy="true"]::after{content:"";position:absolute;inset:0;margin:auto;width:14px;height:14px;box-sizing:border-box;
+  border:2px solid var(--ds-spinner-color,currentColor);border-right-color:transparent;border-radius:50%;
+  animation:ds-spin .8s linear infinite;}
+.ds-btn-primary[aria-busy="true"]::after{border-color:var(--ds-on-accent);border-right-color:transparent;}
+.ds-btn-danger[aria-busy="true"]::after{border-color:var(--ds-text-inverse);border-right-color:transparent;}
+.ds-btn-secondary[aria-busy="true"]::after,.ds-btn-quiet[aria-busy="true"]::after{border-color:var(--ds-text-secondary);border-right-color:transparent;}
+.ds-spinner{display:inline-block;width:16px;height:16px;box-sizing:border-box;border:2px solid var(--ds-text-muted);border-right-color:transparent;border-radius:50%;animation:ds-spin .8s linear infinite;}
+@keyframes ds-spin{to{transform:rotate(360deg);}}
+
+/* 空の状態｜「〜はありません」の 1 文だけを器の中央に置き、使い方の説明を足さない（commentor・fsm-client・ちびサポ・ちびコレ）。
+   絞り込みの結果が 0 件のときだけ、文の下に解除のボタン（.ds-btn-secondary）を 1 つ置く（commentor「絞り込みをクリア」。裁定 2026-11-23 Y7） */
+.ds-empty{text-wrap:balance;display:flex;flex-direction:column;gap:var(--ds-sp-3);align-items:center;justify-content:center;min-height:120px;padding:var(--ds-sp-6);
+  text-align:center;color:var(--ds-text-muted);font:var(--ds-fs-body)/var(--ds-lh-body) var(--ds-font-sans);font-feature-settings:inherit;}
+
+/* 上部のバナー｜お知らせだけに使う（info・warning）。失敗の通知には使わない。失敗は画面全体なら失敗のトースト、欄ごとなら欄の下の .ds-field-error（裁定 2026-11-24）。意味の色の面を使ってよいのはここだけ（commentor・fsm-client） */
+.ds-banner{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ds-sp-2) var(--ds-sp-3);padding:var(--ds-sp-2) var(--ds-sp-3);
+  border-radius:var(--ds-r-field);font:var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-banner-warning{background:var(--ds-warning-surface);color:var(--ds-warning);}
+.ds-banner-info{background:var(--ds-info-surface);color:var(--ds-info);}
+.ds-banner > .ds-btn{margin-left:auto;}
+
+/* トースト｜押せない一時の知らせ。成功の知らせに加えて、画面全体にかかわる失敗とやり直しにも使う（失敗の見た目は下の「失敗のトースト」。欄ごとの失敗は欄の下の .ds-field-error）。画面の下に 1 つだけ出し、成功は role="status" で読み上げる。時間はテーマの --ds-toast-ms（commentor・fsm-client・ちびサポ・ちびコレ・またねっと）。
+   位置と色は下・暗い 1 色を既定にする。上に出す製品（またねっと・ちびサポ）は data-place="top" を付ける（裁定 2026-11-23 Y2）。
+   幅は中身に合わせる（width:max-content）。left:50% で置くので、幅を決めないと中身が「画面の幅 − left」まで縮み、375px で長い知らせが 1 字ずつ折れた（0.4.2。fsm-client T001） */
+.ds-toast{position:fixed;left:50%;bottom:calc(var(--ds-toast-bottom,var(--ds-sp-6)) + env(safe-area-inset-bottom,0px));z-index:var(--ds-z-notice);
+  width:max-content;max-width:min(480px,calc(100vw - 2 * var(--ds-sp-4)));box-sizing:border-box;padding:var(--ds-sp-2h) var(--ds-sp-4);
+  border-radius:var(--ds-r-btn);background:var(--ds-dark-surface);color:var(--ds-dark-text);box-shadow:var(--ds-shadow-float);
+  font:var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;pointer-events:none;
+  transform:translate(-50%,8px);opacity:0;transition:opacity var(--ds-dur-base) var(--ds-ease-out),transform var(--ds-dur-base) var(--ds-ease-out);}
+.ds-toast[data-open="true"]{opacity:1;transform:translate(-50%,0);}
+.ds-toast[data-place="top"]{bottom:auto;top:calc(var(--ds-toast-top,var(--ds-sp-4)) + env(safe-area-inset-top,0px));transform:translate(-50%,-8px);}
+.ds-toast[data-place="top"][data-open="true"]{transform:translate(-50%,0);}
+
+/* 確認ダイアログ｜取り消せない操作をはい・いいえで確かめる中央の面。問いは「〜しますか？」、確定のボタンは問いの操作の語、
+   取り消しは左に「キャンセル」。危険の色の塗りは、取り返しのつかない操作の最後の確定だけ（commentor・fsm-client・ちびサポ・ちびコレ・またねっと）。
+   <dialog> の showModal() で開き、背面を押せなくし、Esc で閉じる。幅は 360px（裁定 2026-11-23 Y5。入力欄の多い面は --ds-dialog-w で広げる）。問いは左揃え、ボタンは右揃え（裁定 2026-11-26 U53。11-25 の中央揃えを改め、Y5 の右寄せに戻した） */
+.ds-dialog{box-sizing:border-box;width:min(var(--ds-dialog-w,360px),calc(100vw - 2 * var(--ds-sp-4)));max-width:none;padding:var(--ds-sp-5);
+  border:var(--ds-line-w) solid var(--ds-card-border);border-radius:var(--ds-r-card);
+  background:var(--ds-surface);color:var(--ds-text);box-shadow:var(--ds-shadow-overlay);}
+.ds-dialog::backdrop{background:var(--ds-backdrop);}
+.ds-dialog-q{margin:0 0 var(--ds-sp-5);font:var(--ds-fw-bold) var(--ds-fs-title)/var(--ds-lh-tight) var(--ds-font-head);font-feature-settings:inherit;}
+
+/* メニューの危険な項目｜塗らずに文字だけ危険の色にする（またねっと・commentor） */
+.ds-danger-text{color:var(--ds-danger);}
+
+/* ===== 2 巡目の裁定から足した部品（WORKS/rulings-harvest-2/SYNTHESIS.md） ===== */
+
+/* ボタンで作るプルダウン｜▾ は語の隣の別の要素に置き、右の余白をプルダウンの矢印の距離以上にする（commentor RULES 120）。
+   開いた面は周りを押し下げず上に重ね（.ds-menu）、項目を選んだらその場で閉じる（裁定 2026-09-29・10-09） */
+.ds-select-btn{justify-content:space-between;padding-right:calc(var(--ds-sp-3) + var(--ds-line-w));}
+.ds-caret{flex:none;width:5px;height:5px;margin-left:var(--ds-sp-2);border-right:1.5px solid var(--ds-text-muted);border-bottom:1.5px solid var(--ds-text-muted);transform:translateY(-2px) rotate(45deg);}
+.ds-menu{position:absolute;z-index:var(--ds-z-popover);min-width:100%;box-sizing:border-box;margin:var(--ds-sp-1) 0 0;padding:var(--ds-sp-1);list-style:none;
+  background:var(--ds-surface);border:var(--ds-line-w) solid var(--ds-card-border);border-radius:var(--ds-r-field);box-shadow:var(--ds-shadow-float);}
+.ds-menu [role="option"],.ds-menu [role="menuitem"]{display:flex;align-items:center;min-height:var(--ds-btn-h);padding:0 var(--ds-sp-3);border-radius:var(--ds-r-btn);
+  color:var(--ds-text);font:var(--ds-fs-body)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;text-decoration:none;cursor:pointer;}
+.ds-menu [aria-selected="true"]{font-weight:var(--ds-fw-bold);}
+.ds-menu [aria-selected="true"]::after{content:"";margin-left:auto;width:4px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translate(-2px,-1px);}
+@media (hover:hover){ .ds-menu [role="option"]:hover,.ds-menu [role="menuitem"]:hover{background:var(--ds-fill);} }
+
+/* 道具の段｜検索・絞り込み・並べ替えを一覧の上に 1 段で置く。高さは押せる高さにそろえ、上部に固定するときは一覧との境目を線で区切る（commentor RULES 131）。
+   長さの変わる札（効いている条件）は同じ段に混ぜず、下の .ds-chips の段に分ける（ちびコレ CLOTH 226-232・fsm-client 199）。
+   段をどこに置くか（上部・右下の浮かぶ丸・列の見出し）は製品で割れている（SYNTHESIS の X6） */
+.ds-toolbar{display:flex;align-items:center;gap:var(--ds-sp-2);min-height:var(--ds-btn-h);}
+.ds-toolbar > .ds-search{flex:1 1 auto;min-width:0;}
+.ds-toolbar[data-sticky]{position:sticky;top:0;z-index:1;padding:var(--ds-sp-2) 0;background:var(--ds-surface);border-bottom:var(--ds-line-w) solid var(--ds-border);}
+
+/* 検索の欄｜虫めがねは欄の中の左、消すボタンは文字があるときだけ右に出す。中のアイコンは端から 12px 内側（またねっと RULES 198）。
+   〔仮〕虫めがね・消すボタン・入力中の更新の間隔は裁定が無い。結果が返るまで「該当する〜はありません」を出さない（裁定 2026-10-12） */
+.ds-search{position:relative;display:flex;align-items:center;}
+.ds-search > svg{position:absolute;left:calc(var(--ds-sp-3) + var(--ds-line-w));width:16px;height:16px;stroke:var(--ds-text-muted);fill:none;stroke-width:1.4;stroke-linecap:round;pointer-events:none;}
+.ds-search > .ds-input{padding-left:calc(var(--ds-sp-3) + 16px + var(--ds-sp-2));padding-right:calc(var(--ds-btn-h) + var(--ds-sp-1));}
+.ds-search > .ds-input::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none;}
+.ds-search > .ds-icon-btn{position:absolute;right:var(--ds-line-w);}
+.ds-search > .ds-input:placeholder-shown ~ .ds-icon-btn{display:none;}
+/* src/search.js の bindSearch を読む頁は、語の有無を data-empty で持つので placeholder が無い欄でも隠れ、消すボタンも動く（0.4.2。3 製品が同じ動きを書いていた） */
+.ds-search[data-empty="true"] > .ds-icon-btn{display:none;}
+
+/* 絞り込み・並べ替えのボタン｜文字でなくアイコン。ほかのアイコンのボタンより一回り大きくする（裁定 2026-10-09「サイズを一回り大きくして」）。
+   効いている間（data-active）はアイコンを塗り、右上に点を出して、開かなくても絞っていると分かるようにする（commentor RULES 34・145）。
+   並べ替えは既定と違う順のあいだだけ data-active にする */
+.ds-tool-btn{position:relative;width:var(--ds-field-h);height:var(--ds-field-h);} /* 検索の欄と同じ高さ。業務では 28px のアイコンのボタンより一回り大きい 32px */
+.ds-tool-btn svg{width:18px;height:18px;stroke-width:calc(1.4 * 16 / 18);} /* 16 の格子を 18px で描くので、画面の上の線を 1.4px に保つ */
+.ds-tool-btn[data-active="true"]{background:var(--ds-fill-strong);color:var(--ds-text);}
+.ds-tool-btn[data-active="true"]::after{content:"";position:absolute;top:calc(var(--ds-field-h) / 2 - 12px);right:calc(var(--ds-field-h) / 2 - 12px);
+  width:7px;height:7px;border-radius:50%;background:var(--ds-accent-text);box-shadow:0 0 0 2px var(--ds-surface);}
+/* 件数｜絞り込みの条件の数だけを数える。並べ替えは常に何か選ばれているので数えない（またねっと RULES 64・71） */
+.ds-count{display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;padding:0 var(--ds-sp-1);box-sizing:border-box;
+  border-radius:9px;background:var(--ds-accent);color:var(--ds-on-accent);font:var(--ds-fw-num) var(--ds-fs-meta)/1 var(--ds-font-num);font-feature-settings:inherit;font-variant-numeric:tabular-nums;}
+
+/* 効いている条件の札｜一覧の上の別の段に並べ、× で外せる。ボタンと見分けられる形（丸い端・枠）にする（裁定 2026-09-15・08-15）。
+   長くなりうる語は札にせず平文で出す（裁定 2026-08-23） */
+.ds-chips{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ds-sp-2) var(--ds-sp-1h);} /* 行の隙間 8px: × の押せる面（44px）が上下の札に重ならない（裁定 2026-11-24） */
+.ds-chip{display:inline-flex;align-items:center;gap:var(--ds-sp-0h);max-width:100%;height:var(--ds-chip-h,28px);box-sizing:border-box;padding:0 var(--ds-sp-0h) 0 var(--ds-sp-2h);
+  border:var(--ds-line-w) solid var(--ds-border);border-radius:14px;background:var(--ds-surface);color:var(--ds-text);
+  font:var(--ds-fs-sm)/1 var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-chip > span{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+.ds-chip > button{position:relative;display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--ds-text-muted);cursor:pointer;}
+.ds-chip > button::before{content:"";position:absolute;inset:-10px;} /* 押せる的を広げる（24px の × を四方 10px 広げて 44×44px。見た目は変わらない） */
+.ds-chip > button svg{width:12px;height:12px;stroke:currentColor;stroke-width:1.4;fill:none;stroke-linecap:round;}
+@media (hover:hover){ .ds-chip > button:hover{background:var(--ds-fill);color:var(--ds-text);} }
+/* 押せる札｜札そのものを押して何かを開く（件数の札を押して畳んだ一覧を開くなど）ときは、押せない .ds-tag に足さず、枠のある .ds-chip を button で作る。
+   押せる・押せないを形で見分ける（MN RULES R5）。表の中など 28px が入らない所は、.ds-btn-quiet の語と件数にする（0.4.2。fsm-client button.tag.snoozed-tag） */
+button.ds-chip{position:relative;padding-right:var(--ds-sp-2h);cursor:pointer;}
+@media (hover:hover){ button.ds-chip:hover{background:var(--ds-fill);} }
+button.ds-chip:focus-visible{outline:var(--ds-focus-outline);outline-offset:2px;}
+@media (max-width:760px),(pointer:coarse){ button.ds-chip::before{content:"";position:absolute;top:min(0%,calc((100% - var(--ds-touch-min)) / 2));bottom:min(0%,calc((100% - var(--ds-touch-min)) / 2));left:0;right:0;} } /* 押せる面は 44px */
+
+/* 絞り込みの面｜条件は縦に並べ、各行は左に項目名・右にプルダウン（裁定 2026-09-29）。見出しは「〜で絞り込む」の形で、上の段ほど大きく太く。
+   実行とリセットは面の最下部に並べる。入力を失うリセットは実行の前に確かめる（裁定 2026-10-12） */
+.ds-filter-rows{display:flex;flex-direction:column;gap:var(--ds-sp-2);}
+.ds-filter-row{display:grid;grid-template-columns:minmax(6em,auto) minmax(0,1fr);align-items:center;gap:var(--ds-sp-3);}
+.ds-filter-row > :first-child{color:var(--ds-text-secondary);font:var(--ds-fw-medium) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-panel-foot{display:flex;justify-content:flex-end;align-items:center;gap:var(--ds-sp-2);margin-top:var(--ds-sp-6);} /* 線は引かず、余白で分ける（ai-look-ban-list R4） */
+
+/* 数値｜数値を大きく、単位を小さく、間を少し空ける。大きさは既存の段から取り、比で決めない（auto-memory feedback_numeric_jump_rate_200）。
+   数値 = --ds-fs-head、単位と指標名 = --ds-fs-sm。数値 ÷ 単位 と 数値 ÷ 指標名 は 1.25 以上 2.0 以下〔仮〕（tests/stat-ratio.test.mjs が 3 テーマで検査）。
+   大きく・太く・色付きの 3 つを重ねない（裁定 2026-09-30）。比べる相手と期間が無い数を 3 つ以上同じ箱で並べない（ai-look-ban-list 禁止 20） */
+.ds-stat{display:flex;flex-direction:column;gap:var(--ds-sp-1);min-width:0;}
+.ds-stat-label{color:var(--ds-text-secondary);font:var(--ds-fw-medium) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-stat-value{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 var(--ds-sp-1);color:var(--ds-text);
+  font:var(--ds-fw-num) var(--ds-fs-head)/1.15 var(--ds-font-num);font-feature-settings:inherit;font-variant-numeric:tabular-nums;}
+.ds-stat-unit{color:var(--ds-text-secondary);font:var(--ds-fw-medium) var(--ds-fs-sm)/1 var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-stat-note{color:var(--ds-text-muted);font:var(--ds-fs-meta)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+
+/* 進み具合｜時間のかかる処理（送る・取り込む）だけに出し、終わったら消す。スケルトンは作らない（commentor・またねっと・ちびサポ）。
+   伸びは等速の色の切り替えでなく幅で見せる。動きを控える設定では伸びを動かさない */
+.ds-progress{display:flex;flex-direction:column;gap:var(--ds-sp-1h);}
+.ds-progress-bar{height:6px;border-radius:3px;background:var(--ds-fill-strong);overflow:hidden;}
+.ds-progress-bar > i{display:block;height:100%;width:var(--ds-progress,0%);border-radius:inherit;background:var(--ds-accent);transition:width var(--ds-dur-base) linear;}
+.ds-progress-text{color:var(--ds-text-secondary);font:var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;font-variant-numeric:tabular-nums;}
+
+/* 面の出入り｜不透明度と下からの短い移動だけ。出るは --ds-ease-out、閉じるは --ds-ease-exit。入場の演出・順にずらす出し方・跳ねる動きは付けない
+   （commentor RULES 211-223・またねっと RULES 216・ai-look-ban-list 禁止 23・25・R18） */
+.ds-dialog[open]{animation:ds-surface-in var(--ds-dur-base) var(--ds-ease-out);}
+.ds-dialog[open]::backdrop{animation:ds-fade-in var(--ds-dur-base) var(--ds-ease-out);}
+@keyframes ds-surface-in{from{opacity:0;transform:translateY(var(--ds-enter-y));}}
+@keyframes ds-fade-in{from{opacity:0;}}
+
+/* 下から出るシート（清水さんの言う「ドロワー」）｜高さは画面の 76% まで（上 24% に元の画面を残す）。閉じ方は ✕・Esc と戻る操作・つまみ線を下へ払う・暗い所を押すの 4 つ。
+   入力欄を見せたい面はシートでなく中央の面（.ds-dialog）にする（ちびコレ CLOTH 213-217・ちびサポ T050）。76% の出典は服（cloth の 76dvh）。声の CSS は 90dvh（voice/components.css 347 行）で、共通は 76% のまま（裁定 2026-11-23 Y9）。
+   左右から出る横のドロワーは裁定が無いので作っていない */
+.ds-sheet{box-sizing:border-box;width:100%;max-width:640px;max-height:76dvh;margin:auto auto 0;padding:0 var(--ds-sp-4) calc(var(--ds-sp-4) + env(safe-area-inset-bottom,0px));
+  border:var(--ds-line-w) solid var(--ds-card-border);border-bottom:0;border-radius:var(--ds-r-card) var(--ds-r-card) 0 0;
+  background:var(--ds-surface);color:var(--ds-text);box-shadow:var(--ds-shadow-overlay);overflow:auto;overscroll-behavior:contain;
+  transition:transform var(--ds-dur-base) var(--ds-ease-settle);}
+.ds-sheet[open]{animation:ds-sheet-in var(--ds-dur-base) var(--ds-ease-out);}
+.ds-sheet[data-closing]{animation:ds-sheet-out var(--ds-dur-base) var(--ds-ease-exit) forwards;}
+.ds-sheet::backdrop{background:var(--ds-backdrop);animation:ds-fade-in var(--ds-dur-base) var(--ds-ease-out);}
+@keyframes ds-sheet-in{from{transform:translateY(100%);}}
+@keyframes ds-sheet-out{to{transform:translateY(100%);}}
+.ds-sheet-head{position:sticky;top:0;z-index:1;display:grid;grid-template-columns:var(--ds-btn-h) 1fr var(--ds-btn-h);align-items:center;
+  padding:var(--ds-sp-2) 0;background:var(--ds-surface);touch-action:none;cursor:grab;}
+.ds-sheet-head::before{content:"";grid-column:1/-1;justify-self:center;width:36px;height:4px;margin-bottom:var(--ds-sp-2);border-radius:2px;background:var(--ds-border);} /* つまみ線 */
+.ds-sheet-title{grid-column:2;margin:0;text-align:center;font:var(--ds-fw-bold) var(--ds-fs-title)/var(--ds-lh-tight) var(--ds-font-head);font-feature-settings:inherit;}
+.ds-sheet-head > .ds-icon-btn{grid-column:3;}
+
+/* 横スワイプで送る器｜動かすのは日付・ページで中身が変わる要素だけ。題・送りの矢印・タブ・下のナビは動かさない（裁定 2026-10-25・10-26）。
+   判定の数値は src/swipe.js（ちびサポ T335 の移植）。縦のスクロールは止めない（touch-action:pan-y） */
+.ds-swipe{overflow:hidden;touch-action:pan-y;}
+.ds-swipe-track{display:flex;will-change:transform;}
+.ds-swipe-track > *{flex:0 0 100%;min-width:0;}
+.ds-swipe img{-webkit-user-drag:none;user-select:none;}
+
+/* ---- 3 巡目（2026-11-17）。出典は WORKS/rulings-harvest-3/SYNTHESIS.md。規則の文は guides へ足す案（G14〜G18、清水さんの了承待ち） ---- */
+
+/* 上部の帯｜画面ごとに作らない 1 つの部品（ai-look-ban-list R13）。全幅の帯を上に固定し、色は画面の最上端まで埋める（safe-area の内側に余白を足す）。
+   左・中央・右の 3 区画で左右を同じ幅にし、右に操作が有っても無くても中央の名前を動かさない（ちびサポ v4 591・またねっと R26）。
+   ボタンは絶対位置で置かず区画の流れに乗せる。状態の知らせは帯に常設せずトーストで出し、帯は 1 行に収める（commentor 2026-10-09）。
+   タブの段は帯の中に入れ、ロゴの段と 1 つの塊として固定する（またねっと 2026-08-22）。〔仮〕大きさの違う要素の揃えは中央（下端の裁定との食い違いは SYNTHESIS の X12） */
+.ds-header{position:sticky;top:0;z-index:2;background:var(--ds-surface);border-bottom:var(--ds-line-w) solid var(--ds-border);
+  padding-top:env(safe-area-inset-top,0px);}
+.ds-header-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:var(--ds-sp-2);
+  min-height:var(--ds-btn-h);padding:var(--ds-sp-1) var(--ds-sp-2);}
+.ds-header-start{justify-self:start;display:flex;align-items:center;gap:var(--ds-sp-1);min-width:0;}
+.ds-header-end{justify-self:end;display:flex;align-items:center;gap:var(--ds-sp-1);min-width:0;}
+.ds-header-title{margin:0;min-width:0;max-width:60vw;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;
+  font:var(--ds-fw-bold) var(--ds-fs-title)/var(--ds-lh-tight) var(--ds-font-head);font-feature-settings:inherit;}
+/* 戻るは左の 1 か所だけ。行き先の名前は戻った先の見出しと同じ語。戻り先が無い画面でも高さは変えない（区画の高さは帯が持つ） */
+.ds-back{display:inline-flex;align-items:center;gap:var(--ds-sp-1);min-height:var(--ds-btn-h);padding:0 var(--ds-sp-1);
+  color:var(--ds-text);text-decoration:none;font:var(--ds-fw-medium) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-back svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;flex:none;}
+.ds-header-tabs{display:flex;gap:var(--ds-sp-1);padding:0 var(--ds-sp-2);overflow-x:auto;scrollbar-width:none;}
+.ds-header-tabs > a,.ds-header-tabs > button{flex:none;display:inline-flex;align-items:center;min-height:var(--ds-btn-h);padding:0 var(--ds-sp-3);
+  border:0;border-bottom:2px solid transparent;background:none;color:var(--ds-text-secondary);text-decoration:none;cursor:pointer;
+  font:var(--ds-fw-medium) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-header-tabs > [aria-current="page"],.ds-header-tabs > [aria-selected="true"]{color:var(--ds-text);border-bottom-color:var(--ds-accent-text);} /* 今いる所の下線は文字用の主色。家庭向けの黄は白の地で 1.3:1 なので見えない */
+
+/* 先頭にアイコンの列を持つ行｜アイコンは左に同じ幅の列を取り、中身の始まりをそろえる（ちびサポ 2026-09-26・ちびサポ 2026-10-19・またねっと R106）。
+   行の右端の送りの印は文字の記号（›）にせず SVG にする（またねっと 2026-08-18）。名前・札・日付は同じ行の中で上下中央にそろえる（またねっと 2026-09-30） */
+.ds-item{display:grid;grid-template-columns:var(--ds-item-icon-w,20px) minmax(0,1fr) auto;column-gap:var(--ds-sp-3);align-items:center;
+  min-height:var(--ds-btn-h);padding:var(--ds-sp-2) var(--ds-sp-3);color:var(--ds-text);text-decoration:none;}
+.ds-item + .ds-item{border-top:var(--ds-line-w) solid var(--ds-border-subtle);}
+.ds-item-icon{display:flex;justify-content:center;}
+.ds-item-icon svg,.ds-item-end svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+.ds-item-icon svg{color:var(--ds-text-secondary);}
+.ds-item-main{min-width:0;display:flex;flex-direction:column;gap:var(--ds-sp-0h);}
+.ds-item-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere;font:var(--ds-fw-medium) var(--ds-fs-body)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-item-meta{display:flex;align-items:center;gap:var(--ds-sp-2);min-width:0;color:var(--ds-text-muted);font:var(--ds-fw-regular) var(--ds-fs-meta)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-item-end{display:flex;align-items:center;gap:var(--ds-sp-2);color:var(--ds-text-muted);font:var(--ds-fw-regular) var(--ds-fs-meta)/var(--ds-lh-tight) var(--ds-font-num);font-feature-settings:inherit;white-space:nowrap;}
+
+/* 入力の欄の組み｜ラベルは欄の上。何を入れるかと任意かどうかを語で書く（「カテゴリ名（任意）」ちびサポ 2026-09-28）。
+   ラベル・小見出しは錯視で左へ飛び出して見えるので 1px 右へ（ai-look-ban-list R10 の代表の発話。またねっと R8） */
+.ds-label{padding-left:var(--ds-label-nudge,1px);}
+.ds-optional{margin-left:var(--ds-sp-1);color:var(--ds-text-muted);font-weight:var(--ds-fw-regular);}
+/* 〔仮〕読まないと入れ間違える欄だけ、説明を欄の前に 1 行置く（またねっと 2026-09-30）。それ以外の補足はラベルの title（ui-text-minimal）。食い違いは X13 */
+.ds-field-note{margin:0;padding-left:var(--ds-label-nudge,1px);color:var(--ds-text-secondary);font:var(--ds-fw-regular) var(--ds-fs-sm)/var(--ds-lh-body) var(--ds-font-sans);font-feature-settings:inherit;}
+/* 誤りは欄の下に 1 行。入れた文字は消さない（G4） */
+.ds-field-error{margin:0;color:var(--ds-danger);font:var(--ds-fw-regular) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+/* 単位は欄の外に書く（「年」「月」またねっと 2026-08-16）。欄の幅は中身に合わせ、横に並べる */
+.ds-unit-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ds-sp-2);}
+.ds-unit-field{display:inline-flex;align-items:center;gap:var(--ds-sp-1);}
+.ds-unit-field > .ds-input{width:var(--ds-unit-input-w,6em);}
+.ds-unit{color:var(--ds-text-secondary);font:var(--ds-fw-regular) var(--ds-fs-body)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+/* 選択肢は縦 1 列（2 列以上の格子にしない）。fieldset と legend で組み、行全体を押せる高さにする。
+   「その他」を選んだときだけ自由入力の欄を出す（ちびサポ 2026-10-04）。あいまいな「両方」は置かない */
+.ds-choices{margin:0;padding:0;border:0;display:flex;flex-direction:column;min-width:0;}
+.ds-choices > legend{padding:0 0 var(--ds-sp-1h);}
+.ds-choice{display:flex;align-items:center;gap:var(--ds-sp-2);min-height:var(--ds-field-h);cursor:pointer;
+  font:var(--ds-fw-regular) var(--ds-fs-body)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-choice > input{width:18px;height:18px;margin:0;flex:none;accent-color:var(--ds-accent);}
+.ds-other-input{display:none;}
+.ds-choices:has(input[data-other]:checked) .ds-other-input{display:block;}
+/* 任意で複数入れる欄は 1 つだけ出し、「＋」で上限まで足す（またねっと 2026-08-18。上限 3）。足すボタンは上限で消す（G3） */
+.ds-repeat{display:flex;flex-direction:column;gap:var(--ds-sp-2);}
+.ds-repeat > .ds-icon-btn{align-self:flex-start;}
+.ds-repeat > .ds-icon-btn[hidden]{display:none;}
+
+/* 見出し｜本文より大きさ・太さで上回らせ（R6）、上の空きを見出しの大きさに比例させて下を狭くする（記憶 heading-top-space-scales-with-heading-size）。
+   〔仮〕比（上 = 文字の 2 倍前後・下 = その 4 分の 1）は清水さんの数値の指定ではなく目安。見本で判断をもらう。飾りの線・帯・色は付けない（R3） */
+.ds-h1,.ds-h2{margin:2em 0 .5em;font-family:var(--ds-font-head);font-weight:var(--ds-fw-bold);line-height:var(--ds-lh-tight);letter-spacing:var(--ds-tracking-head);}
+.ds-h1{font-size:var(--ds-fs-head);}
+.ds-h2{font-size:var(--ds-fs-title);}
+/* 3 段目は置かない。本文と同じ大きさの見出しは太さ 1 つの差しか持てず、本文より 2 つ以上で上回る決まり（またねっと 2026-08-16）を満たせない */
+:is(.ds-h1,.ds-h2):first-child{margin-top:0;}
+/* 文節の改行｜見出し・リード文に data-budoux を付け、src/phrase-wrap.js が文節を .ds-phrase-unit（折らない span）で包む（web-ui-baseline.md「日本語の文字組み」）。
+   文節が器より広いときだけ .ds-phrase-long で折れるように戻し、親の overflow-wrap:anywhere で割る。境目を中に持つ子要素は .ds-phrase-open で中を折れるようにし、
+   文節がその要素の端をまたぐ側には WORD JOINER を生成内容で置いて折れないようにする（読み上げには入れない） */
+.ds-phrase{overflow-wrap:anywhere;font-feature-settings:"pkna";text-spacing-trim:trim-start;line-break:strict;}
+/* 文節は pre で折らない（中の空白は phrase-wrap.js が半角 1 つにそろえる）。nowrap だと WebKit が中の空白を行の幅の判定から外し、器から最大で空白 1 つ分はみ出す */
+.ds-phrase-unit{white-space:pre;}
+.ds-phrase-unit.ds-phrase-long,.ds-phrase .ds-phrase-open{white-space:normal;}
+.ds-phrase-glue-start::before,.ds-phrase-glue-end::after{content:"\2060";content:"\2060" / "";}
+
+/* ---- 4 巡目（2026-11-17）。出典は WORKS/rulings-harvest-4/SYNTHESIS.md。規則の文は guides へ足す案（G19〜G21、清水さんの了承待ち） ---- */
+
+/* 折り返さない短い表示｜日付・曜日・時刻・日付の範囲・ボタン・札は途中で折らない。入らない幅では並びの側が折り返す（commentor・ちびサポ 2026-10-09・10-12） */
+.ds-nowrap{white-space:nowrap;}
+/* 日時は日付・時刻・長さの中で折らず、半角スペースの所でだけ折る（ちびサポ v4 675）。1 つの部分が幅より長いときだけ中で折る */
+.ds-when:not(td,th){display:inline-block;max-width:100%;}
+.ds-when{word-break:keep-all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;} /* inline-block: 前の「・」との間で折れず中で割れるのを防ぐ */
+
+/* 表｜幅が足りない表は器の中で横にスクロールし、ページを横に広げない。狭い幅でもカードに組み替えない（裁定 2026-10-21「常に表のまま」）。
+   文字は左揃えにし、列の見出しの寄せを中身にそろえる（G14・裁定 2026-10-01・10-22）。金額・件数・割合など大小を比べる数の列は、見出しも中身も右寄せにし（th・td に .ds-num。裁定 2026-11-26 G20、Primer・SmartHR）、日時・番号など大小を比べない列は左揃えのまま。
+   性質の違う項目は列を分ける（2026-10-18）。
+   セルは既定で折らない。入らない幅では表ごと器の中で横に送り、列を縮めて中で 1 字ずつ折る崩れを部品の既定で起こさない（2026-11-26 清水さん「表示崩れが起きないのは大前提」。G20 を改めた）。
+   伸びる列（題名など）は td に data-grow を付け、中を .ds-truncate で包む。残りの幅を全部取り、入らない分を省略記号で切る（全文は title）。最小の幅は --ds-table-grow-min（既定 10em）で、割る幅では表ごと横に送る。
+   折り返してよい長い文の列だけ data-wrap を付ける。
+   列の幅の決め方は 2 通り: data-fit は中身が 1 行で収まる幅まで広げる（分析の表。2026-07-13・10-01）、
+   data-fixed は列の幅をそろえて 1 行で省略記号で切る（製品の一覧。2026-10-16・commentor・fsm-client）。 */
+.ds-table-wrap{max-width:100%;overflow-x:auto;}
+.ds-table{width:100%;border-collapse:collapse;font:var(--ds-fw-regular) var(--ds-fs-body)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;color:var(--ds-text);}
+.ds-table th,.ds-table td{padding:var(--ds-sp-2) var(--ds-sp-3);text-align:left;vertical-align:middle;border-bottom:var(--ds-line-w) solid var(--ds-border-subtle);}
+.ds-table thead th{border-bottom-color:var(--ds-border);white-space:nowrap;color:var(--ds-text-secondary);font:var(--ds-fw-bold) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-table th,.ds-table td{white-space:nowrap;}
+.ds-table td[data-grow]{width:100%;}
+.ds-table td[data-grow] > .ds-truncate{display:block;width:0;min-width:100%;} /* 中の語は列の幅の計算に入れず、列の幅いっぱいで切る */
+.ds-table td[data-grow]::after{content:"";display:block;width:var(--ds-table-grow-min,10em);height:0;} /* 伸びる列の最小の幅 */
+.ds-table [data-wrap]{white-space:normal;overflow-wrap:anywhere;min-width:12em;}
+/* 表の中のリンク（名前・並べ替えの見出し）に常時の下線を付けない。重ねたときだけ下線。絞り込みは見出しでなく絞り込みの部品で見せる（2026-11-26 清水さん） */
+.ds-table a{color:inherit;text-decoration:none;}
+@media (hover:hover){ .ds-table td a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;} }
+.ds-table .ds-num,.ds-table .ds-when{font-variant-numeric:tabular-nums;}
+.ds-table :is(th,td).ds-num{text-align:right;}
+.ds-table th.ds-num .ds-th-sort{flex-direction:row-reverse;} /* 並べ替えの印を語の左に置き、語の右端を数の右端にそろえる */
+.ds-table[data-fit]{width:auto;min-width:100%;}
+.ds-table[data-fit] td{white-space:nowrap;}
+.ds-table[data-fixed]{table-layout:fixed;width:max(100%, var(--ds-table-min-w, 36em));} /* 固定の列の合計が器より広いと伸びる列が 0 幅に潰れるので、表の幅の下限を持ち、足りない分は器の中で横に送る */
+.ds-table[data-fixed] td{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+/* 分類の見出しの行は全幅に薄い地を敷く（裁定 2026-10-08・fsm-client 2026-10-18） */
+.ds-table tr.ds-table-group > th{background:var(--ds-fill);color:var(--ds-text);font:var(--ds-fw-medium) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+/* 横に送る表で分類の見出しの語（件数など）を器の幅に留めるときは、中身を .ds-table-group-in で包む。器が幅の基準（container）になり、中身は左に貼り付いて器の幅だけを取る。
+   包まない表は今までどおり（器を container にしないので、幅を中身から決める親の中でも器が潰れない）（0.4.2。fsm-client T001 2 段目） */
+.ds-table-wrap:has(.ds-table-group-in){container-type:inline-size;}
+.ds-table tr.ds-table-group > th:has(> .ds-table-group-in){padding:0;}
+.ds-table-group-in{position:sticky;left:0;box-sizing:border-box;width:100cqw;padding:var(--ds-sp-2) var(--ds-sp-3);}
+
+/* ---- 5 巡目（2026-11-23）。各ツールの最新の版の棚卸しから、2 製品以上にあるか guides が求める部品を足した（TASKS T004）。
+   出典の略: CMT=commentor runtime/runtime.css、FC=fsm-client docs/design-system/components.css、MN=またねっと docs/design-system/previews、
+   FCS=ちびサポ src/assets/style.css、VO=ちびコレ VOICE docs/design-system/voice/components.css、CL=ちびコレ CLOTH docs/design-system/cloth/components.css。
+   製品で値が割れる寸法は、部品の上の --ds-*（既定の値つき）で差し替えられるようにし、〔仮〕と書く ---- */
+
+/* ツールチップ｜ui-text-minimal.md の「ツールチップの出し方」。小さな暗いラベル 1 行（12px）、動きは付けない。
+   出し入れは src/tooltip.js（400ms の遅れ・直前に出ていたら遅れなし・タッチ端末では出さない）。読み上げの名前は aria-label に残す（FC .tip） */
+.ds-tip{position:fixed;z-index:var(--ds-z-tooltip);max-width:min(320px,calc(100vw - 2 * var(--ds-sp-2)));box-sizing:border-box;
+  padding:var(--ds-sp-1) var(--ds-sp-2);border-radius:var(--ds-r-sm);background:var(--ds-dark-surface);color:var(--ds-dark-text);
+  font:var(--ds-fw-regular) 12px/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none;} /* 12px は guides の指定。テーマの fs-sm（家庭向け 15px）に乗せない */
+.ds-tip[hidden]{display:none;}
+
+/* 状態の札｜押せない札。高さ 20px 以下・枠なし・薄い地で、押せる札（.ds-chip 28px・枠あり）と形で見分ける（MN RULES R5「押せないものは 20px 以下・枠なし」）。
+   色は補助で、語で伝える（FCS label・FC R:134）。長くなりうる値は札にせず平文で出す（.ds-chip と同じ裁定 2026-08-23） */
+.ds-tag{display:inline-flex;align-items:center;flex:none;height:var(--ds-tag-h,20px);padding:0 var(--ds-sp-2);box-sizing:border-box;
+  border-radius:var(--ds-tag-r,var(--ds-r-xs));background:var(--ds-fill-strong);color:var(--ds-text-secondary);
+  font:var(--ds-fw-bold) var(--ds-fs-meta)/1 var(--ds-font-sans);font-feature-settings:inherit;white-space:nowrap;max-width:100%;}
+/* 長くなりうる題（付けた頁の名前など）は語を span で包む。器より長いときは札を器の幅で止め、語を省略記号で切る（全文は title）。表のセルでは札は縮まず、表ごと横に送る（0.4.2。fsm-client T001） */
+.ds-tag > span{min-width:0;overflow:hidden;text-overflow:ellipsis;}
+/* 外せるタグ｜付いているタグは .ds-tag に × のボタンを足す。丸い端の .ds-chip は効いている条件（検索の語・絞り込み）だけに使う（2026-11-26 清水さん「タグはタグっぽい見た目」） */
+.ds-tag:has(> button){gap:var(--ds-sp-0h);font-weight:var(--ds-fw-medium);}
+.ds-tag > button{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;width:16px;height:16px;
+  margin:0 calc(-1 * var(--ds-sp-1)) 0 0;padding:0;border:0;border-radius:var(--ds-r-xs);background:none;color:inherit;cursor:pointer;}
+.ds-tag > button::before{content:"";position:absolute;inset:-6px;}
+@media (max-width:760px),(pointer:coarse){ .ds-tag > button::before{inset:-14px;} } /* 押せる面 44px */
+@media (hover:hover){ .ds-tag > button:hover{background:var(--ds-fill-strong);color:var(--ds-text);} }
+.ds-tag > button:focus-visible{outline:var(--ds-focus-outline);outline-offset:1px;}
+.ds-tag > button svg{width:10px;height:10px;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linecap:round;}
+/* 札を並べる器｜札どうしの間は器の gap が持つ（札に margin を付けない）。表のセル・項目と値の値の中で複数の札を並べるときも必ずこれで包む（2026-11-26 清水さん「タグ間の gap がない」） */
+.ds-tags{display:inline-flex;flex-wrap:wrap;align-items:center;gap:var(--ds-sp-1);max-width:100%;}
+.ds-table .ds-tags{flex-wrap:nowrap;} /* 表のセルは既定で折らない（G20）。札も 1 行に並べ、入らない幅では表ごと横に送る */
+/* 印だけの札｜種類（依頼・承認など）のような択一の値を印で出すときも、地の色を付けた札にして地の文の印と分ける（2026-11-26 清水さん「選択型なので背景色を付ける」）。
+   印だけでは意味が伝わらないので、aria-label と title に語を入れる（U14） */
+.ds-tag[data-icon]{width:var(--ds-tag-h,20px);padding:0;justify-content:center;}
+.ds-tag > svg{flex:none;width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+.ds-tag-success{background:var(--ds-success-surface);color:var(--ds-success);}
+.ds-tag-warning{background:var(--ds-warning-surface);color:var(--ds-warning);}
+.ds-tag-danger{background:var(--ds-danger-surface);color:var(--ds-danger);}
+.ds-tag-info{background:var(--ds-info-surface);color:var(--ds-info);}
+/* 点と語｜一覧の中の状態は札でなく 6px の点と語で出す（FC .dot・.state-word、RULES 198-200）。点だけで意味を伝えない */
+.ds-state{display:inline-flex;align-items:center;gap:var(--ds-sp-1h);color:var(--ds-text-secondary);font:var(--ds-fw-regular) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;white-space:nowrap;}
+.ds-state::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--ds-state-color,var(--ds-text-muted));}
+.ds-state[data-state="success"]{--ds-state-color:var(--ds-success);}
+.ds-state[data-state="warning"]{--ds-state-color:var(--ds-warning);}
+.ds-state[data-state="danger"]{--ds-state-color:var(--ds-danger);}
+.ds-state[data-state="active"]{--ds-state-color:var(--ds-accent-text);}
+/* アイコンと語｜印と語の間を空け、上下の中央をそろえ、語は薄くする（表の公開範囲・共有の列など。2026-11-26 清水さん） */
+.ds-icon-text{display:inline-flex;align-items:center;gap:var(--ds-sp-1h);color:var(--ds-text-secondary);font:var(--ds-fw-regular) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;white-space:nowrap;}
+.ds-icon-text > svg{flex:none;width:14px;height:14px;}
+
+/* チェックボックス｜.ds-choice の中の input type="checkbox"。一部を選んだ状態は indeterminate（読み上げは「一部を選択」FC RULES 224）。
+   箱の大きさは製品で割れている（FC 16・MN 22・FCS 20・CL 24px）。既定は --ds-check-box（業務の PC は 16px、ほかと指で触る端末は 18px）、--ds-check-size で差し替える */
+.ds-choice > input{width:var(--ds-check-size,var(--ds-check-box));height:var(--ds-check-size,var(--ds-check-box));}
+.ds-choice:has(> input:disabled){color:var(--ds-text-muted);cursor:not-allowed;}
+.ds-choice > input:focus-visible{outline:var(--ds-focus-outline);outline-offset:2px;}
+/* 一覧の行の頭のチェック（一括の操作の対象を選ぶ）。押せる面は行の高さに合わせる */
+.ds-row-check{display:inline-flex;align-items:center;justify-content:center;width:var(--ds-btn-h);height:var(--ds-btn-h);flex:none;cursor:pointer;}
+.ds-row-check > input{width:var(--ds-check-size,16px);height:var(--ds-check-size,16px);margin:0;accent-color:var(--ds-accent);cursor:pointer;}
+
+/* スイッチ｜すぐ効くオン・オフ（保存ボタンを押さずに切り替わる設定）。input type="checkbox" role="switch" で作る（MN toggle.html 44×24・つまみ 20px）。
+   つまみの移動は位置の変化として動かし、動きを控える設定では動かさない（MN RULES 217 の例外）。ほかの製品には無い。複数から 1 つを選ぶ切り替えは .ds-seg */
+.ds-switch{-webkit-appearance:none;appearance:none;position:relative;flex:none;width:44px;height:24px;margin:0;border-radius:12px;
+  background:var(--ds-text-muted);cursor:pointer;transition:background-color var(--ds-dur-fast) var(--ds-ease-out);}
+.ds-switch::before{content:"";position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:var(--ds-surface);
+  box-shadow:var(--ds-shadow-xs);transition:transform var(--ds-dur-fast) var(--ds-ease-out);}
+.ds-switch:checked{background:var(--ds-switch-on,var(--ds-accent-text));} /* 押せる部品の形は地と 3:1 以上。家庭向けの黄は白で 1.3:1 なので文字用の主色で塗る（裁定 2026-11-23） */
+.ds-switch:checked::before{transform:translateX(20px);}
+.ds-switch:disabled{opacity:var(--ds-disabled-opacity);cursor:not-allowed;}
+.ds-switch:focus-visible{outline:var(--ds-focus-outline);outline-offset:2px;}
+/* 行の組み: 左に名前、右にスイッチ。行全体を押せる高さにする（MN .toggle-row 44px） */
+.ds-switch-row{display:flex;align-items:center;justify-content:space-between;gap:var(--ds-sp-3);min-height:var(--ds-field-h);cursor:pointer;
+  font:var(--ds-fw-regular) var(--ds-fs-body)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+
+/* 複数行の入力｜高さは中身に合わせて伸ばさず、最小の高さを持つ。手で大きさを変える角は出さない（MN inputs.html textarea） */
+.ds-textarea{box-sizing:border-box;width:100%;min-height:var(--ds-textarea-min-h,96px);padding:var(--ds-sp-2h) var(--ds-sp-3);
+  border:var(--ds-line-w) solid var(--ds-border);border-radius:var(--ds-r-field);background:var(--ds-surface);color:var(--ds-text);
+  font-family:var(--ds-font-sans);font-size:var(--ds-input-size);line-height:var(--ds-lh-body);resize:none;}
+.ds-textarea::placeholder{color:var(--ds-text-muted);}
+.ds-textarea[aria-invalid="true"]{border-color:var(--ds-danger);}
+.ds-textarea:disabled{background-color:var(--ds-surface-sunken);color:var(--ds-text-muted);cursor:not-allowed;}
+.ds-textarea:focus-visible{outline:var(--ds-focus-outline);outline-offset:2px;}
+/* 文字数｜maxlength のある欄だけ、欄の右下の外に「120 / 200」（MN 裁定③）。上限を超えそうなら危険の色（data-over） */
+.ds-char-count{align-self:flex-end;margin:0;color:var(--ds-text-muted);font:var(--ds-fw-regular) var(--ds-fs-meta)/var(--ds-lh-tight) var(--ds-font-num);font-feature-settings:inherit;font-variant-numeric:tabular-nums;}
+.ds-char-count[data-over="true"]{color:var(--ds-danger);}
+/* 読むだけの欄｜直せないことを地で示し、押せない欄（disabled）と分ける。文字は選んで写せる（MN inputs.html readonly） */
+.ds-input[readonly],.ds-textarea[readonly]{background-color:var(--ds-surface-sunken);border-style:dashed;color:var(--ds-text-secondary);}
+
+/* キーの印｜ショートカットの一覧と ⌘K の候補の右に置く。⌘ は Mac 以外では Ctrl と書く（CMT .cmt-shortcut-row kbd・RULES 202） */
+.ds-kbd{display:inline-flex;align-items:center;justify-content:center;min-width:var(--ds-sp-6);box-sizing:border-box;padding:var(--ds-sp-0h) var(--ds-sp-1h);
+  border:var(--ds-line-w) solid var(--ds-border);border-bottom-width:2px;border-radius:var(--ds-r-xs);background:var(--ds-surface-sunken);
+  color:var(--ds-text-secondary);font:var(--ds-fw-regular) var(--ds-fs-sm)/1.4 var(--ds-font-sans);font-feature-settings:inherit;white-space:nowrap;}
+
+/* 文中のリンク｜主色と下線。下線は語から少し離す（CMT .cmt-body-link・FCS .link・CL 文中リンク offset 3px）。長い URL は途中で折る */
+.ds-link{color:var(--ds-accent-text);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere;}
+@media (hover:hover){ .ds-link:hover{text-decoration-thickness:2px;} }
+.ds-link:focus-visible{outline:var(--ds-focus-outline);outline-offset:2px;border-radius:var(--ds-r-xs);}
+
+/* 浮かぶ面｜ボタンの下に重ねて開き、一覧を押し下げない。外を押すか Esc で閉じ、開いたボタンへフォーカスを戻す（CMT .pop・FC .fpop、C6a 179・FC R:279）。
+   選んですぐ閉じる項目の列は .ds-menu、条件を組んでから閉じる面はこちら */
+/* 開くボタンと面を .ds-popover-anchor で包む。面は包みの下端に左をそろえて出し、data-align="end" なら右をそろえる */
+.ds-popover-anchor{position:relative;display:inline-flex;}
+.ds-popover{position:absolute;top:100%;left:0;z-index:var(--ds-z-popover);width:var(--ds-popover-w,340px);max-width:calc(100vw - 2 * var(--ds-sp-4));box-sizing:border-box;
+  margin-top:var(--ds-sp-1);padding:var(--ds-sp-3) var(--ds-sp-4) var(--ds-sp-4);display:flex;flex-direction:column;gap:var(--ds-sp-3);
+  background:var(--ds-surface);border:var(--ds-line-w) solid var(--ds-card-border);border-radius:var(--ds-r-card);box-shadow:var(--ds-shadow-overlay);}
+.ds-popover[data-align="end"]{left:auto;right:0;}
+.ds-popover[hidden]{display:none;}
+.ds-popover:not([hidden]){animation:ds-surface-in var(--ds-dur-base) var(--ds-ease-out);}
+/* メニューの押せない項目｜地を出さず文字を弱く。hover でも塗らない（CMT components.css .menu-pop の押せない項目・RULES 164） */
+.ds-menu [aria-disabled="true"]{color:var(--ds-text-muted);cursor:not-allowed;}
+@media (hover:hover){ .ds-menu [aria-disabled="true"]:hover{background:transparent;} }
+.ds-menu [role="option"]:focus-visible,.ds-menu [role="menuitem"]:focus-visible{outline:var(--ds-focus-outline);outline-offset:-2px;}
+
+/* 切り替えを全幅に｜スマホの画面の上の切り替えは横幅いっぱいに等分する（FCS .switch・VO .switch・CL .switch がどれも全幅） */
+.ds-seg[data-block]{display:grid;width:100%;align-self:stretch;}
+
+/* タブ｜見る中身を替えるのはタブ、見せ方を替えるのは切り替え（.ds-seg）（CL DESIGN 118）。帯の中のタブ（.ds-header-tabs）と同じ形を、帯の外でも使う */
+.ds-tabs{display:flex;gap:var(--ds-sp-1);overflow-x:auto;scrollbar-width:none;border-bottom:var(--ds-line-w) solid var(--ds-border-subtle);}
+.ds-tabs > a,.ds-tabs > button{flex:none;display:inline-flex;align-items:center;min-height:var(--ds-btn-h);padding:0 var(--ds-sp-3);
+  border:0;border-bottom:2px solid transparent;margin-bottom:calc(-1 * var(--ds-line-w));background:none;color:var(--ds-text-secondary);text-decoration:none;cursor:pointer;
+  font:var(--ds-fw-medium) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-tabs > [aria-current="page"],.ds-tabs > [aria-selected="true"]{color:var(--ds-text);border-bottom-color:var(--ds-accent-text);}
+.ds-tabs > :focus-visible,.ds-header-tabs > :focus-visible{outline:var(--ds-focus-outline);outline-offset:-2px;}
+
+/* 人の印｜写真が無ければ名前の頭の 1 字。隣に名前があれば img の alt は空（MN RULES R36）。重ねて並べるときは白い縁で区切る（MN .avatar-stack −8px・FC .avatar 28px・CMT .av） */
+.ds-avatar{display:inline-flex;align-items:center;justify-content:center;flex:none;width:var(--ds-avatar-size,28px);height:var(--ds-avatar-size,28px);
+  border-radius:50%;overflow:hidden;background:var(--ds-accent-subtle);color:var(--ds-accent-text);
+  font:var(--ds-fw-bold) calc(var(--ds-avatar-size,28px) * .42)/1 var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-avatar > img{width:100%;height:100%;object-fit:cover;}
+.ds-avatars{display:inline-flex;align-items:center;}
+.ds-avatars > .ds-avatar{box-shadow:0 0 0 2px var(--ds-surface);}
+.ds-avatars > .ds-avatar + .ds-avatar{margin-left:calc(var(--ds-avatar-size,28px) * -.28);}
+
+/* トーストの操作｜「元に戻す」など 1 つだけ。札は押せないまま、ボタンだけ押せる。出している時間は 5 秒で、マウスを重ねる間とフォーカスの間は止める
+   （CMT .cmt-status-toast-action・RULES 180・203、FC・FCS・VO・CL にも同じ形）。振る舞いは src/feedback.js の showToast の action */
+.ds-toast:has(.ds-toast-action){display:flex;align-items:center;gap:var(--ds-sp-3);padding-right:var(--ds-sp-2);pointer-events:auto;} /* 札のどこに重ねても止まる */
+.ds-toast-action{pointer-events:auto;flex:none;margin:calc(-1 * var(--ds-sp-1)) 0;padding:var(--ds-sp-1) var(--ds-sp-2);border:0;border-radius:var(--ds-r-sm);
+  background:transparent;color:var(--ds-dark-text);font:var(--ds-fw-bold) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;cursor:pointer;}
+@media (hover:hover){ .ds-toast-action:hover{background:var(--ds-dark-fill);} }
+.ds-toast-action:focus-visible{outline:var(--ds-dark-focus-outline);outline-offset:2px;}
+@media (max-width:760px),(pointer:coarse){ .ds-toast-action{min-height:var(--ds-touch-min);} }
+
+/* 失敗のトースト｜画面全体にかかわる失敗とやり直しの知らせ（showToast の kind: "error"）。role="alert" で読み上げ、時間では消えず、閉じる（×）か操作のボタン（例「もう一度」）を押すまで残る。
+   2 行で、1 行目に何ができなかったか、2 行目に理由か直し方。色は今のトーストの暗い 1 色のまま、1 行目の頭に危険の色の点を付ける（暗い面で見えるよう白を 3 割混ぜる）。
+   欄ごとの失敗は欄の下の .ds-field-error に出し、トーストにしない（裁定 2026-11-24） */
+.ds-toast[data-kind="error"]{display:flex;align-items:center;gap:var(--ds-sp-2);padding-right:var(--ds-sp-2);}
+.ds-toast[data-kind="error"][data-open="true"]{pointer-events:auto;} /* 開いている間だけ押せる（閉じた後の見えない札が下の操作を止めない） */
+.ds-toast-text{display:flex;flex-direction:column;gap:var(--ds-sp-1);flex:1 1 auto;min-width:0;overflow-wrap:anywhere;}
+.ds-toast-msg{font-weight:var(--ds-fw-bold);}
+.ds-toast-msg::before{content:"";display:inline-block;width:8px;height:8px;margin-right:var(--ds-sp-2);border-radius:50%;vertical-align:middle;
+  background:color-mix(in srgb,var(--ds-danger) 70%,#fff);}
+.ds-toast-detail{color:var(--ds-dark-text-secondary);}
+.ds-toast-close{color:var(--ds-dark-text-secondary);}
+@media (hover:hover){ .ds-toast-close:hover:not(:disabled){background:var(--ds-dark-fill);color:var(--ds-dark-text);} }
+.ds-toast-close:focus-visible{outline:var(--ds-dark-focus-outline);outline-offset:2px;}
+
+/* ===== 画面の枠の骨組み（5 巡目）。置き方と押せる高さだけを決め、塗り・高さ・印は製品ごとに割れているので --ds-* で差し替える ===== */
+
+/* 下のナビ｜スマホの主な行き先 3〜5 つを画面の下に固定し、等分する。今いる所は aria-current="page"。アイコン 24px と語（MN・FCS・VO・CL）。
+   〔仮〕高さ（FCS 64・VO 64・CL 72px）・語の位置・今いる所の印（FCS 黒塗り・VO 錠剤・CL 墨の字）は割れているので、既定は主色の字と太字だけ。
+   下端の余白は safe-area を 6.5px までに抑える（FCS tokens --nav-safe・VO と同じ値） */
+.ds-bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:var(--ds-z-float);display:grid;grid-auto-flow:column;grid-auto-columns:1fr;
+  height:calc(var(--ds-bottom-nav-h,64px) + min(env(safe-area-inset-bottom,0px),6.5px));padding-bottom:min(env(safe-area-inset-bottom,0px),6.5px);box-sizing:border-box;
+  background:var(--ds-surface);box-shadow:inset 0 var(--ds-line-w) 0 var(--ds-border);}
+.ds-bottom-nav > a,.ds-bottom-nav > button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--ds-sp-1);min-height:var(--ds-touch-min);
+  border:0;background:none;color:var(--ds-text-muted);text-decoration:none;cursor:pointer;font:var(--ds-fw-medium) var(--ds-fs-meta)/1.2 var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-bottom-nav svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+.ds-bottom-nav > [aria-current="page"]{color:var(--ds-accent-text);font-weight:var(--ds-fw-bold);}
+.ds-bottom-nav > :active{transform:scale(var(--ds-scale-press));}
+.ds-bottom-nav > :focus-visible{outline:var(--ds-focus-outline);outline-offset:-4px;border-radius:var(--ds-r-btn);}
+/* 下に固定した物があるときは、一覧の末尾とトーストをその上へ上げる（隠さない）。アプリの包み（#app など）の中に置いても効くよう子孫で探す。
+   見本のように枠の中へ閉じ込めて置く物は data-contained を付けて外す */
+body:has(.ds-bottom-nav:not([data-contained])){padding-bottom:calc(var(--ds-bottom-nav-h,64px) + min(env(safe-area-inset-bottom,0px),6.5px));
+  --ds-toast-bottom:calc(var(--ds-bottom-nav-h,64px) + var(--ds-sp-3));}
+
+/* 浮かぶ丸｜その画面の主な 1 つの「足す」だけ。右下、下のナビの上に置く。aria-label は必須（FCS .fab 56px・VO .fab 64px・MN .nav-cta 56px） */
+.ds-fab{position:fixed;right:calc(var(--ds-sp-4) + env(safe-area-inset-right,0px));bottom:calc(var(--ds-fab-bottom,var(--ds-sp-4)) + env(safe-area-inset-bottom,0px));z-index:var(--ds-z-float);
+  display:inline-flex;align-items:center;justify-content:center;width:var(--ds-fab-size,56px);height:var(--ds-fab-size,56px);padding:0;border:0;border-radius:50%;
+  background:var(--ds-accent);color:var(--ds-on-accent);box-shadow:var(--ds-shadow-float);text-decoration:none;cursor:pointer;}
+.ds-fab svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;}
+.ds-fab:active{transform:scale(var(--ds-scale-press));}
+.ds-fab:focus-visible{outline:var(--ds-focus-outline);outline-offset:3px;}
+body:has(.ds-bottom-nav:not([data-contained])) .ds-fab{--ds-fab-bottom:calc(var(--ds-bottom-nav-h,64px) + var(--ds-sp-4));}
+
+/* 左の列｜PC の業務ツールの行き先。今いる所は aria-current="page"。節は開閉できる。1023px 以下は引き出しにし、暗い所の上に重ねる
+   （FC .side 232px・.nav-item 32px・RULES 285）。〔仮〕今いる所は FC と CMT と同じ「暗い地に白い字」 */
+.ds-side-nav{display:flex;flex-direction:column;gap:var(--ds-sp-0h);width:var(--ds-side-nav-w,232px);box-sizing:border-box;padding:var(--ds-sp-2);
+  background:var(--ds-surface-sunken);border-right:var(--ds-line-w) solid var(--ds-border-subtle);overflow-y:auto;}
+.ds-side-nav-label{padding:var(--ds-sp-3) var(--ds-sp-2h) var(--ds-sp-1);color:var(--ds-text-muted);font:var(--ds-fw-medium) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-nav-item{display:flex;align-items:center;gap:var(--ds-sp-2);min-height:max(var(--ds-field-h),32px);padding:0 var(--ds-sp-2h);border-radius:var(--ds-r-btn);
+  color:var(--ds-text-secondary);text-decoration:none;font:var(--ds-fw-medium) var(--ds-fs-body)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-nav-item svg{flex:none;width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+.ds-nav-item > .ds-count{margin-left:auto;}
+@media (hover:hover){ .ds-nav-item:not([aria-current="page"]):hover{background:var(--ds-fill);color:var(--ds-text);} }
+.ds-nav-item[aria-current="page"]{background:var(--ds-dark-surface);color:var(--ds-dark-text);}
+.ds-nav-item:focus-visible{outline:var(--ds-focus-outline);outline-offset:-2px;}
+.ds-nav-item[aria-current="page"]:focus-visible{outline:var(--ds-dark-focus-outline);}
+@media (max-width:1023px){
+  .ds-side-nav[data-drawer]{position:fixed;top:0;bottom:0;left:0;z-index:var(--ds-z-panel);box-shadow:var(--ds-shadow-overlay);}
+  .ds-side-nav[data-drawer][hidden]{display:none;}
+}
+.ds-scrim{position:fixed;inset:0;z-index:var(--ds-z-panel);background:var(--ds-backdrop);}
+.ds-scrim[hidden]{display:none;}
+
+/* 一括の操作の帯｜一覧の行を 1 つでも選ぶと下に浮かんで出る。左に件数、右に操作のアイコン。Esc か「選択を外す」で消える。
+   帯が最後の行とトーストを隠さないよう、帯があるあいだは両方を上げる（FC .bulkbar・RULES 280。行の頭のチェックは .ds-row-check） */
+.ds-bulkbar{position:fixed;left:50%;bottom:calc(var(--ds-sp-6) + env(safe-area-inset-bottom,0px));z-index:var(--ds-z-float);transform:translateX(-50%);
+  display:flex;align-items:center;flex-wrap:nowrap;justify-content:flex-start;gap:var(--ds-sp-1);width:max-content;max-width:calc(100% - 2 * var(--ds-sp-4));overflow-x:auto;overflow-y:hidden;scrollbar-width:none;box-sizing:border-box;
+  padding:var(--ds-sp-1h) var(--ds-sp-2);border:var(--ds-float-edge);border-radius:var(--ds-r-card);background:var(--ds-surface);box-shadow:var(--ds-shadow-overlay);
+  animation:ds-bulk-in var(--ds-dur-base) var(--ds-ease-out);}
+@keyframes ds-bulk-in{from{opacity:0;transform:translate(-50%,var(--ds-enter-y));}}
+.ds-bulkbar > *{flex:none;} /* 帯は 1 段のまま。入りきらないときは帯の中を横に送る（折り返して 2〜3 段にしない） */
+.ds-bulkbar[hidden]{display:none;}
+.ds-bulkbar-count{padding:0 var(--ds-sp-2);color:var(--ds-text);font:var(--ds-fw-medium) var(--ds-fs-body)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.ds-bulkbar-sep{width:var(--ds-line-w);height:20px;background:var(--ds-border);}
+body:has(.ds-bulkbar:not([hidden]):not([data-contained])){--ds-toast-bottom:calc(var(--ds-sp-6) + 56px + var(--ds-sp-3));}
+body:has(.ds-bulkbar:not([hidden]):not([data-contained])) .ds-bulk-scroll{scroll-padding-bottom:120px;padding-bottom:120px;}
+
+/* 右の面｜一覧の行を押すと、一覧に重ねて右から開く詳細の面。上に題と閉じる、下に操作。Esc で閉じる（FC .panel 440px・RULES 278）。
+   スマホの幅では全幅になる。下から出す面（.ds-sheet）と違い、一覧を見ながら中身を直すときに使う */
+.ds-side-panel{position:fixed;top:0;right:0;bottom:0;z-index:var(--ds-z-panel);display:flex;flex-direction:column;width:var(--ds-side-panel-w,440px);max-width:100vw;box-sizing:border-box;
+  background:var(--ds-surface);border-left:var(--ds-line-w) solid var(--ds-border-subtle);box-shadow:var(--ds-shadow-overlay);
+  animation:ds-panel-in var(--ds-dur-base) var(--ds-ease-out);}
+@keyframes ds-panel-in{from{opacity:0;transform:translateX(var(--ds-sp-6));}}
+.ds-side-panel[hidden]{display:none;}
+.ds-side-panel-head{display:flex;align-items:center;gap:var(--ds-sp-2);min-height:56px;padding:0 var(--ds-sp-3) 0 var(--ds-sp-6);border-bottom:var(--ds-line-w) solid var(--ds-border-subtle);}
+.ds-side-panel-head > h2{flex:1;min-width:0;margin:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font:var(--ds-fw-bold) var(--ds-fs-title)/var(--ds-lh-tight) var(--ds-font-head);font-feature-settings:inherit;}
+.ds-side-panel-body{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:var(--ds-sp-5) var(--ds-sp-6) var(--ds-sp-8);display:flex;flex-direction:column;gap:var(--ds-sp-5);}
+.ds-side-panel > .ds-panel-foot{margin:0;padding:var(--ds-sp-3) var(--ds-sp-6);}
+@media (max-width:760px){ .ds-side-panel-head{padding-left:var(--ds-sp-4);} .ds-side-panel-body,.ds-side-panel > .ds-panel-foot{padding-left:var(--ds-sp-4);padding-right:var(--ds-sp-4);} }
+
+/* 探して飛ぶ面（⌘K）｜画面の上寄りに開き、開いたら検索の欄へフォーカス。候補は listbox の option で、上下の矢印で動き Enter で開く。当たった語は太字。
+   当たりが無いときは「該当するものがありません」。Esc と暗い所で閉じて元の場所へ戻す（CMT ui/command-menu.css・FC .palette）。〔仮〕振る舞いの JS は製品側 */
+.ds-palette{box-sizing:border-box;width:min(560px,calc(100vw - 2 * var(--ds-sp-4)));max-height:70vh;margin:12vh auto auto;padding:0;overflow:hidden;
+  display:flex;flex-direction:column;border:var(--ds-float-edge);border-radius:var(--ds-r-card);background:var(--ds-surface);color:var(--ds-text);box-shadow:var(--ds-shadow-overlay);}
+.ds-palette[open]{display:flex;animation:ds-surface-in var(--ds-dur-base) var(--ds-ease-out);}
+.ds-palette:not([open]){display:none;}
+.ds-palette::backdrop{background:var(--ds-backdrop);}
+.ds-palette-q{flex:none;box-sizing:border-box;width:100%;min-height:48px;padding:0 var(--ds-sp-4);border:0;border-bottom:var(--ds-line-w) solid var(--ds-border-subtle);
+  background:transparent;color:var(--ds-text);font-family:var(--ds-font-sans);font-size:var(--ds-input-size);}
+.ds-palette-q:focus-visible{outline:var(--ds-focus-outline);outline-offset:-2px;} /* 面が overflow:hidden なので輪は内側（CMT RULES 159） */
+.ds-palette-list{flex:1;min-height:0;overflow-y:auto;margin:0;padding:var(--ds-sp-1) 0;list-style:none;}
+.ds-palette-group{padding:var(--ds-sp-2) var(--ds-sp-4) var(--ds-sp-1);color:var(--ds-text-muted);font:var(--ds-fw-medium) var(--ds-fs-meta)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-palette-list [role="option"]{display:flex;align-items:center;gap:var(--ds-sp-2);min-height:36px;margin:0 var(--ds-sp-1h);padding:0 var(--ds-sp-2h);border-radius:var(--ds-r-btn);
+  font:var(--ds-fw-regular) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;cursor:pointer;}
+.ds-palette-list [role="option"] > .ds-kbd{margin-left:auto;}
+.ds-palette-list [aria-selected="true"]{background:var(--ds-accent-subtle);}
+.ds-palette-list mark{background:none;color:inherit;font-weight:var(--ds-fw-bold);}
+.ds-palette-none{padding:var(--ds-sp-4);color:var(--ds-text-muted);font:var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+
+/* ---- 6 巡目（2026-11-25）。業務の画面（commentor・fsm-client）の目線で、公開のデザインシステム（Carbon・Atlassian・Primer・Fluent 2・SmartHR UI・Salesforce Lightning）を下敷きに見直した。
+   出典と比べた値は WORKS/public-ds-btob-20261125/PROPOSAL.md。清水さんの規則（G・U）と食い違う公開の値は採らず、提案書の「食い違い」に挙げた ---- */
+
+/* 表の並べ替えの見出し｜見出しの語そのものをボタンにし、並べ替えの向きは th の aria-sort に書く（Primer DataTable・commentor .cmt-dash-head-btn・fsm-client .colh）。
+   向きの矢印は並べ替えている列だけに出す。矢印の場所は並べ替えていない列でも取っておき、並べ替えても見出しの幅を変えない（G1）。
+   ボタンの字の頭は列の中身にそろえる（G14。押せる面は外へはみ出す）。開くメニュー（昇順・降順・絞り込み）は製品側で .ds-menu・.ds-popover を使う */
+.ds-th-sort{position:relative;display:inline-flex;align-items:center;gap:var(--ds-sp-1);max-width:100%;box-sizing:border-box;
+  margin:calc(-1 * var(--ds-sp-1)) calc(-1 * var(--ds-sp-1h));padding:var(--ds-sp-1) var(--ds-sp-1h);
+  border:0;border-radius:var(--ds-r-xs);background:none;color:inherit;font:inherit;font-feature-settings:inherit;text-align:inherit;white-space:nowrap;text-decoration:none;cursor:pointer;}
+@media (hover:hover){ .ds-th-sort:hover{background:var(--ds-fill);color:var(--ds-text);} }
+.ds-th-sort:focus-visible{outline:var(--ds-focus-outline);outline-offset:0;}
+/* 見出しからメニュー（昇順・降順・この列を隠す）を開く表は、同じ .ds-th-sort に aria-haspopup="menu" と aria-expanded を付ける。開いている間は重ねたときと同じ地を敷く。
+   メニューの中身は .ds-menu・.ds-popover。絞り込み中の印は見出しに出さない（2026-11-26 清水さん「絞り込みは見出しでなく絞り込みの部品で」）（0.4.2。fsm-client .colh・op-dashboard .colh） */
+.ds-th-sort[aria-expanded="true"]{background:var(--ds-fill);color:var(--ds-text);}
+.ds-sort-mark{flex:none;width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;visibility:hidden;}
+:is(th[aria-sort="ascending"],th[aria-sort="descending"]){color:var(--ds-text);}
+:is(th[aria-sort="ascending"],th[aria-sort="descending"]) .ds-sort-mark{visibility:visible;}
+th[aria-sort="ascending"] .ds-sort-mark{transform:rotate(180deg);} /* 印は下向きの矢印 1 つ。昇順は上向きに回す */
+@media (max-width:760px),(pointer:coarse){
+  .ds-th-sort::before{content:"";position:absolute;top:min(0%,calc((100% - var(--ds-touch-min)) / 2));bottom:min(0%,calc((100% - var(--ds-touch-min)) / 2));
+    left:min(0%,calc((100% - var(--ds-touch-min)) / 2));right:min(0%,calc((100% - var(--ds-touch-min)) / 2));}
+}
+
+/* 表の行の重ねと選んだ行｜行を押して開く表（data-hover）は、重ねた行に薄い地を敷く（Carbon DataTable「hover は常に」・fsm-client .row:hover）。
+   選んだ行は aria-selected="true" と行の頭のチェック（label.ds-row-check で包む。span で包むと押せる面が 16px のまま）で示し、地は薄い主色にとどめる。黒塗り・反転にしない（U41） */
+@media (hover:hover){ .ds-table[data-hover] tbody tr:hover > :is(td,th){background:var(--ds-fill);} }
+.ds-table[data-hover] tbody tr{cursor:pointer;}
+.ds-table tbody tr[aria-selected="true"] > :is(td,th){background:var(--ds-accent-subtle);}
+
+/* バナーの印と閉じる｜先頭に種類の印（16px の線のアイコン）、右端に閉じる ✕（U7・U39）。印は語の代わりにしない（U14）
+   （Carbon の通知は印・題・本文・閉じる、Primer の Banner は先頭の印と閉じる、SmartHR の NotificationBar は閉じるを持つ）。
+   閉じたことは製品側で覚え、同じお知らせを次に開いたときに出さない */
+.ds-banner-icon{flex:none;width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+.ds-banner-text{flex:1 1 12em;min-width:0;display:flex;flex-direction:column;gap:var(--ds-sp-1h);line-height:1.45;}
+/* 1 行目（何が起きたか）は太い墨の字、2 行目以降（詳細・取得元）は小さく薄い字で 1 行に切る。字は墨にし、種類の色は印だけ。
+   製品の器が flex でも器より広がらない（min-width:0）（2026-11-26 清水さん「行間が詰まりすぎ・強弱が弱い」） */
+.ds-banner{min-width:0;color:var(--ds-text);padding:var(--ds-sp-2h) var(--ds-sp-3);}
+.ds-banner:has(.ds-banner-sub){align-items:flex-start;} /* 2 行以上のときは印とボタンを 1 行目にそろえる */
+.ds-banner-warning .ds-banner-icon{color:var(--ds-warning);}
+.ds-banner-info .ds-banner-icon{color:var(--ds-info);}
+.ds-banner > .ds-banner-icon{margin-top:1px;}
+.ds-banner-title{font-weight:var(--ds-fw-bold);color:var(--ds-text);}
+.ds-banner-sub{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--ds-text-secondary);font-size:var(--ds-fs-meta);}
+.ds-banner > .ds-banner-close{margin:calc(-1 * var(--ds-sp-1)) calc(-1 * var(--ds-sp-2)) calc(-1 * var(--ds-sp-1)) auto;color:inherit;}
+.ds-banner > .ds-btn + .ds-banner-close{margin-left:0;}
+@media (hover:hover){ .ds-banner > .ds-banner-close:hover:not(:disabled){background:var(--ds-fill);color:inherit;} }
+
+/* パンくず｜『戻るは上の帯の左に「←」と戻り先の名前で置く』の行の U48（2 段以上の階層を持つ PC の管理の画面はパンくず）。nav に aria-label="パンくずリスト"、ol で並べ、今の頁は最後に置いてリンクにせず aria-current="page"
+   （Carbon・Primer Breadcrumbs・Salesforce breadcrumbs）。区切りは CSS で出す「/」で、読み上げない（Atlassian breadcrumbs）。
+   親の頁の名前は省略せずに折り返す（Primer の既定 wrap・G19）。今の頁は最後に置き、長い名前は 1 行で省略記号で切る（下の規則。2026-11-26 清水さん） */
+.ds-breadcrumb{min-width:0;}
+.ds-breadcrumb > ol{display:flex;flex-wrap:wrap;align-items:center;gap:var(--ds-sp-1) var(--ds-sp-1h);margin:0;padding:0;list-style:none;
+  color:var(--ds-text-secondary);font:var(--ds-fw-regular) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-breadcrumb li{display:inline-flex;align-items:center;gap:var(--ds-sp-1h);min-width:0;overflow-wrap:anywhere;}
+.ds-breadcrumb li + li::before{content:"/";content:"/" / "";flex:none;color:var(--ds-text-muted);}
+.ds-breadcrumb a{position:relative;display:inline-block;color:var(--ds-text-secondary);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;border-radius:var(--ds-r-xs);} /* 常時の下線（2026-11-26 清水さん「下線つきのパンくずは見慣れている」） */
+@media (hover:hover){ .ds-breadcrumb a:hover{color:var(--ds-text);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;} }
+.ds-breadcrumb a:focus-visible{outline:var(--ds-focus-outline);outline-offset:2px;}
+.ds-breadcrumb [aria-current="page"]{color:var(--ds-text);font-weight:var(--ds-fw-medium);}
+/* 今の頁はいつも最後に置く。長い名前は 1 行で省略記号で切り（全文は title）、切る幅は端末ごとに変える（PC 32em・760px 以下 14em。2026-11-26 清水さん） */
+.ds-breadcrumb li:last-child{min-width:0;}
+.ds-breadcrumb span[aria-current="page"]{display:inline-block;min-width:0;max-width:var(--ds-crumb-current-max,32em);overflow:hidden;white-space:nowrap;text-overflow:ellipsis;vertical-align:bottom;}
+@media (max-width:760px){ .ds-breadcrumb span[aria-current="page"]{max-width:var(--ds-crumb-current-max-sp,14em);} }
+@media (max-width:760px),(pointer:coarse){
+  .ds-breadcrumb a::before{content:"";position:absolute;top:min(0%,calc((100% - var(--ds-touch-min)) / 2));bottom:min(0%,calc((100% - var(--ds-touch-min)) / 2));
+    left:min(0%,calc((100% - var(--ds-touch-min)) / 2));right:min(0%,calc((100% - var(--ds-touch-min)) / 2));}
+}
+
+/* ページ送り｜上限の無い一覧の下に、右に寄せた 1 つのまとまりで、表示件数の選ぶ欄・「N件中 a〜b件」・‹ ›（MUI の TablePagination の並び。0.4.3 で既定にした。DECISIONS 2026-12-01 02:33）。
+   前へ・次へはアイコンだけの正方形のボタン（.ds-btn.ds-btn-icon に aria-label="前へ"・"次へ"）。表示件数はリンクやボタンで並べず選ぶ欄にする。
+   ページ番号へ飛ぶ作りは置かない。先頭のページの「前へ」と最後のページの「次へ」は消さずに aria-disabled="true" で薄くして残し、理由は製品が隣に書く（U47）。
+   幅が足りないときは、表示件数と件数の 1 行と ‹ › の 1 行に折り返し、どちらも右に寄せる。nav に aria-label="ページ送り"。件数の数字は等幅（.ds-num） */
+.ds-pager{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:var(--ds-sp-2) var(--ds-sp-6);
+  color:var(--ds-text-secondary);font:var(--ds-fw-regular) var(--ds-fs-sm)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-pager-size{display:inline-flex;align-items:center;gap:var(--ds-sp-2);white-space:nowrap;}
+.ds-pager-size > .ds-select{width:auto;}
+.ds-pager-range{white-space:nowrap;font-variant-numeric:tabular-nums;}
+.ds-pager-nav{display:inline-flex;align-items:center;gap:var(--ds-sp-1);}
+
+/* 項目と値の並び｜詳細の面の「項目: 値」を dl で 2 列に組む。項目の列の幅はそろえ、値は自分の列の中で折り返す（SmartHR DefinitionList・fsm-client dl.kv・commentor dl.cmt-dash-panel-list）。
+   値の無い項目は dt ごと出さない（G3）。〔仮〕項目の列の幅は製品で割れている（commentor 72px・fsm-client 112px）ので、既定 8em を --ds-dl-term-w で差し替える。
+   dt と dd を div で包んでもよい（HTML の決まりどおり）。
+   項目の列を既定より狭く渡すときは、いちばん長い項目の語より狭くしない。語の長さが決まらないときは minmax(72px,max-content) の形で渡し、入る幅では語の長さまで広げる
+   （72px 固定では「最終コメント」が「最終コメン／ト」と折れた。0.4.2。commentor T213） */
+.ds-dl{display:grid;grid-template-columns:var(--ds-dl-term-w,8em) minmax(0,1fr);gap:var(--ds-dl-row-gap,var(--ds-sp-3)) var(--ds-sp-3);margin:0; /* 行の間 12px（2026-11-26 清水さん「詰まりすぎ」。8px から改めた） */
+  font:var(--ds-fw-regular) var(--ds-fs-body)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;}
+.ds-dl > div{display:contents;}
+.ds-dl dt{color:var(--ds-text-muted);}
+.ds-dl dd{margin:0;min-width:0;color:var(--ds-text);overflow-wrap:anywhere;}
+
+/* 候補から選んで付ける｜付いている札（.ds-chips の .ds-chip）を上に、探す欄（.ds-search）、その下に候補の一覧を置く（commentor のタグを付ける面・fsm-client の営業ナレッジのページを結ぶ欄。
+   Salesforce Combobox の「選んだ札は欄の外の下」と同じ組み）。候補の一覧は面の中に常に置いて開閉しない（開いて周りを押し下げる形にしない。U5）。
+   一覧は role="listbox"、候補は role="option"。作れる語なら最後に「「〜」を新しく作成」を置く。上限で足せないときは候補を押せない形にし、理由を書く（U47）。
+   変換中の Enter で選ばない（isComposing と keyCode 229 を見る）。振る舞いの JS は製品側 */
+.ds-picker{display:flex;flex-direction:column;gap:var(--ds-sp-2);min-width:0;}
+.ds-picker-list{display:flex;flex-direction:column;gap:var(--ds-sp-0h);max-height:var(--ds-picker-max-h,240px);overflow-y:auto;overscroll-behavior:contain;
+  box-sizing:border-box;margin:0;padding:var(--ds-sp-1);border:var(--ds-line-w) solid var(--ds-card-border);border-radius:var(--ds-r-field);background:var(--ds-surface);}
+.ds-picker-list > [role="option"]{display:flex;align-items:center;flex:none;min-height:var(--ds-btn-h);padding:0 var(--ds-sp-3);
+  border:0;border-radius:var(--ds-r-btn);background:none;color:var(--ds-text);text-align:left;cursor:pointer;
+  font:var(--ds-fw-regular) var(--ds-fs-body)/var(--ds-lh-tight) var(--ds-font-sans);font-feature-settings:inherit;overflow-wrap:anywhere;}
+@media (hover:hover){ .ds-picker-list > [role="option"]:hover:not([aria-disabled="true"]){background:var(--ds-fill);} }
+.ds-picker-list > [role="option"][aria-selected="true"]{background:var(--ds-fill-strong);} /* 上下の矢印で動かしている今の候補（aria-activedescendant の先） */
+.ds-picker-list > [role="option"][aria-disabled="true"]{color:var(--ds-text-muted);cursor:not-allowed;}
+.ds-picker-list > [role="option"]:focus-visible{outline:var(--ds-focus-outline);outline-offset:-2px;}
+.ds-picker-list > .ds-picker-new{color:var(--ds-accent-text);}
+
+/* 中身を持つ面｜読む・直す中身を持つ中央の面（commentor の文書の情報の面 .md-dialog 680px）。はい・いいえだけの確かめは .ds-dialog（360px）を使う。
+   上に題と閉じる ✕、中身は面の中で縦に送り、下の操作は右端（.ds-panel-foot）。<dialog> の showModal() で開き、Esc と ✕ で閉じる。
+   幅は 600px（Fluent の DialogSurface の最大 600px・Atlassian の medium 600px）、data-size="l" で 800px（Atlassian の large）、--ds-modal-w で差し替える。
+   高さは画面から上下 24px ずつ残す。幅 760px 以下は画面いっぱいに広げる（commentor .md-dialog の 760px 以下と同じ） */
+.ds-modal{box-sizing:border-box;width:min(var(--ds-modal-w,600px),calc(100vw - 2 * var(--ds-sp-4)));max-width:none;max-height:calc(100dvh - 2 * var(--ds-sp-6));padding:0;
+  border:var(--ds-line-w) solid var(--ds-card-border);border-radius:var(--ds-r-card);
+  background:var(--ds-surface);color:var(--ds-text);box-shadow:var(--ds-shadow-overlay);}
+.ds-modal[data-size="l"]{width:min(var(--ds-modal-w,800px),calc(100vw - 2 * var(--ds-sp-4)));}
+.ds-modal[open]{display:flex;flex-direction:column;}
+.ds-modal::backdrop{background:var(--ds-backdrop);}
+.ds-modal-head{display:flex;align-items:center;gap:var(--ds-sp-2);flex:none;min-height:56px;padding:0 var(--ds-sp-3) 0 var(--ds-sp-6);border-bottom:var(--ds-line-w) solid var(--ds-border-subtle);}
+.ds-modal-head > h2{flex:1;min-width:0;margin:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font:var(--ds-fw-bold) var(--ds-fs-title)/var(--ds-lh-tight) var(--ds-font-head);font-feature-settings:inherit;}
+.ds-modal-body{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:var(--ds-sp-5) var(--ds-sp-6);display:flex;flex-direction:column;gap:var(--ds-sp-5);}
+.ds-modal-body > :is(p,dl,ul,ol){margin:0;} /* 間は gap が持つ */
+.ds-modal > .ds-panel-foot{flex:none;margin:0;padding:var(--ds-sp-3) var(--ds-sp-6);border-top:var(--ds-line-w) solid var(--ds-border-subtle);}
+@media (max-width:760px){
+  .ds-modal,.ds-modal[data-size="l"]{width:100vw;max-height:none;height:100dvh;margin:0;border:0;border-radius:0;}
+  .ds-modal-head{padding-left:var(--ds-sp-4);}
+  .ds-modal-body,.ds-modal > .ds-panel-foot{padding-left:var(--ds-sp-4);padding-right:var(--ds-sp-4);}
+  .ds-modal > .ds-panel-foot{padding-bottom:calc(var(--ds-sp-3) + env(safe-area-inset-bottom,0px));}
+}
+
+
+/* 読み込み中の枠｜形が決まっている所（写真のマス・一覧の行）に、中身が届く前から同じ大きさの空の枠を置く。届いても位置は動かない（G1）。
+   光を流す・明滅させるスケルトンは使わない（G11）。数秒かかる画面は回る印（.ds-spinner）も出す（2026-11-25 清水さんの裁定） */
+.ds-ph{display:block;width:var(--ds-ph-w,100%);height:var(--ds-ph-h,1em);border-radius:var(--ds-r-xs);background:var(--ds-fill);}
+.ds-ph-line{display:block;width:var(--ds-ph-w,100%);height:.8em;margin:.2em 0;border-radius:var(--ds-r-xs);background:var(--ds-fill);}
+
+/* 部品のタグ｜src/elements.js の <ds-date-field>（SPEC C38・C42）。中身は日付の欄の節の .ds-* をそのまま使い、ここではタグの箱の扱いと定義の前の見え方だけを決める。
+   タグは既定で行の中の扱いなので箱にする。定義の前（JS が届く前）は場所だけ取って見せない（中身が後から入っても下の行が動かない）。0.4.0 でカルーセル・払う行・数の増減・ホイールのタグは各アプリへ移した */
+ds-date-field{display:block;}
+ds-date-field:not(:defined){min-height:var(--ds-field-h);visibility:hidden;}

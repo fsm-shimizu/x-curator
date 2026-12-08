@@ -1,0 +1,19 @@
+{
+ "query": "{ account { id } }",
+ "variables": {},
+ "http": 401,
+ "headers": {
+  "content-type": "application/json; charset=utf-8"
+ },
+ "ratelimit_lines": [],
+ "body": {
+  "errors": [
+   {
+    "message": "Access token is not valid",
+    "extensions": {
+     "code": "UNAUTHENTICATED"
+    }
+   }
+  ]
+ }
+}

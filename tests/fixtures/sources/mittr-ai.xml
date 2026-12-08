@@ -1,0 +1,1067 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Artificial intelligence &#8211; MIT Technology Review</title>
+	<atom:link href="https://www.technologyreview.com/topic/artificial-intelligence/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.technologyreview.com</link>
+	<description></description>
+	<lastBuildDate>Tue, 01 Dec 2026 19:18:34 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://wp.technologyreview.com/wp-content/uploads/2024/09/cropped-TR-Logo-Block-Centered-R.png?w=32</url>
+	<title>Artificial intelligence &#8211; MIT Technology Review</title>
+	<link>https://www.technologyreview.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">172986898</site>	<item>
+		<title>Rethinking governance for AI at scale</title>
+		<link>https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/</link>
+		
+		<dc:creator><![CDATA[MIT Technology Review Insights]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[sponsored]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1148873</guid>
+
+					<description><![CDATA[The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint stage.</p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><a href="https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTRI_Mastercard_report_Dec26.pdf" target="_blank" rel=" noopener"><img fetchpriority="high" decoding="async" width="1164" height="1495" src="https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png" alt="" class="wp-image-1148876" style="aspect-ratio:0.7786000840007531;width:531px;height:auto" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png 1164w, https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png?resize=234,300 234w, https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png?resize=768,986 768w" sizes="(max-width: 1164px) 100vw, 1164px" /></a></figure>
+
+
+
+<div class="wp-block-buttons is-content-justification-left is-layout-flex wp-container-core-buttons-is-layout-b192c3d7 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button is-style-fill is-style-fill--1"><a class="wp-block-button__link has-mittr-white-color has-text-color has-background has-custom-font-size wp-element-button" href="https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTRI_Mastercard_report_Dec26.pdf" style="border-radius:4px;background-color:#422994;font-size:16px" target="_blank" rel="noopener">DOWNLOAD THE REPORT</a></div>
+</div>
+
+
+
+<p class="wp-block-paragraph">This is an apt metaphor for how companies need to be thinking about AI governance right now: The most effective solutions must be built in as structural bedrock rather than bolted on as scaffolding. They should permeate every workflow by default, including how AI is built, bought, managed, and monitored.</p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><a href="https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTRI_Mastercard_report_Dec26.pdf" target="_blank" rel=" noopener"><img decoding="async" width="1200" height="660" src="https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-7.png" alt="" class="wp-image-1148880" style="width:795px;height:auto" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-7.png 1200w, https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-7.png?resize=300,165 300w, https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-7.png?resize=768,422 768w" sizes="(max-width: 1200px) 100vw, 1200px" /></a></figure>
+
+
+
+<p class="wp-block-paragraph">Greg Ulrich, chief AI and data officer at Mastercard, believes this level of embedded supervision is a prerequisite for responsible AI at scale. “The top AI governance programs are able to balance structural thinking with an ability to communicate and negotiate in ways that resonate with stakeholders,” he says.</p>
+
+
+
+<p class="wp-block-paragraph">To dig into how organizations are accomplishing this (or falling short), MIT Technology Review Insights polled 250 enterprise leaders across seven industries about their AI governance preparedness. They were asked how confident they are in their own practices, what they require from their AI vendors, and how much of their AI gets formally reviewed before going live.</p>
+
+
+
+<p class="wp-block-paragraph">The findings show that while embedded AI governance remains far from universal, some sectors have made more headway than others.</p>
+
+
+
+<p class="wp-block-paragraph"><strong><span style="text-decoration: underline;"><a href="https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTRI_Mastercard_report_Dec26.pdf" target="_blank" rel="noopener">Download the report</a></span></strong></p>
+
+
+
+<p class="wp-block-paragraph"><em>This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.</em></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1148873</post-id>	</item>
+		<item>
+		<title>Building for two complementary modes of AI work</title>
+		<link>https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/</link>
+		
+		<dc:creator><![CDATA[MIT Technology Review Insights]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[sponsored]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1148908</guid>
+
+					<description><![CDATA[To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome.</p>
+
+
+
+<p class="wp-block-paragraph">With <a href="https://www.gartner.com/en/newsroom/press-releases/2025-03-05-gartner-predicts-agentic-ai-will-autonomously-resolve-80-percent-of-common-customer-service-issues-without-human-intervention-by-20290" target="_blank" rel="noopener">Gartner predicting</a> that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails. The way that ask is handled is informed by a deliberate workflow design choice: Should the chatbot walk the customer through changing their settings, or execute the change itself?</p>
+
+
+
+<figure class="wp-block-image size-full"><img decoding="async" width="2121" height="1414" src="https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg" alt="" class="wp-image-1149797" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg 2121w, https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg?resize=300,200 300w, https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg?resize=768,512 768w, https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg?resize=1536,1024 1536w, https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg?resize=2048,1365 2048w" sizes="(max-width: 2121px) 100vw, 2121px" /></figure>
+
+
+
+<p class="wp-block-paragraph">Ahmed Bashir, CTO of enterprise software firm DevRev, believes the line between assistance and autonomy should be less of a hard boundary and strike more of a balance between two complementary modes of AI work, which he calls teammates and operators. Bashir summarizes the difference between the two: “An AI teammate answers your questions and analyzes; it’s assistive and conversational. An AI operator takes actions, and it’s focused on driving outcomes.”</p>
+
+
+
+<p class="wp-block-paragraph">Improving service via AI means building for both modes. Companies must be strategic in how they delegate tasks, establish oversight guardrails, and embed course-correction mechanisms for when things go off track. As AI-powered self-service takes off for both customer service and internal operations, organizations must be intentional about the data-access policies and architectures they’re putting in place.</p>
+
+
+
+<h3 class="wp-block-heading">The limits of human-in-the-loop thinking</h3>
+
+
+
+<p class="wp-block-paragraph">According to Bashir, DevRev thinks about autonomy on a four-level scale (a hierarchy that resembles <a href="https://www.gartner.com/en/newsroom/press-releases/2026-05-26-gartner-says-applying-uniform-governance-across-ai-agents-will-lead-to-enterprise-ai-agent-failure" target="_blank" rel="noopener">Gartner’s AI Agent Autonomy Levels</a>):</p>
+
+
+
+<ul class="wp-block-list">
+<li><strong>L1: Information retrieval.</strong> Answers high-volume, low-judgment questions (e.g., employee inquiries about vacation policies).</li>
+
+
+
+<li><strong>L2: Bounded execution.</strong> Uses individual or account context to perform defined actions (e.g., resetting passwords after permission checks).</li>
+
+
+
+<li><strong>L3: Policy interpretation.</strong> Weighs evidence, approvals, and exceptions to fulfill requests (e.g., granting software access or approving leave).</li>
+
+
+
+<li><strong>L4: Cross-system coordination.</strong> Diagnoses less-defined problems and manages longer workflows (e.g., resolving gaps in employee onboarding).</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">From a workflow-design perspective, deciding how much authority to grant a system requires posing a more pointed question: Does having a human in the loop improve the outcome?</p>
+
+
+
+<p class="wp-block-paragraph">Sometimes the answer is yes, like when a decision requires distinctly human judgment. Take planning for an employee’s parental leave and weighing which responsibilities should be redistributed and to whom; most managers want that call to stay in their court, even if AI aids in the decision-making process.</p>
+
+
+
+<p class="wp-block-paragraph">Other times, requiring human approval can be a recipe for mistakes or delays. One example is revoking employees’ temporary software permissions the moment they expire, which is a task an overwhelmed IT administrator might punt to next week (two days too late to prevent a disgruntled former contractor from emailing themselves sensitive company files).</p>
+
+
+
+<p class="wp-block-paragraph">Because the case for human oversight isn’t cut-and-dried, Bashir says employing it should be deliberate rather than the go-to reflex. “People are starting to see that safety is not just about conservatively bringing more humans into the loop,” he says.</p>
+
+
+
+<h3 class="wp-block-heading">Designing workflows for the appropriate level of autonomy</h3>
+
+
+
+<p class="wp-block-paragraph">This isn’t the only perspective shift Bashir is seeing in AI system design right now. “Over the last two years, we’ve graduated from believing the best way to get results from AI was to write better prompts, to understanding that the ideal level of autonomy is attained by creating better frameworks,” he says.</p>
+
+
+
+<p class="wp-block-paragraph">He breaks down DevRev’s approach to building those workflow frameworks into six steps.</p>
+
+
+
+<h4 class="wp-block-heading">1. Set goals and define AI’s authority</h4>
+
+
+
+<p class="wp-block-paragraph">Companies must understand why a human would benefit from help with the task: Is it a volume problem, or does the work require time-consuming analysis? The answer can help determine whether an operator can handle things solo, if an AI teammate should assist a human to speed things up, or if some combination of the two is the best fit.</p>
+
+
+
+<p class="wp-block-paragraph">When it comes to setting limits on AI’s authority, Bashir cautions against using task complexity as the sole litmus test, because some tasks are simply better suited for human discretion, as with the parental-leave example. Security is another factor; it may be technically straightforward for AI to grant an employee admin-level access to sensitive customer information, but mistakes involve serious consequences.</p>
+
+
+
+<h4 class="wp-block-heading">2. Give AI the right context</h4>
+
+
+
+<p class="wp-block-paragraph">The next step is deciding what data AI needs to complete the task at hand. Enterprises tend to hold trillions of tokens of internal data, says Bashir, but agents work best when they have just thousands or tens of thousands to parse.</p>
+
+
+
+<p class="wp-block-paragraph">AI systems must also understand how data points relate to one another across teams and systems. This allows operators to troubleshoot and propose solutions, if, for instance, an AI operator notices multiple customer service complaints about the same issue across multiple departments, or identifies a recurring delay in the new-hire onboarding process across multiple employees.</p>
+
+
+
+<h4 class="wp-block-heading">3. Define what complete looks like</h4>
+
+
+
+<p class="wp-block-paragraph">Next, decide what success entails for both AI teammates and AI operators for each workflow. In the context of a software-access request, for example, that might look like:</p>
+
+
+
+<ul class="wp-block-list">
+<li>An AI teammate provides a recommended action to a person, and the recommended action accurately reflects the employee’s role/entitlements and adheres to company policy.</li>
+
+
+
+<li>An AI operator independently conducts eligibility checks, confirms approval, successfully grants the employee access, and keeps a record of the event.</li>
+</ul>
+
+
+
+<h4 class="wp-block-heading">4. Plan for missing evidence and human handoffs</h4>
+
+
+
+<p class="wp-block-paragraph">Both modes of work should draw on the same trusted company information—a foundation DevRev calls “permission-aware enterprise shared memory.” This layer allows both human users and AI teammates/operators to base decisions on the same underlying proprietary dataset, as well as to pinpoint when something is missing (or amiss). For example, if an operator can’t find the required approval for a software-access request, it should pause and refer the case to an authorized person.</p>
+
+
+
+<p class="wp-block-paragraph">And while shared data is important, a selective approach to access is still prudent, says Bashir: “Keep the shared memory broad, but give each reasoning step the least-sufficient context: the identified person or transaction, authoritative current records, applicable policy, and only the relationships needed to resolve the task.”</p>
+
+
+
+<h4 class="wp-block-heading">5. Ensure a record of AI’s work, and a way to reverse its mistakes</h4>
+
+
+
+<p class="wp-block-paragraph">Evidence management is another component to bake into both AI teammate and operator workflows. An AI teammate should be able to explain how it arrived at its recommendations and flag any remaining uncertainties; an AI operator must leave records of its actions and the reasons it made those choices, as well as proof that it stayed within its boundaries at all times.</p>
+
+
+
+<p class="wp-block-paragraph">Reliable systems also need a way to undo mistakes. Bashir likens this capability to the undo and redo safeguards long deployed in databases. “You need specific types of infrastructure to have those types of guarantees,” he says. “When customers say their AI is ‘safe,’ we like to ask, ‘Can your agent undo its mistakes?’ If the answer is no, they aren’t where they need to be.”</p>
+
+
+
+<h4 class="wp-block-heading">6. Evaluate AI’s value and adjust the workflow accordingly</h4>
+
+
+
+<p class="wp-block-paragraph">Finally, companies should assess the value of AI teammates’ or operators’ assistance across multiple dimensions, from tokens used to outcomes achieved to the time it takes to complete a task. That latter category must also account for human time spent correcting AI’s errors: If an operator grants an employee access to data they shouldn’t have, how much time and money is involved in cleaning up the mess?</p>
+
+
+
+<p class="wp-block-paragraph">Those costs should then factor into decisions about how much additional responsibility to delegate to AI. “Test ordinary and ambiguous cases, then expand autonomy only when the outcome is reliable and the human effort needed to correct errors is acceptably low,” suggests Bashir.</p>
+
+
+
+<h3 class="wp-block-heading">Accountability across every mode of AI work</h3>
+
+
+
+<p class="wp-block-paragraph">As Bashir notes, we’re in the early stages of fully autonomous AI, but he expects operators to begin showing up in higher-level (and higher-stakes) workflows in the coming months and years. As enterprises entrust AI with more consequential workflows, accountability will be the common denominator that ensures both digital and human employees can do their best work.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph"><em>This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.</em></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1148908</post-id>	</item>
+		<item>
+		<title>Building the next cognitive network</title>
+		<link>https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/</link>
+		
+		<dc:creator><![CDATA[MIT Technology Review Insights]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[sponsored]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1148615</guid>
+
+					<description><![CDATA[For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.</p>
+
+
+
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="2190" height="1369" src="https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840" alt="" class="wp-image-1150231" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg 2190w, https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=300,188 300w, https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=768,480 768w, https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=1536,960 1536w, https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?resize=2048,1280 2048w" sizes="auto, (max-width: 2190px) 100vw, 2190px" /></figure>
+
+
+
+<p class="wp-block-paragraph">“The inputs are probabilistic, the outcomes are probabilistic because these are optimization problems,” says Vijoy Pandey, senior vice president and general manager at Outshift, Cisco’s incubation engine. “There&#8217;s never a binary answer with 100% certainty. Whether it&#8217;s drug discovery, logistics planning, financial modelling… there&#8217;s a massive state space and you&#8217;re doing a search for an optimal answer within some constraints, such as time, cost, and deliverability.”</p>
+
+
+
+<p class="wp-block-paragraph">To better suit the infinite variables, constant adaptation, and massive data loads of these probabilistic workloads, quantum and physics-based computing—including oscillator and thermodynamic systems—are emerging as a means of overcoming many of the shortcomings of modern silicon. Some of these workloads will remain on classical silicon; others will not.</p>
+
+
+
+<p class="wp-block-paragraph">For decades, the network’s main function was to simply move bits from point A to point B as quickly, affordably, and reliably as possible. But as workloads and compute become probabilistic, the network too must evolve.</p>
+
+
+
+<p class="wp-block-paragraph">In part, this means adding layers to current architectures to transform passive networks into active cognitive ecosystems, ones that can enable distributed systems of agentic AI to not only connect with each other but also think together, says Pandey. It also means fundamentally reimagining networks to do things like <a href="https://outshift.cisco.com/blog/quantum/quantum-data-center-scale-distributed-quantum-computing?utm_campaign=fy27q2_outshift_ww_paid_mitarticle2_paid-link&amp;utm_channel=paid-link&amp;utm_source=mit" target="_blank" rel="noopener">support quantum entanglement</a> or create links that fluctuate in sync to connect oscillator and thermodynamic systems at the hardware layer.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>The silent failures in multi-agent systems</strong></h3>
+
+
+
+<p class="wp-block-paragraph">Multi-agent systems (MAS) are emerging as a means of solving complex tasks across models, clouds, and even organizations. Pandey envisions a future where multiple teams of specialized AI agents inside and outside an enterprise could work together to fulfil<ins>l</ins> a deal. For example, specialist engineering, coding, and security agents could handle the production side, while sales, legal, and finance agents handle the terms of the deal.</p>
+
+
+
+<p class="wp-block-paragraph">Today, AI agents can already connect on networks. Open source projects and protocols such as <ins><a href="https://agntcy.org/" target="_blank" rel="noopener">AGNTCY</a></ins>, which Outshift contributed to and the Linux Foundation now governs, along with Anthropic’s MCP, and Google’s A2A enable discovery, identity, access control, observability, and message exchange across vendors, clouds, and organizational boundaries. But what agents are missing, says Pandey, is the ability to share goals, knowledge, and reasoning.</p>
+
+
+
+<p class="wp-block-paragraph">Without this, even connected systems can fail silently—when the systems run as designed but the reasoning breaks. “Each agent can do its local job well while the group moves toward the wrong outcome,” Pandey says. Traditional operational signals may remain healthy even while the quality of the collective outcome degrades.”</p>
+
+
+
+<p class="wp-block-paragraph">In <a href="https://outshift.cisco.com/blog/ai-ml/cognitive-challenges-in-multi-agent-systems?utm_campaign=fy27q2_outshift_ww_paid_mitarticle2_paid-link&amp;utm_channel=paid-link&amp;utm_source=mit" target="_blank" rel="noopener">an experiment run by Outshift</a> using multi-agent coding system ChatDev, the team found that all the sessions contained at least one situation where agents quietly misread each other, verified nothing, and arrived at a false consensus or wrong outcome—a cognitive failure. Overall session accuracy stood at 98% when one failure occurred, fell to 81% with two, and 16% with three. Outshift found that 75% of multi-agent debates ended with agents unanimously agreeing on the wrong answer.</p>
+
+
+
+<p class="wp-block-paragraph">To understand where reasoning breaks down, a multi-agent system (MAS) must be cognitively observed, says Pandey. For this, Outshift developed SCOPE, which examines how MAS align, coordinate, and verify work by reading the traces a conventional OpenTelemetry system already collects.</p>
+
+
+
+<p class="wp-block-paragraph">The same gap appears when the tools are applied to a running application. In another <a href="https://outshift.cisco.com/blog/ai-ml/the-internet-of-cognition-is-here?utm_campaign=fy27q2_outshift_ww_paid_mitarticle2_paid-link&amp;utm_channel=paid-link&amp;utm_source=mit" target="_blank" rel="noopener">Outshift experiment</a>, standard monitoring rated a multi-agent trip-planning application as “performing well,” with 66% operational health. When SCOPE read the same traces, it found four cognitive failures and rated the app’s completion score at 0%.</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Thinking endpoints: From connection to cognition</strong></h3>
+
+
+
+<p class="wp-block-paragraph">To fix these challenges, a <a href="https://arxiv.org/abs/2511.19699" target="_blank" rel="noopener">new category of protocols</a> is needed as <a href="https://outshift.cisco.com/blog/research/osi-stack-agent-communication-and-cognitive-architecture?utm_campaign=fy27q2_outshift_ww_paid_mitarticle2_paid-link&amp;utm_channel=paid-link&amp;utm_source=mit" target="_blank" rel="noopener">two additional layers</a> atop the seven-layer Open Systems Interconnection (OSI) framework, Pandey believes. These protocols give agents three things, he says: Shared intent, context, and reasoning. Outshift has released <a href="https://outshift.cisco.com/blog/ai-ml/the-internet-of-cognition-is-here?utm_campaign=fy27q2_outshift_ww_paid_mitarticle2_paid-link&amp;utm_channel=paid-link&amp;utm_source=mit" target="_blank" rel="noopener">open source tools</a> to run at different points in the work: ACCORD before it, CONCORD during it, and SCOPE after.</p>
+
+
+
+<ul class="wp-block-list">
+<li>ACCORD creates an Intent Contract that makes objectives, definitions, constraints, and success criteria explicit before agents start acting.</li>
+
+
+
+<li>CONCORD coordinates decisions, including trade-offs during the work, making disagreements visible rather than hidden behind apparent consensus.</li>
+
+
+
+<li>SCOPE examines the traces after the work is complete. MAS-Lab, the open specification-driven environment Outshift released alongside the tools, lets teams reproduce the failure modes and verify whether a change improved the outcome.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">“Together, they begin to move MAS from connected intelligence toward coordinated intelligence—and form early building blocks of what we call the ‘<a href="https://outshift.cisco.com/internet-of-cognition/whitepaper?utm_campaign=fy27q2_outshift_ww_paid_mitarticle2_paid-link&amp;utm_channel=paid-link&amp;utm_source=mit" target="_blank" rel="noopener">Internet of Cognition</a>,’” says Pandey. “If individual models scale intelligence vertically, cognition state protocols scale it horizontally.”</p>
+
+
+
+<h3 class="wp-block-heading"><strong>Entangled and fluctuating endpoints</strong></h3>
+
+
+
+<p class="wp-block-paragraph">On the substrate below, quantum computing is moving from theoretical lab experiments to <a href="https://outshift.cisco.com/blog/quantum/scalable-quantum-entanglement-networking?utm_campaign=fy27q2_outshift_ww_paid_mitarticle2_paid-link&amp;utm_channel=paid-link&amp;utm_source=mit" target="_blank" rel="noopener">early practical systems</a> and <a href="https://www.ibm.com/quantum/blog/decade-of-quantum" target="_blank" rel="noopener">hybrid cloud architectures</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Connecting quantum machines requires an on-ramp from classical networks, then two kinds of scale: physical scale (distributing more qubits and entanglement links across machines) and logical scale (using those links so error-corrected logical qubits can be assembled into useful computation). The network must establish and preserve the entanglement until the computation consumes it.</p>
+
+
+
+<p class="wp-block-paragraph">Other emerging but still highly experimental paradigms include thermodynamic and oscillatory computing, which both harness natural physical dynamics to solve complex problems by letting a system settle into a minimal energy or synchronized state.</p>
+
+
+
+<p class="wp-block-paragraph">To create a network for these forms of probabilistic compute, oscillator or thermodynamic chips must “fluctuate or evolve together,” says Pandey. “Each must stay in step with the other. If the link adds even a fraction of a cycle of delay, the chips fall out of step and the answer changes.” The requirement is preservation of the richer physical state the computation depends on, not merely low latency.</p>
+
+
+
+<h3 class="wp-block-heading"><a><strong>Moving endpoints: Preserving alignment in space and time</strong></a></h3>
+
+
+
+<p class="wp-block-paragraph">Physical AI presents another challenge to networking. Across the board, as workloads and compute become more probabilistic and endpoints more complex, varied, and dynamic, the network must be reinvented to support it. “As that state gets richer, the network’s job moves from transport to coordination to computation,” Pandey explains. “Consider two robots handing off a part in a factory. If one robot’s view of the other is tens of milliseconds old, the handoff can fail.”</p>
+
+
+
+<p class="wp-block-paragraph">Here, what must be transferred is not only information but also “alignment between sensing, intent, and action in space and time,” says Pandey. “As embodied AI and quantum sensing extend computation further into the physical world, horizontal scale increasingly depends on preserving this relationship across machines, sensors, and networks.”</p>
+
+
+
+<p class="wp-block-paragraph">For more information, <a href="https://outshift.cisco.com/?utm_campaign=fy27q2_outshift_ww_paid_mitarticle2_paid-link&amp;utm_channel=paid-link&amp;utm_source=mit">visit Outshift.com</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><em>This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.</em></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1148615</post-id>	</item>
+		<item>
+		<title>Securing the enterprise with AI detection and response</title>
+		<link>https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/</link>
+		
+		<dc:creator><![CDATA[MIT Technology Review Insights]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[sponsored]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1149847</guid>
+
+					<description><![CDATA[A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information.<br></p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><a href="https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Crowdstrike-e-Brief-final-30nov2026.pdf" target="_blank" rel=" noopener"><img loading="lazy" decoding="async" width="1193" height="1489" src="https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png" alt="" class="wp-image-1149950" style="aspect-ratio:0.8012161316283645;width:442px;height:auto" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png 1193w, https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png?resize=240,300 240w, https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png?resize=768,959 768w" sizes="auto, (max-width: 1193px) 100vw, 1193px" /></a></figure>
+
+
+
+<div class="wp-block-buttons is-content-justification-left is-layout-flex wp-container-core-buttons-is-layout-b192c3d7 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button is-style-fill is-style-fill--2"><a class="wp-block-button__link has-mittr-white-color has-text-color has-background has-custom-font-size wp-element-button" href="https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Crowdstrike-e-Brief-final-30nov2026.pdf" style="border-radius:4px;background-color:#016f86;font-size:16px" target="_blank" rel="noopener">DOWNLOAD THE REPORT</a></div>
+</div>
+
+
+
+<p class="wp-block-paragraph">In the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions, not merely generate answers. A single request made to an agent running on an endpoint sets off a chain of events, and most security controls see only fragments of this chain.</p>
+
+
+
+<p class="wp-block-paragraph">The shift is already taking place. In <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noopener">McKinsey’s August 2026 survey</a>, 40% of respondents at organizations with more than $1 billion in annual revenue reported scaling AI agents in at least one business function, up from 27% in 2025.<br><br>“These agents are now computer-using agents,” says Oliver Friedrichs, general manager of AI detection and response at CrowdStrike. “They can access many of the same things and perform many of the same actions that we can as end users on Windows, Mac, and Linux operating systems.”</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph">Key findings from the report include:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>AI agents introduce a fundamentally different risk model</strong> because they can access data, invoke tools, and act through identities that already have access to sensitive systems, turning a single user request into a series of events that impact security and increase risk.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Governance, posture management, access controls, AI firewalls, and data loss prevention set essential boundaries</strong> for what agents should be allowed to do, but enterprises must also detect, investigate, and respond to what agents actually do at runtime across endpoints, SaaS applications, and cloud platforms.</p>
+
+
+
+<figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="1200" height="660" src="https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-Social-Card-3.png" alt="" class="wp-image-1149951" style="width:713px;height:auto" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-Social-Card-3.png 1200w, https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-Social-Card-3.png?resize=300,165 300w, https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-Social-Card-3.png?resize=768,422 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>AI detection and response (AIDR) enables organizations to discover AI, trace agent activity, enforce policy, and detect and respond to threats</strong> and risky actions during execution, with the endpoint as a foundational vantage point, as that’s where agents execute local processes. This endpoint telemetry can then be correlated with identity, SaaS, and cloud activity.</p>
+
+
+
+<p class="wp-block-paragraph"><strong><a href="https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Crowdstrike-e-Brief-final-30nov2026.pdf" target="_blank" rel="noopener">Download the report</a></strong></p>
+
+
+
+<p class="wp-block-paragraph"><em>This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.</em></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1149847</post-id>	</item>
+		<item>
+		<title>Raising the stakes for enterprise networks with AI modernization</title>
+		<link>https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/</link>
+		
+		<dc:creator><![CDATA[MIT Technology Review Insights]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[sponsored]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1148091</guid>
+
+					<description><![CDATA[Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of <a href="https://bluecatnetworks.com/resources/ema-network-megatrends-2026/" target="_blank" rel="noopener">demand on the network</a>. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an <a href="https://www.cisco.com/c/dam/en/us/solutions/collateral/artificial-intelligence/mass-scale-infrastructure/ai-network-traffic-report.pdf" target="_blank" rel="noopener">estimated 450% more network traffic</a> than the same tasks done by human workers.</p>
+
+
+
+<p class="wp-block-paragraph">As AI inference shifts from hyperscale training clouds—the huge centralized data centers where raw AI models ingest vast datasets and learn—to real-time, latency-sensitive applications, the need for on-premises or near-premises infrastructure grows. As a result, the gap between enterprise networks that are ready to support AI and those that are not is widening. As few as half of enterprises believe their current networks can handle AI’s bandwidth and latency demands, according to a <a href="https://networkobservability.broadcom.com/2026-state-of-networks-operations" target="_blank" rel="noopener">recent study</a>.</p>
+
+
+
+<figure class="wp-block-image size-large is-resized"><a href="https://www.tatacommunications.com/resourcehub/network/ai-driven-enterprise-network-modernisation?utm_source=mitr&amp;utm_medium=website&amp;utm_campaign=mitr_paper" target="_blank" rel=" noopener"><img loading="lazy" decoding="async" height="2000" width="1556" src="https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840" alt="" class="wp-image-1148096" style="aspect-ratio:0.7785046223711953;width:336px;height:auto" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg 1654w, https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?resize=233,300 233w, https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?resize=768,987 768w, https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?resize=1556,2000 1556w, https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?resize=1195,1536 1195w, https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?resize=1593,2048 1593w" sizes="auto, (max-width: 1556px) 100vw, 1556px" /></a></figure>
+
+
+
+<div class="wp-block-buttons is-content-justification-left is-layout-flex wp-container-core-buttons-is-layout-b192c3d7 wp-block-buttons-is-layout-flex">
+<div class="wp-block-button is-style-fill is-style-fill--3"><a class="wp-block-button__link has-mittr-white-color has-text-color has-background has-custom-font-size wp-element-button" href="https://www.tatacommunications.com/resourcehub/network/ai-driven-enterprise-network-modernisation?utm_source=mitr&amp;utm_medium=website&amp;utm_campaign=mitr_paper" style="border-radius:4px;background-color:#252b41;font-size:16px" target="_blank" rel="noopener">DOWNLOAD THE REPORT</a></div>
+</div>
+
+
+
+<p class="wp-block-paragraph">This report explores how treating network modernization as an on-going strategy rather than a one-off project can help organizations adapt in the face of disruption and uncertainty.</p>
+
+
+
+<p class="wp-block-paragraph">Key findings from the report include:</p>
+
+
+
+<p class="wp-block-paragraph"><strong>AI may force companies to shift from a cloud-first approach to routing workloads. </strong>Training AI requires server-to-server data center architectures, while inference calls for low-latency connectivity close to users. Enterprises may need to fundamentally reconsider their network architecture to meet these requirements.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>AI inference is pushing infrastructure back on premises.</strong> Inference typically requires real-time processing and is sensitive to latency, making hosting such capabilities on distant hyperscale clouds neither economical nor practical. Inconsistent latency can lead to AI model failures, driving up queue wait times, saturating GPUs loads, and causing bottlenecks in data flows. Large enterprises may need on-premises or near-premises inference, which reverses years of cloud-first consolidation and forces new approaches to data center architecture, connectivity, and physical infrastructure.</p>
+
+
+
+<figure class="wp-block-image size-large"><a href="https://www.tatacommunications.com/resourcehub/network/ai-driven-enterprise-network-modernisation?utm_source=mitr&amp;utm_medium=website&amp;utm_campaign=mitr_paper" target="_blank" rel=" noopener"><img loading="lazy" decoding="async" height="1688" width="3000" src="https://wp.technologyreview.com/wp-content/uploads/2026/11/TataSocialCard-Quote2v4-1.png?w=840" alt="" class="wp-image-1149351" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/11/TataSocialCard-Quote2v4-1.png 7200w, https://wp.technologyreview.com/wp-content/uploads/2026/11/TataSocialCard-Quote2v4-1.png?resize=300,169 300w, https://wp.technologyreview.com/wp-content/uploads/2026/11/TataSocialCard-Quote2v4-1.png?resize=768,432 768w, https://wp.technologyreview.com/wp-content/uploads/2026/11/TataSocialCard-Quote2v4-1.png?resize=1536,864 1536w, https://wp.technologyreview.com/wp-content/uploads/2026/11/TataSocialCard-Quote2v4-1.png?resize=2048,1152 2048w" sizes="auto, (max-width: 3000px) 100vw, 3000px" /></a></figure>
+
+
+
+<p class="wp-block-paragraph"><strong>AI workloads are stressing physical network capacity in unexpected ways. </strong>The traffic increase from agentic AI, combined with inference moving on-premises, is exposing bandwidth bottlenecks in legacy underlay infrastructure.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Network modernization is an ongoing project that requires a holistic approach, allowing companies to adapt with ease. </strong>A combination of strong architectural governance, reusable design templates, and retained internal expertise supports organizations in adapting to disruptive events without rebuilding their infrastructure from scratch each time. Such events could include mergers and acquisitions, changing vendors, or technology upgrades.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>NaaS and AI-driven observability can improve efficiency and reduce complexity in network operations. </strong>Network-as-a-service (NaaS) and AI-driven observability can offer companies benefits like faster, more flexible provisioning and lower costs.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Data sovereignty and sovereign AI will create infrastructure challenges for global enterprises.</strong>&nbsp;Regulators worldwide are passing laws requiring data and AI processing to remain within national borders. This conflicts with how multinational companies currently operate, requiring the build-out of sovereign-capable infrastructure for each geography, which will require significant new investment and complicate operations.</p>
+
+
+
+<p class="wp-block-paragraph"><strong><a href="https://www.tatacommunications.com/resourcehub/network/ai-driven-enterprise-network-modernisation?utm_source=mitr&amp;utm_medium=website&amp;utm_campaign=mitr_paper">Download the report</a></strong></p>
+
+
+
+<p class="wp-block-paragraph"><em>This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.</em></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1148091</post-id>	</item>
+		<item>
+		<title>Anthropic’s bombshell cryptography breakthrough is kind of fine, actually</title>
+		<link>https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/</link>
+		
+		<dc:creator><![CDATA[Amit Katwala]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 10:25:16 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[artificial intelligence]]></category>
+		<category><![CDATA[Summary]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1150237</guid>
+
+					<description><![CDATA[Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Bombshell fizzles:&lt;/strong&gt; After days of fevered speculation, Anthropic&#039;s cryptography breakthrough turns out to be significant but not catastrophic — the company itself says it has &quot;no practical, real-world consequences for today&#039;s security systems.&quot;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Wrong target, sort of:&lt;/strong&gt; Rumors suggested an AI lab had cracked RSA encryption without a quantum computer. Anthropic&#039;s actual finding hits the post-quantum technology meant to &lt;em&gt;replace&lt;/em&gt; RSA — and only at key sizes too large to matter right now.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Galactic-scale problem:&lt;/strong&gt; Independent experts say the new attack would require more computational power than anything currently imaginable — &quot;galactic&quot; is the word they used — and would still need large-scale quantum hardware that doesn&#039;t yet exist.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Keep calm and migrate anyway:&lt;/strong&gt; Both Anthropic and a newly formed panel of 21 cryptography experts agree: don&#039;t slow down the switch to post-quantum standards. Delaying would leave systems exposed to threats that are far easier to execute than this one.&lt;/li&gt;
+&lt;/ul&gt;" data-chronoton-post-id="1150237" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p class="wp-block-paragraph">Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">The news, which comes <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">after days of speculation</a> among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who were concerned about a more immediate risk to the systems underpinning communication, health care, and the global financial industry.&nbsp;</p>
+
+
+
+
+
+<p class="wp-block-paragraph">The lab’s breakthrough is in lattice cryptography, which hides secrets inside high-dimensional grids that are easy to navigate if you have a secret key but very hard if you don’t. It has attracted renewed interest in recent years as part of a move toward cryptography that will be able to withstand attacks from future quantum computers.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">This has been driven by the concern that these theoretical computers will be able to solve math problems like factoring much more quickly than classical computers are able to do,. That would render useless widely used cryptography systems like RSA, which rely on the difficulty of factoring large numbers.</p>
+
+
+
+<p class="wp-block-paragraph">It was rumored that one of the AI labs had found a way to do this without a quantum computer. Ironically, though, Anthropic’s breakthrough actually applies to the technology that’s being brought in to replace RSA.</p>
+
+
+
+<p class="wp-block-paragraph">In a <a href="https://x.com/anthropicai/status/2127538548119339339?s=46" data-type="link" data-id="https://x.com/anthropicai/status/2127538548119339339?s=46">statement</a>, Anthropic said it had discovered an algorithm that could solve some of the math problems underpinning two “post-quantum” standards (called ML-KEM and ML-DSA) faster than previously known methods, but only for very large key sizes. (The key is the secret string of numbers that acts as directions through the lattice.) “The results do not have practical, real-world consequences for today’s security systems,” the company said.</p>
+
+
+
+<p class="wp-block-paragraph">“We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available,” the company said. “These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future.”</p>
+
+
+
+<p class="wp-block-paragraph">Anthropic also provided a link to a <a href="https://cirg.org/statements/1/" data-type="link" data-id="https://cirg.org/statements/1/">statement</a> from the Cryptography Incident Review Group, a newly formed panel of 21 experts whose website had attracted attention when it went live last week. The group points out that the algorithm Anthropic has developed would require vastly more computational power than the previously best known attacks. “Those earlier attacks are already far beyond practical reach, and the scale of the new attack is galactic,” they write. “Moreover, the attack requires large-scale quantum computation, which is far more costly to carry out than classical computation of comparable scale.”&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Quantum computers are a long way from being able to run even simple algorithms, so there is nothing to worry about just yet. “Anthropic’s research is a significant theoretical result for post-quantum cryptography and another clear example of how AI is accelerating cryptanalysis,” says Ali El Kaafarani, CEO and founder of PQShield, a start up that develops post-quantum cryptography. “However, it’s important to separate the mathematics from the practical security implications. The attack requires a large-scale quantum computer far beyond anything that would ever exist in the universe, and is not practically feasible in real-world parameters.”</p>
+
+
+
+<p class="wp-block-paragraph">However, the CIRG statement adds: “It is reasonable to expect that the attack will be improved in the near future. A key question is whether such improvements will actually reduce the cost of breaking the NIST standards or other practical structured-lattice systems.”</p>
+
+
+
+<p class="wp-block-paragraph">Both Anthropic and the CIRG recommend that the field continue with the switch to post-quantum cryptography. “The reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires,” the CIRG writes. <br><br>El-Kaafarani agrees. “Nothing in these findings suggests organisations should pause their migration to post-quantum cryptography,&#8221; he says. &#8220;Ultimately, the real and immediate quantum risk remains with the RSA and elliptic-curve cryptography still widely used today, and we shouldn’t let frontier research distract us from that urgent reality.&#8221;</p>
+
+
+
+<p class="wp-block-paragraph"><em>This story has been updated with additional comment from PQShield</em></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1150237</post-id>	</item>
+		<item>
+		<title>AI has helped crack the No. 1 problem in math. What now?</title>
+		<link>https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/</link>
+		
+		<dc:creator><![CDATA[Will Douglas Heaven]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 18:19:07 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[artificial intelligence]]></category>
+		<category><![CDATA[The Algorithm]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1150179</guid>
+
+					<description><![CDATA[This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Math&#039;s biggest problem, solved:&lt;/strong&gt; AI helped crack the Riemann hypothesis, long considered the No. 1 unsolved problem in mathematics. One Fields Medal winner called it &quot;amazing,&quot; even as he admitted he&#039;s grown oddly numb to such breakthroughs.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;The encryption scare:&lt;/strong&gt; Rumors are swirling that top AI labs may be sitting on math results capable of breaking encryption, the backbone of internet security. That could upend everything from online banking to private communications overnight.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Medicine is not math:&lt;/strong&gt; AI CEOs are promising to cure cancer and Alzheimer&#039;s within a decade, but experts warn that biology doesn&#039;t work like equations. Good results are harder to verify.&lt;/li&gt;&lt;/ul&gt;" data-chronoton-post-id="1150179" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p class="wp-block-paragraph"><em>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&nbsp;</em><a href="https://forms.technologyreview.com/newsletters/ai-demystified-the-algorithm/"><em>sign up here</em></a><em>.</em></p>
+
+
+
+<p class="wp-block-paragraph">At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the <a href="https://alpo.ge/remark.pdf">news</a> that Levent Alpöge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math.</p>
+
+
+
+<p class="wp-block-paragraph">“It is an amazing moment in the history of mathematics,” Gowers said. And yet after a summer of shock and awe, he admitted to feeling a little numb: “It’s a surprise, but it’s a surprise of a kind that I’ve got used to.”</p>
+
+
+
+<p class="wp-block-paragraph">The question now, Gowers said, is what’s next. Anthropic and OpenAI have been chasing down harder and harder math problems in an apparent attempt to win kudos for their respective models. “Because the Riemann hypothesis was regarded as the No. 1 problem, that line of progression has maybe reached its end,” he said. “It’s not clear what’s going to happen now.”</p>
+
+
+
+<p class="wp-block-paragraph">Gowers is not the only person wondering. The internet is awash with <a href="https://scottaaronson.blog/?p=10379">wild-eyed speculation</a>. In one current argument, this year’s rapid drumbeat of superhuman breakthroughs in math is a sure sign that AGI has arrived, and we are on the cusp of some very real, possibly painful upsets to everyday life.</p>
+
+
+
+<p class="wp-block-paragraph">Just days after Alpöge announced his solution to the Riemann hypothesis, <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">rumors emerged</a> that the top AI companies may be sitting on new math results that could break encryption, the crucial mechanism underpinning internet security. If that’s true (and, please note, that’s a big “if&#8221;), then everything from web browsing to banking to Pete Hegseth’s private Signal chats could be derailed overnight. (Read my colleague Amit’s explainer to <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/">get up to speed</a> on everything you need to know.) [Update: <a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/">Panic over! It&#8217;s actually fine</a>.]</p>
+
+
+
+<p class="wp-block-paragraph">On a brighter note, many are betting that AI will now come for biology as well. The hope is that the technology could soon help smash through long-standing roadblocks in medicine. That’s certainly the stated goal of all the main labs. “If today we look at things like cancer, Alzheimer’s, heart disease, mental illness—these will be relics of the past in, I think, less than a decade,” Anthropic CEO Dario Amodei said in a <a href="https://www.businessinsider.com/anthropic-ipo-roadshow-video-pitch-safety-compute-2026-11">recent IPO promo reel</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Amodei’s words echo those of DeepMind cofounder Demis Hassabis, now CEO of the drug-development spinout Isomorphic. Last year, Hassabis <a href="https://www.cbsnews.com/news/artificial-intelligence-google-deepmind-ceo-demis-hassabis-60-minutes-transcript/">told Scott Pelley</a> on <em>60 Minutes</em> that with the help of AI we might be able to cure all diseases within the next decade or so.</p>
+
+
+
+<p class="wp-block-paragraph">To that end, AI firms are hiring biologists and buying startups with expertise in the messy and painstaking parts of drug development. Anthropic has <a href="https://www.reuters.com/world/anthropic-quietly-sets-up-biology-lab-it-ramps-ai-drug-program-2026-09-18/">set up its own wet lab</a>. In October, OpenAI <a href="https://openai.com/index/openai-to-acquire-orchestra-bio/">bought Orchestra Bio</a>, a startup that builds agents that help monitor and manage the drug development pipeline.</p>
+
+
+
+<p class="wp-block-paragraph">The last few years have seen a lot of money thrown at AI-assisted drug development. AI can help select the most promising molecules, <a href="https://www.technologyreview.com/2023/02/15/1067904/ai-automation-drug-development/">saving time in the early stages of the process</a>. Dozens of fast-tracked drugs designed with the help of AI are now going through clinical trials. But that’s where many could fail.</p>
+
+
+
+<p class="wp-block-paragraph">The trouble is that medicine is nothing like math. Checking that a math result is correct can be done relatively quickly with a computer; checking that a drug works in human bodies takes years (as well as actual human bodies). As Yann LeCun, former chief AI scientist at Meta and now CEO of the startup Advanced Machine Intelligence Labs, <a href="https://lnkd.in/p/eCBwxQy9">wrote on LinkedIn</a> last week: “The speed of progress we’ve seen in games, mathematics, coding, and robot simulation, where evaluation is entirely automated, DOES NOT carry over to tasks in which evaluation involves real-world experiments.”</p>
+
+
+
+<p class="wp-block-paragraph">Vas Narasimhan, CEO of the pharma giant Novartis (and a board member at Anthropic), has also poured cold water on the hype. AI won’t cure cancer in the next 10 years, he told the <a href="https://www.ft.com/content/1e5a9d70-221d-461d-ae03-dc235b1db340?syn-25a6b1a6=1"><em>Financial Times</em></a> last week: “The real underlying issue we face is that we only understand about, we would argue, 5% of what goes on in the human body.”</p>
+
+
+
+<p class="wp-block-paragraph">In other words, there is no way to avoid running trials to learn exactly what a drug does. There just isn’t the data to train models to jump straight to an answer in biology the way there is in math. At best it might be possible to cut the average time it takes to develop a drug from 12 years to eight, said Narasimhan.&nbsp;&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Here’s one way to think about what math means for medicine. Perhaps the AI industry is at a threshold similar to the one it was at in 2016. DeepMind had just taken game-playing AI as far as it could go with AlphaZero, a model that stunned the world by beating a human grand master at the complex boardgame Go. Nobody had seen this coming. What would be next?</p>
+
+
+
+<p class="wp-block-paragraph">On the back of that win, DeepMind switched gears and <a href="https://www.technologyreview.com/2022/02/23/1045016/ai-deepmind-demis-hassabis-alphafold/">started to apply its technology to the problem of protein folding</a>. The result was <a href="https://www.technologyreview.com/2020/11/30/1012712/deepmind-protein-folding-ai-solved-biology-science-drugs-disease/">AlphaFold</a> (and a Nobel Prize for Hassabis and co-creator John Jumper). It was a clear breakthrough. AlphaFold has since become an <a href="https://www.technologyreview.com/2025/11/24/1128322/whats-next-for-alphafold-a-conversation-with-a-google-deepmind-nobel-laureate/">everyday tool for scientists</a> around the world. But it has not by itself helped cure any diseases.</p>
+
+
+
+<p class="wp-block-paragraph">“We’ve had a summer of very significant surprises, it just felt like a natural next step,” Gower said at last week’s conference, speaking about the Riemann hypothesis. But medicine is not the next step after math. It will require slow and careful work to bridge that gap.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1150179</post-id>	</item>
+		<item>
+		<title>Here’s what you need to know about AI’s potential threat to encryption</title>
+		<link>https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/</link>
+		
+		<dc:creator><![CDATA[Amit Katwala]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 16:40:30 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[App]]></category>
+		<category><![CDATA[artificial intelligence]]></category>
+		<category><![CDATA[MIT Technology Review Explains]]></category>
+		<category><![CDATA[Summary]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1150115</guid>
+
+					<description><![CDATA[MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;]]></description>
+										<content:encoded><![CDATA[<div data-chronoton-summary="&lt;ul&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;A rumor is rattling the cryptography world:&lt;/strong&gt; Influential computer scientist Scott Aaronson posted that he was &quot;virtually certain&quot; frontier AI labs had made breakthroughs relevant to breaking encryption.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Why factoring numbers is such a big deal:&lt;/strong&gt; RSA encryption — which secures vast swaths of the internet — relies on the near-impossibility of breaking large numbers into their prime factors. An AI that could do this efficiently would, in theory, unlock encrypted data without needing a quantum computer.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;There are real reasons not to panic yet:&lt;/strong&gt; Even a working algorithm might still take thousands of years on the best supercomputer. Much of today&#039;s web traffic has already moved away from RSA, and the labs appear to be sitting on whatever they&#039;ve found rather than releasing it publicly.&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;But the longer-term picture is murkier:&lt;/strong&gt; If factoring falls, other pillars of cryptography could follow — putting hospital networks, critical infrastructure, and stockpiled state secrets at risk. A cryptographer in Paris claims Anthropic plans to publish something significant within days.&lt;/li&gt;&lt;/ul&gt;" data-chronoton-post-id="1150115" data-chronoton-expand-collapse="1" data-chronoton-analytics-enabled="1"></div>
+
+
+<p class="wp-block-paragraph">MIT Technology Review <em>Explains:</em> <em>Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next.</em> <a href="https://www.technologyreview.com/tag/tech-review-explains"><em>You can read more from the series here</em></a><em>.</em></p>
+
+
+
+<p class="wp-block-paragraph">A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have huge implications for encryption, data security, and geopolitics. The report sent the computer science world into a frenzy of speculation over the weekend, drawing comment from Elon Musk and warnings that financial data could be at risk. Others have urged caution in the absence of any evidence.</p>
+
+
+
+<h3 class="wp-block-heading">What happened? </h3>
+
+
+
+<p class="wp-block-paragraph">Last week, the influential computer scientist and blogger Scott Aaronson <a href="https://scottaaronson.blog/?p=10379">posted</a> that he was “virtually certain” the frontier AI labs Anthropic and OpenAI had one or more “bombshells” that could be relevant to cryptanalysis, the study of breaking codes. He said his analysis was based on multiple reliable sources.</p>
+
+
+
+<p class="wp-block-paragraph">The story soon picked up steam, amplified by Elon Musk and others, and coalesced into a rumor that AI had made a breakthrough in the challenge of breaking numbers down into their smallest prime factors. For instance, the prime factors of 15 are 3 and 5.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">This is easy to do with small numbers, but it grows rapidly more difficult as the number gets bigger: With current technology and the best algorithm available, factoring the 617-digit numbers used in standard RSA keys would take longer than the age of the universe. That could be about to change.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<h3 class="wp-block-heading">Why does this matter?</h3>
+
+
+
+<p class="wp-block-paragraph">The difficulty of factoring large numbers is the key to RSA encryption, which underpins the security of many online systems. In simple terms, it works like this: Every RSA key starts with two large secret prime numbers, which are multiplied together to create a public key. That public key can be used to lock messages, but only someone who knows the original prime numbers can unlock those messages or create valid digital signatures. Multiplying two numbers together is easy, but working backwards from the product to find them is exceptionally hard. It’s this lopsidedness that protects much online data.</p>
+
+
+
+<p class="wp-block-paragraph">Mathematicians make a distinction between problems that can be solved in “polynomial time”—meaning that they grow harder at a manageable and predictable rate—and those that cannot. There is already an algorithm—Shor’s algorithm—that can do factoring in polynomial time, but it requires a quantum computer that has not yet been built.&nbsp;</p>
+
+
+
+
+
+<p class="wp-block-paragraph">Security experts have long been warning about “Q-Day”—a quantum apocalypse where encryption breaks down, online systems become vulnerable, and state secrets spill out into the public domain. There have also been rumors that state actors have been stockpiling encrypted data in the hopes that a future quantum computer could crack it.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Factoring large numbers in polynomial time would, theoretically, mean that RSA encryption could be broken without waiting for quantum hardware to be good enough. It’s also been rumored that elliptic curve cryptography, another widely used form of encryption, could be under threat. More broadly, if AI can solve a problem like factoring in polynomial time rather than “exponential time,” it suggests that many other mathematical problems could be much more easily solvable than previously thought.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<h3 class="wp-block-heading">Is this credible?</h3>
+
+
+
+<p class="wp-block-paragraph">Probably. There have been some astonishing mathematical breakthroughs in AI in recent weeks. Most notably, the Riemann hypothesis—arguably the most important unsolved problem in math—was solved by a mathematician employed by Anthropic, Levent Alpöge, in partnership with Claude. And the rumors didn’t come from nowhere: In September, an Anthropic engineer named Steve Weis used Claude to help factor a 270-digit number—although he did it not by discovering a new algorithm but by using AI to help coordinate computing capacity.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">Earlier this month, researchers at Google DeepMind reported that AI agents working under human supervision had found two weaknesses in 1,024-bit RSA systems. So it’s clearly something the frontier labs are putting resources behind.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">What’s going on could also be something entirely unrelated to RSA encryption. Another <a href="https://x.com/andrENsobol/status/2127170381324890337">rumor</a> suggests that lattice-based cryptography, which has been used as a replacement for RSA in some post-quantum cryptography systems, could be under threat.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<h3 class="wp-block-heading">How bad is this?</h3>
+
+
+
+<p class="wp-block-paragraph">It’s too early to tell, but there are a few reasons not to panic. Even if AI has discovered an algorithm that can solve factoring in polynomial time—and right now there’s no evidence of that beyond rumors—it doesn’t necessarily mean the algorithm will actually be able to factor large numbers quickly enough to be useful. It could still take thousands of years of computing time on the world’s best supercomputer, which—no offense—no one is going to be deploying to crack into your Instagram DMs.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">What’s more, because of the threat posed by Shor’s algorithm, much of today’s web traffic has already switched over to post-quantum key exchange, which doesn’t rely on factoring. Large messaging platforms like iMessage and WhatsApp don’t rely on RSA either.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">It’s possible that AI could make breaking down the math underpinning post-quantum encryption easier too, but there’s no compelling evidence of that just yet. Finally, if the rumors are indeed true, it seems the frontier labs are being relatively responsible and not releasing the algorithm to the public.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<h3 class="wp-block-heading">But on the other hand …</h3>
+
+
+
+<p class="wp-block-paragraph">This could be only the beginning. Proving that factoring can be solved in polynomial time could open the floodgates to more efficient factoring algorithms that can be run without access to huge computing power. The other foundations of cryptography could follow the same path.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">State-sponsored cyberattacks and hacks could become a lot easier, and we might move toward a post-security world where it’s difficult to trust that the messages you receive are coming from where you think they are. Any intelligence agency that has been stockpiling encrypted data might suddenly be able to read it, without waiting for a quantum computer.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">A lot of systems have been upgraded from RSA, which should buy a bit of time, but some systems cannot be modernized so easily: hospital networks, critical infrastructure, air traffic control. This is all extremely speculative, though—and the same AI systems that are breaking new ground in mathematics could help design even more effective methods for securing data.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<h3 class="wp-block-heading">What will happen next?</h3>
+
+
+
+<p class="wp-block-paragraph">Anthropic and OpenAI are yet to comment on the rumors or release any confirmation that they are true or false. Other recent rumors about mathematical breakthroughs have generally been confirmed quickly by the people involved. On Sunday, Steve Weis, the Anthropic software engineer who used Claude to factor RSA-896, posted the link to the website for the newly formed Cryptography Incident Review Group, a group of 21 cryptographers “aiming to review and help navigate cryptanalytic advances.” There’s a link on the site to a forthcoming statement, which has not yet been published. Weis later clarified this group is not officially linked to Anthropic and that his post was not intended to be an announcement of anything.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph">On Monday, Nadim Kobeissi, a cryptographer in Paris, claimed to have seen a copy of a cryptanalytic result that Anthropic plans to publish in the next 24 hours. He <a href="https://x.com/kaepora/status/2127356379153211694">posted</a> on X that it was “very significant” but did not concern RSA.&nbsp;</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1150115</post-id>	</item>
+		<item>
+		<title>Greater Zurich: A frontier lab for physical AI</title>
+		<link>https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/</link>
+		
+		<dc:creator><![CDATA[Greater Zurich Area]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[sponsored]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1148915</guid>
+
+					<description><![CDATA[Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">Zurich-based startup Enact Intelligence recently <a href="https://siliconangle.com/2026/10/22/robotics-startup-enact-intelligence-nabs-30m-funding-round/">closed a $30 million pre-seed round</a> backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without breaking it is the real challenge of physical AI.</p>
+
+
+
+<p class="wp-block-paragraph">That is where Greater Zurich comes in.</p>
+
+
+
+<p class="wp-block-paragraph">Many regions do robotics research, but few close the loop. In Greater Zurich, an idea can travel from a university whiteboard into simulation, on to a precision workshop, and out to a factory or an Alpine slope, with experts nearby for every step.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="1200" height="675" src="https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png" alt="" class="wp-image-1149682" srcset="https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png 1200w, https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png?resize=300,169 300w, https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png?resize=768,432 768w" sizes="auto, (max-width: 1200px) 100vw, 1200px" /></figure>
+
+
+
+<p class="wp-block-paragraph">That loop spans more than just Switzerland&#8217;s biggest city. The Greater Zurich Area stretches from Schaffhausen on the German border to Ticino south of the Alps, across ten administrative divisions, or cantons (Aargau, Glarus, Graubünden, Schaffhausen, Schwyz, Solothurn, Ticino, Uri, Zug, and Zurich). The density is remarkable. This area is home to 68 of Switzerland&#8217;s 109 core robotics companies, 57 of them in the canton of Zurich alone, according to <a href="https://www.raiffeisen.ch/content/dam/www/rch/pdf/firmenkunden/kmu-wissen/wirtschaftsmonitor-2026Q3-robotik-de.pdf" target="_blank" rel="noopener">Raiffeisen Economic Research</a>.</p>
+
+
+
+<p class="wp-block-paragraph">Even Hollywood comes to Greater Zurich. Disney taught its robotic Olaf character to walk like its animated self for Disneyland Paris using Newton, a physics engine co-developed by Disney Research, NVIDIA, and Google DeepMind—all three groups have research teams in Greater Zurich.</p>
+
+
+
+<h3 class="wp-block-heading">Learn: Teaching machines in the lab</h3>
+
+
+
+<p class="wp-block-paragraph">Follow a robot through Greater Zurich, and its journey begins in a lab. For example, at the University of Zurich, Davide Scaramuzza&#8217;s Robotics and Perception Group <a href="https://www.nature.com/articles/s41586-023-06419-4" target="_blank" rel="noopener">built Swift, an AI drone that beat world-champion human pilots</a>. Next door, at ETH Zurich, the four-legged robot ANYmal taught itself to hike up a mountain. And consider ZHAW&#8217;s HERCULES (Humanoid Robots for Cleaning and Sterilization of Medical Equipment) project. It trains humanoids for work in hospital sterilization units, with machine learning and applied AI added to the workflow from the Lucerne University of Applied Sciences and Arts in Zug and the Dalle Molle Institute for Artificial Intelligence in Ticino, a pioneer of AI and machine learning for decades.</p>
+
+
+
+<p class="wp-block-paragraph">Breakthroughs from these labs increasingly turn into startups. Swiss robotics startups have raised <a href="https://deeptechnation.ch/focus-sectors/robotics/" target="_blank" rel="noopener">$1.1 billion in venture capital since 2020</a>, with a peak of $419 million in 2025. <a href="https://dealroom.co/european-spinouts-report-2026/" target="_blank" rel="noopener">Dealroom ranks ETH Zurich first in Europe for robotics spinout value</a>: 32 spinouts worth a combined $2.9 billion. Since 2020, ETH alumni have founded <a href="https://www.greaterzuricharea.com/de/greater-zurich-area-silicon-valley-der-robotik" target="_blank" rel="noopener">192 VC-backed deep tech startups, more than graduates of MIT or Stanford University</a>. Among these startups are ANYbotics, RIVR—later acquired by Amazon—and the unicorn Gravis Robotics. Zurich-based Flexion, founded by former NVIDIA researchers and backed in part by NVIDIA’s venture capital arm NVentures, has <a href="https://news.crunchbase.com/venture/robotic-brain-building-startup-flexion-raise/" target="_blank" rel="noopener">raised $50 million to build the “AI brain” for humanoids</a>.</p>
+
+
+
+<h3 class="wp-block-heading">Build: Where intelligence meets precision</h3>
+
+
+
+<p class="wp-block-paragraph">Once a robot has learned a task, it needs a body that can repeat it a million times, safely. That is where the depth of the Swiss industrial sector pays off. </p>
+
+
+
+<p class="wp-block-paragraph">Consider Hexagon Robotics&#8217;s AEON humanoid, which is designed, engineered, and assembled in Greater Zurich. After validation programs with BMW Group and Schaeffler, the German supplier plans to <a href="https://hexagon.com/company/newsroom/press-releases/2026/hexagon-schaeffler-deploy-aeon-humanoids-across-global-factory-network" target="_blank" rel="noopener">put at least 1,000 AEONs to work in its factories worldwide by 2032</a>. AEON draws on the same precision culture that made Stäubli in Schwyz a global name in industrial robots and brought mobile robots into ETA&#8217;s watch factories in Solothurn.</p>
+
+
+
+<p class="wp-block-paragraph">“When you look specifically at this combination of robotics and physical AI, Greater Zurich is truly one of the core epicenters in the world, not just in Europe,” says Arnaud Robert, president and CEO of Hexagon Robotics.</p>
+
+
+
+<h3 class="wp-block-heading">Test: Where machines meet the unpredictable</h3>
+
+
+
+<p class="wp-block-paragraph">The hardest test for physical AI takes place in the world outside the lab. In Aargau, MESH brings robots onto construction sites, where no two days look alike. ANAVIA&#8217;s unmanned helicopters train in the open alpine valleys of Glarus. In Uri, Graubünden, and Ticino, the Alpine Drone Consortium is creating test zones with steep terrain and fast-changing weather. And in Schaffhausen, Empa&#8217;s Competence Centre for Sustainability Robotics, tests machines built for sustainability goals. A machine that copes here can cope almost anywhere.</p>
+
+
+
+<h3 class="wp-block-heading">Why global tech leaders build here</h3>
+
+
+
+<p class="wp-block-paragraph">Many of the world&#8217;s biggest tech companies recognized this region&#8217;s potential long ago. Google opened its Zurich engineering site, its largest outside the U.S., more than two decades ago; Disney Research, NVIDIA, Apple, Meta, Microsoft, Anthropic, OpenAI, and MistralAI followed. Newer arrivals come for physical AI itself: Chinese robot maker Estun Automation, which chose Zug as its gateway to Europe, and German humanoid maker NEURA Robotics, whose founder and CEO David Reger calls Greater Zurich “the ideal place to advance the next generation of humanoid systems.” </p>
+
+
+
+<p class="wp-block-paragraph">The talent is here to match. Switzerland continues to top <a href="https://www.imd.org/centers/wcc/world-competitiveness-center/rankings/world-talent-ranking/" target="_blank" rel="noopener">IMD&#8217;s World Talent Ranking</a>, Zurich ranks <a href="https://www.greaterzuricharea.com/sites/default/files/2026-01/Greater%20Zurich%20the%20global%20AI%20Powerhouse.pdf" target="_blank" rel="noopener">third in Europe for the number of AI engineers and second for their density</a>, and <a href="https://www.greaterzuricharea.com/sites/default/files/2026-01/Greater%20Zurich%20the%20global%20AI%20Powerhouse.pdf" target="_blank" rel="noopener">QS World University Ranking named ETH Zurich the best university in Europe in 2025</a>. Roland Siegwart, head of the university’s Autonomous Systems Lab, estimates that ETH trains as many robotics students and doctoral candidates as the Bay Area&#8217;s leading universities. One in three robotics leaders here comes from outside the region, yet the market is “still underserved,” says Enact Intelligence founder and CEO Manuel Galliker. For companies hiring now, the window is open.</p>
+
+
+
+<p class="wp-block-paragraph">Add political stability, predictable regulation, and strong intellectual property protection, which make the region a safe place to build, and it is no surprise that Switzerland tops <a href="https://www.wipo.int/gii-ranking/en/switzerland/" target="_blank" rel="noopener">WIPO&#8217;s 2026 Global Innovation Index</a>, and that the Greater Zurich region has become a place where long-term R&amp;D bets pay off.</p>
+
+
+
+<p class="wp-block-paragraph">The United States is known for the capital. China is known for the speed. Greater Zurich is now known for the labs where physical AI is built and tested. For companies looking toward the future, the question is not only what to build, it is where.</p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph"><em>For R&amp;D leaders weighing their next location, Greater Zurich Area offers a confidential introduction to research partners, test environments, and talent across the region.</em> <em><a href="https://www.greaterzuricharea.com/en/services-business-expansion-Switzerland?utm_source=mittr&amp;utm_medium=article&amp;utm_campaign=mit" target="_blank" rel="noopener">Start the conversation</a>.</em></p>
+
+
+
+<p class="wp-block-paragraph"></p>
+
+
+
+<p class="wp-block-paragraph"><em>This content was produced by the Greater Zurich Area. It was not written by MIT Technology Review’s editorial staff.</em></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1148915</post-id>	</item>
+		<item>
+		<title>AI learns from us. How can we learn from AI?</title>
+		<link>https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/</link>
+		
+		<dc:creator><![CDATA[Grace Huckins]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+				<category><![CDATA[Artificial intelligence]]></category>
+		<category><![CDATA[App]]></category>
+		<guid isPermaLink="false">https://www.technologyreview.com/?p=1149877</guid>
+
+					<description><![CDATA[“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><em>“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their</em> <a href="https://ninedotsprize.org/extract-from-grace-huckins-winning-entry/"><em>award-winning book proposal</em></a><em>, which explored how AI was fundamentally changing science. The resulting book,</em> <a href="https://bookshop.org/p/books/the-prediction-revolution-ai-and-the-future-of-science/25b8bc35d61c1712?ean=9781009786706">The Prediction Revolution: AI and the Future of Science</a> <em>is coming out on December 3 in the US. In this excerpt, Huckins explores whether we will ever manage to gain new insights from neural networks—or if they will remain forever obscure to us.&nbsp; — Mary Beth Griggs, science editor,</em> MIT Technology Review</p>
+
+
+
+<p class="wp-block-paragraph">Figuring out what a trained neural network has learned about a physical system is a mighty problem, and solving it would be a major step forward. But even if we do manage to extract fundamental physical laws from neural networks, that knowledge still might not advance our scientific understanding. What happens if the methods and solutions that neural networks learn don’t make any sense to us?</p>
+
+
+
+<div class="wp-block-group is-nowrap is-layout-flex wp-container-core-group-is-layout-7387b849 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding take this possibility seriously. “In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore,” says Mario Krenn, who studies the use of AI in physics at the University of Tübingen. “And the whole goal of physics is to understand everything from first principles. So it’s absolutely unacceptable.”&nbsp;</p>
+</div>
+
+
+
+<div class="wp-block-group is-nowrap is-layout-flex wp-container-core-group-is-layout-7387b849 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">Krenn is no fatalist about this scenario, which he calls the “dystopia of future science.” We’ll be okay, he says, as long as we develop tools that can help us break down those mind-boggling solutions into manageable chunks – tools that may very well be AI-based themselves. In principle, that might not be different from how humans teach each other. A student who has never taken an algebra class has almost no hope of understanding the solution to a linear equation the first time they see one, but with the help of a skilled math teacher, they can find their way to solving for x in no time. But the teacher and student in this scenario have an advantage: Despite their different ages and levels of mathematical experience, they are both human. Deep neural networks, on the other hand, might solve problems in ways that are utterly alien to us.&nbsp;</p>
+</div>
+
+
+
+
+
+<div class="wp-block-group is-nowrap is-layout-flex wp-container-core-group-is-layout-7387b849 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">Viewed from this angle, the problem of learning from deep neural networks resembles the conceit of Ted Chiang’s novella “Story of Your Life” and its 2016 movie adaptation, <em>Arrival</em>. Both the film and the novella center on a linguist, Louise Banks, who is recruited by the US government to figure out how to communicate with a group of aliens who have arrived to Earth.</p>
+</div>
+
+
+
+<div class="wp-block-group is-nowrap is-layout-flex wp-container-core-group-is-layout-7387b849 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">The alien writing system isn’t understandable by human minds. But over time, as she works with more and more of those images and continues to practice writing them, things start to shift: She begins to adopt a more alien perspective.</p>
+</div>
+
+
+
+<p class="wp-block-paragraph">Though the alien writing system is initially impenetrable to her in fundamental ways, Banks works with the parts of it that she can access to the best of her ability, and it is through those first points of contact that she eventually comes to understand the entire system on its own terms. A radical expansion of her understanding begins with baby steps.</p>
+
+
+
+<div class="wp-block-group is-nowrap is-layout-flex wp-container-core-group-is-layout-7387b849 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">Perhaps we could make progress toward understanding the “alien perspectives” of sophisticated deep neural networks in a similar way. One of the most visible advocates for this sort of approach is Been Kim, a Google DeepMind researcher who has been working in interpretability for over a decade. Back in 2018, Kim made waves at the Conference on Neural Information Processing Systems, the highlight of every neural network researcher’s calendar, by sprinkling cold water on the field of interpretability research.</p>
+</div>
+
+
+
+<div class="wp-block-group is-nowrap is-layout-flex wp-container-core-group-is-layout-7387b849 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">Through careful testing, Kim and her colleagues had shown that some popular techniques, which purported to identify the portions of an input that were relevant to the decisions made by a neural network, provided no insight into how the network actually worked. The study helped Kim establish her reputation as a creative and rigorous interpretability researcher, but she told me that it also sparked an “existential crisis” that she underwent a few years later. “I was like, ‘Okay, I’ve been devoting my whole research life into interpretability and nothing is working, including everything that I did, and so I decided that maybe I should work on something else,’” she says.</p>
+</div>
+
+
+
+<div class="wp-block-group is-nowrap is-layout-flex wp-container-core-group-is-layout-7387b849 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">But Kim wasn’t able to tear herself away. Understanding what neural networks have learned, and ensuring that humans can take advantage of that understanding, was simply too important. “I kept coming back to this idea: But what about humans? Who’s going to think about humans? Who’s going to take the next step for humanity?” she says.</p>
+</div>
+
+
+
+<p class="wp-block-paragraph">So Kim reoriented her research: Instead of trying to explain how a neural network works in its entirety, she wanted to find ways, however modest, of transferring at least some of the network’s knowledge to humans. In defining her new approach, she took inspiration from pedagogy. A good teacher doesn’t blindly impose their own framework for thinking about a problem on their student; rather, they realistically appraise what the student knows and consider how best to move their knowledge forward. Learning occurs in a theoretical space known as the “zone of proximal development,” where students work with ideas and skills that they can’t yet manage independently but can successfully navigate with instructor guidance. Kim’s goal now is to locate the zone of proximal development in which humans can indeed learn from AI systems, and to devise ways for us to get there. If the human doesn’t end up grasping how the AI system works in its entirety, that’s okay. The point is just to learn something.</p>
+
+
+
+
+
+<p class="wp-block-paragraph">To test this approach, Kim assigned the student role to some of humanity’s most famed intellectual heavyweights: chess grandmasters. Their teacher was AlphaZero, a chessplaying system designed by Google DeepMind that was, for a time, the best computer chess system in the world and remains far stronger than any human player. Rather than attempt to divine AlphaZero’s entire chess-playing strategy and communicate it to the grandmasters – a task that seems nearly impossible, given how immature the field of interpretability research still is – Kim worked to discover a few concepts that the network used to identify promising moves.<br><br>These concepts, which were encoded in the network’s neural activity patterns, had to satisfy a few criteria. They had to be new for human players, so Kim focused on concepts that were more closely associated with AlphaZero chess games than with human chess games. They also had to be teachable, so Kim tested whether they could be taught to a less sophisticated chess-playing network before showing them to human players. In this way, Kim targeted concepts that were neither too difficult nor too easy for the expert players–squarely in their zone of proximal development.</p>
+
+
+
+<div class="wp-block-group is-nowrap is-layout-flex wp-container-core-group-is-layout-7387b849 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">What Kim didn’t do was check whether the concepts could be straightforwardly expressed in words. In fact, she didn’t use words to teach the human players at all. Instead, she peered into AlphaZero as it played to identify sequences of moves in which the network appeared to be using each concept, and then she presented the players with the first board position in each sequence as a puzzle. After seeing a few examples of how AlphaZero solved the puzzles associated with a particular concept, the expert players seemed to get better at working with the concept themselves: Their puzzle performance improved. And, based on their commentary on the puzzles, they did seem to develop some explicit understanding of the ideas behind AlphaZero’s moves – though it’s difficult to evaluate how complete their understanding was.</p>
+</div>
+
+
+
+<p class="wp-block-paragraph">Kim’s work suggests that learning from a sophisticated deep neural network is possible, even if the network uses concepts that aren’t straightforwardly expressible in human language. But a strategy that works for chess might not work in other areas. There’s no obvious equivalent of chess puzzles in science, and even if a scientist did gain the ability to apply some convoluted neural network concept to concrete problems, it is unlikely they would be satisfied if they couldn’t fully express how they were solving those problems to their peers.</p>
+
+
+
+<div class="wp-block-group is-nowrap is-layout-flex wp-container-core-group-is-layout-7387b849 wp-block-group-is-layout-flex">
+<p class="wp-block-paragraph">There’s no guarantee, then, that researchers will be able to learn anything from complex scientific neural networks. But Kim is motivated to try. “I think there’s a huge urgency,” she says. “I have five-year-old and two-year-old kids. They’re going to live in a different world. I want them to be an expert in something and have that satisfaction of understanding something so deeply and [knowing] they made the progress. I want them to keep that agency.”</p>
+</div>
+
+
+
+<p class="wp-block-paragraph"><strong><em>From the book</em></strong> <a href="https://bookshop.org/p/books/the-prediction-revolution-ai-and-the-future-of-science/25b8bc35d61c1712?ean=9781009786706"><strong>The Prediction Revolution: AI and the Future of Science</strong></a> <strong></strong><strong><em>by Grace Huckins, to be published on December 3, 2026 by Cambridge University Press. Copyright © 2026 by Grace Huckins.</em></strong></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">1149877</post-id>	</item>
+	</channel>
+</rss>

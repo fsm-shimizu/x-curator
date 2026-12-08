@@ -1,0 +1,57 @@
+{
+ "query": "mutation($i: CreatePostInput!) { createPost(input: $i) { __typename ... on PostActionSuccess { post { id status dueAt sentAt externalLink text error { message } metadata { ... on TwitterPostMetadata { threadCount thread { text } } } } } ... on InvalidInputError { message } ... on LimitReachedError { message } ... on UnauthorizedError { message } ... on NotFoundError { message } ... on UnexpectedError { message } ... on RestProxyError { message } } }",
+ "variables": {
+  "i": {
+   "text": "x-curator の試しの予約（1 往復の確かめ。時刻の前に消す）。\n\n▼ 要点\n・claude.ai と example.com を本文に書いた形\n・&記号も入れる",
+   "channelId": "6b0f74ba8541f09ecb144e1e",
+   "schedulingType": "automatic",
+   "mode": "customScheduled",
+   "dueAt": "2027-01-15T03:00:00.000Z",
+   "assets": [],
+   "needsApproval": false,
+   "metadata": {
+    "twitter": {
+     "thread": [
+      {
+       "text": "x-curator の試しの予約（1 往復の確かめ。時刻の前に消す）。\n\n▼ 要点\n・claude.ai と example.com を本文に書いた形\n・&記号も入れる",
+       "assets": []
+      },
+      {
+       "text": "https://example.com/x-curator-roundtrip",
+       "assets": []
+      }
+     ]
+    }
+   }
+  }
+ },
+ "http": 200,
+ "body": {
+  "data": {
+   "createPost": {
+    "__typename": "PostActionSuccess",
+    "post": {
+     "id": "6b0fc4e1ed720a9923e2aab4",
+     "status": "scheduled",
+     "dueAt": "2027-01-15T03:00:00.000Z",
+     "sentAt": null,
+     "externalLink": null,
+     "text": "x-curator の試しの予約（1 往復の確かめ。時刻の前に消す）。\n\n▼ 要点\n・claude.ai と example.com を本文に書いた形\n・&記号も入れる",
+     "error": null,
+     "metadata": {
+      "threadCount": 2,
+      "thread": [
+       {
+        "text": "x-curator の試しの予約（1 往復の確かめ。時刻の前に消す）。\n\n▼ 要点\n・claude.ai と example.com を本文に書いた形\n・&記号も入れる"
+       },
+       {
+        "text": "https://example.com/x-curator-roundtrip"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "errors": null
+ }
+}

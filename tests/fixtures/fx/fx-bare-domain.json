@@ -1,0 +1,247 @@
+{
+ "code": 200,
+ "message": "OK",
+ "tweet": {
+  "url": "https://x.com/ririru_123/status/1996921747715858753",
+  "id": "1996921747715858753",
+  "text": "なんだこの私の常識をひっくり返すヘッダーは。\n確かに全ページ同じじゃなくても良いよね。ヘッダーの中に、ローディングアニメーション入れてもいいし、カテゴリを入れてもいいし。いや〜思いつきますか、これ？\n\n他にも下揃えが美しい構成だったり、Journalのサムネイルの大きさが様々なのに統一感をなぜか感じたり。細かい戦略が詰まったデザインなんだろうなと思うものの、私にはまだなんで美しいか言語化できない部分が多くて悔しい。また成長したら見え方が変わるのかな。\n\nhttps://draft.co.jp/\n\n制作会社様：Sunny Inc.様\nhttps://sunnny.jp/works/draft/",
+  "raw_text": {
+   "text": "なんだこの私の常識をひっくり返すヘッダーは。\n確かに全ページ同じじゃなくても良いよね。ヘッダーの中に、ローディングアニメーション入れてもいいし、カテゴリを入れてもいいし。いや〜思いつきますか、これ？\n\n他にも下揃えが美しい構成だったり、Journalのサムネイルの大きさが様々なのに統一感をなぜか感じたり。細かい戦略が詰まったデザインなんだろうなと思うものの、私にはまだなんで美しいか言語化できない部分が多くて悔しい。また成長したら見え方が変わるのかな。\n\nhttps://t.co/EXIegeVYhi\n\n制作会社様：Sunny Inc.様\nhttps://t.co/M4UDdOPC6k",
+   "display_text_range": [
+    0,
+    295
+   ],
+   "facets": [
+    {
+     "type": "media",
+     "indices": [
+      100,
+      123
+     ],
+     "id": "1996808783176323072",
+     "display": "pic.x.com/dumW6H2jKY",
+     "original": "https://t.co/dumW6H2jKY",
+     "replacement": "https://x.com/ririru_123/status/1996921747715858753/video/1"
+    },
+    {
+     "type": "url",
+     "indices": [
+      229,
+      252
+     ],
+     "original": "https://t.co/EXIegeVYhi",
+     "replacement": "https://draft.co.jp/",
+     "display": "draft.co.jp"
+    },
+    {
+     "type": "url",
+     "indices": [
+      272,
+      295
+     ],
+     "original": "https://t.co/M4UDdOPC6k",
+     "replacement": "https://sunnny.jp/works/draft/",
+     "display": "sunnny.jp/works/draft/"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "ririru_123",
+   "url": "https://x.com/ririru_123",
+   "id": "1047397450179178496",
+   "followers": 5509,
+   "following": 1310,
+   "likes": 13737,
+   "media_count": 481,
+   "name": "いがらし｜Studio×構造設計",
+   "description": "フリーランスWebデザイナー7年目｜ただただ私が思うことを発信するから誰かの参考になったらとても嬉しい｜私の頑張りと試行錯誤の記録｜デイトラデザインコースメンター｜ボタンデザイン研究→http://x.gd/TtefU",
+   "raw_description": {
+    "text": "フリーランスWebデザイナー7年目｜ただただ私が思うことを発信するから誰かの参考になったらとても嬉しい｜私の頑張りと試行錯誤の記録｜デイトラデザインコースメンター｜ボタンデザイン研究→https://t.co/0A4tcbo5ln",
+    "facets": [
+     {
+      "type": "url",
+      "indices": [
+       92,
+       115
+      ],
+      "original": "https://t.co/0A4tcbo5ln",
+      "replacement": "http://x.gd/TtefU",
+      "display": "x.gd/TtefU"
+     }
+    ]
+   },
+   "location": "日本 埼玉",
+   "banner_url": "https://pbs.twimg.com/profile_banners/1047397450179178496/1795534092",
+   "avatar_url": "https://pbs.twimg.com/profile_images/1234078936595722241/pcpI0ZTS_200x200.jpg",
+   "joined": "Wed Oct 03 08:06:26 +0000 2018",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "avatar_color": null
+  },
+  "replies": 0,
+  "retweets": 19,
+  "likes": 441,
+  "bookmarks": 368,
+  "quotes": 3,
+  "created_at": "Fri Dec 05 12:37:00 +0000 2025",
+  "created_timestamp": 1764938220,
+  "possibly_sensitive": false,
+  "views": 34056,
+  "is_note_tweet": true,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "replying_to_status": null,
+  "media": {
+   "all": [
+    {
+     "id": "1996808783176323072",
+     "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/2880x1334/0MDvqtsZljAjihq4.mp4?tag=21",
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/1996808783176323072/img/PEDMiUIFhHx-lNtG.jpg",
+     "duration": 32.682,
+     "width": 2880,
+     "height": 1334,
+     "format": "video/mp4",
+     "type": "video",
+     "formats": [
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/pl/Q1egrwTg5DUX6I3E.m3u8?tag=21&v=cfc",
+       "container": "m3u8"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/582x270/FbN_mbSCe0XioPEo.mp4?tag=21",
+       "bitrate": 256000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/776x360/ymY95I6q8nBSglz1.mp4?tag=21",
+       "bitrate": 832000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/1554x720/ewwYnTMsEqmNbdci.mp4?tag=21",
+       "bitrate": 2176000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/2880x1334/0MDvqtsZljAjihq4.mp4?tag=21",
+       "bitrate": 10368000,
+       "container": "mp4",
+       "codec": "h264"
+      }
+     ],
+     "publisher": null,
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/pl/Q1egrwTg5DUX6I3E.m3u8?tag=21&v=cfc",
+       "bitrate": 0,
+       "content_type": "application/x-mpegURL"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/582x270/FbN_mbSCe0XioPEo.mp4?tag=21",
+       "bitrate": 256000,
+       "content_type": "video/mp4"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/776x360/ymY95I6q8nBSglz1.mp4?tag=21",
+       "bitrate": 832000,
+       "content_type": "video/mp4"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/1554x720/ewwYnTMsEqmNbdci.mp4?tag=21",
+       "bitrate": 2176000,
+       "content_type": "video/mp4"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/2880x1334/0MDvqtsZljAjihq4.mp4?tag=21",
+       "bitrate": 10368000,
+       "content_type": "video/mp4"
+      }
+     ]
+    }
+   ],
+   "videos": [
+    {
+     "id": "1996808783176323072",
+     "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/2880x1334/0MDvqtsZljAjihq4.mp4?tag=21",
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/1996808783176323072/img/PEDMiUIFhHx-lNtG.jpg",
+     "duration": 32.682,
+     "width": 2880,
+     "height": 1334,
+     "format": "video/mp4",
+     "type": "video",
+     "formats": [
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/pl/Q1egrwTg5DUX6I3E.m3u8?tag=21&v=cfc",
+       "container": "m3u8"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/582x270/FbN_mbSCe0XioPEo.mp4?tag=21",
+       "bitrate": 256000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/776x360/ymY95I6q8nBSglz1.mp4?tag=21",
+       "bitrate": 832000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/1554x720/ewwYnTMsEqmNbdci.mp4?tag=21",
+       "bitrate": 2176000,
+       "container": "mp4",
+       "codec": "h264"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/2880x1334/0MDvqtsZljAjihq4.mp4?tag=21",
+       "bitrate": 10368000,
+       "container": "mp4",
+       "codec": "h264"
+      }
+     ],
+     "publisher": null,
+     "variants": [
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/pl/Q1egrwTg5DUX6I3E.m3u8?tag=21&v=cfc",
+       "bitrate": 0,
+       "content_type": "application/x-mpegURL"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/582x270/FbN_mbSCe0XioPEo.mp4?tag=21",
+       "bitrate": 256000,
+       "content_type": "video/mp4"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/776x360/ymY95I6q8nBSglz1.mp4?tag=21",
+       "bitrate": 832000,
+       "content_type": "video/mp4"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/1554x720/ewwYnTMsEqmNbdci.mp4?tag=21",
+       "bitrate": 2176000,
+       "content_type": "video/mp4"
+      },
+      {
+       "url": "https://video.twimg.com/amplify_video/1996808783176323072/vid/avc1/2880x1334/0MDvqtsZljAjihq4.mp4?tag=21",
+       "bitrate": 10368000,
+       "content_type": "video/mp4"
+      }
+     ]
+    }
+   ]
+  },
+  "twitter_card": "player",
+  "color": null,
+  "provider": "twitter",
+  "reposted_by": null
+ }
+}

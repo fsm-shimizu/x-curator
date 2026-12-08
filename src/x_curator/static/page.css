@@ -1,0 +1,313 @@
+/* 画面の骨組みと見た目。値は fsm-client の写し（fc-tokens.css・fc-theme.css）を --ds-* と --cmt-* の名前で読む。
+   骨組みは X と同じく、一覧と詳細の 2 列を中央に寄せ、余った幅は外側の余白にする。一覧と詳細はそれぞれ縦に送れる。 */
+html,body{margin:0;height:100%}
+body{font-family:var(--ds-font-sans);font-size:var(--ds-fs-body);line-height:var(--ds-lh-body);color:var(--ds-text);background:var(--ds-surface);-webkit-font-smoothing:antialiased}
+.split{display:grid;grid-template-columns:360px minmax(0,640px);justify-content:center;height:100dvh}
+.side{background:var(--ds-surface);border-left:1px solid var(--ds-border);border-right:1px solid var(--ds-border);display:flex;flex-direction:column;gap:var(--ds-sp-3);min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 var(--ds-sp-3) var(--ds-sp-5)}
+.side > *{flex:none} /* 候補が多いと縦に押されて切り替えが潰れるため、左の列の子を縮めない */
+.side-top{position:sticky;top:0;z-index:1;display:flex;flex-direction:column;gap:var(--ds-sp-3);background:var(--ds-surface);margin:0 calc(-1 * var(--ds-sp-3));padding:0 var(--ds-sp-3) var(--ds-sp-3);border-bottom:1px solid var(--ds-border-subtle)}
+.side-top .tl-head{height:56px;align-items:center}
+.side-top .tl-head h1{margin:0;font-size:var(--ds-fs-title);font-weight:700;line-height:var(--ds-lh-tight);letter-spacing:var(--cmt-tracking-head)}
+.side-list{display:flex;flex-direction:column}
+/* 行の区切りは角の丸みの内側に引く（丸い行に下線を引くと両端が曲がって見える。2026-12-01 清水さん） */
+.li-row{position:relative}
+.li-row::after{content:"";position:absolute;left:var(--ds-sp-3);right:var(--ds-sp-3);bottom:0;height:1px;background:var(--ds-border-subtle);pointer-events:none}
+.li-row:has(.li[aria-current="true"])::after,.li-row:has(+ .li-row .li[aria-current="true"])::after,.li-row:last-child::after{display:none}
+.li-row{display:flex;align-items:stretch;border-radius:var(--ds-r-md);transition:background-color var(--cmt-dur-fast) var(--cmt-ease-out)}
+.li{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:var(--ds-sp-1);padding:var(--ds-sp-2h) var(--ds-sp-3);border-radius:var(--ds-r-md);cursor:pointer;min-height:48px;flex:1;min-width:0}
+.li-row .li{border-bottom:0}
+@media (hover:hover){.li-row:hover{background:var(--ds-fill)}}
+.li-row:has(.li[aria-current="true"]){background:var(--ds-accent-subtle)}
+.li:focus-visible{outline:var(--ds-focus-outline);outline-offset:-2px}
+.li-top{display:flex;align-items:center;justify-content:space-between;gap:var(--ds-sp-2)}
+.li-ctx{color:var(--ds-text-muted);font-size:var(--ds-fs-meta);font-variant-numeric:tabular-nums}
+.li-head{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:var(--ds-lh-tight);overflow-wrap:anywhere;color:var(--ds-text)}
+.pane{min-width:0;min-height:0;overflow-y:auto;overscroll-behavior:contain;border-right:1px solid var(--ds-border);padding:var(--ds-sp-4) var(--ds-sp-5) var(--ds-sp-12)}
+.pane .post{border-top:0;border-bottom:0} /* 右の面の投稿は 1 つなので区切り線は要らない */
+@media (max-width:760px){
+  .split{display:block;height:auto}
+  .side{overflow:visible;border-left:0;border-right:0;border-bottom:1px solid var(--ds-border);padding-bottom:var(--ds-sp-3)}
+  .side-top{position:static}
+  .pane{overflow:visible;border-right:0;padding:var(--ds-sp-4)}
+}
+.tl-head{display:flex;align-items:baseline;justify-content:space-between;gap:var(--ds-sp-3)}
+.tl-meta{color:var(--ds-text-secondary);font-size:var(--ds-fs-meta)}
+.post{padding:var(--ds-sp-4) 0;border-bottom:var(--ds-line-w) solid var(--ds-border);display:flex;flex-direction:column;gap:var(--ds-sp-2)}
+.ctx{display:flex;align-items:center;flex-wrap:wrap;gap:var(--ds-sp-1h);color:var(--ds-text-secondary);font-size:var(--ds-fs-meta);padding-left:var(--xc-indent)}
+.ctx-day{font-variant-numeric:tabular-nums}
+.src-tag{background:transparent;border:1px solid var(--ds-border);font-weight:var(--ds-fw-regular)}
+.row{display:grid;grid-template-columns:var(--xc-avatar) 1fr;column-gap:var(--ds-sp-3)}
+.av{width:var(--xc-avatar);height:var(--xc-avatar);border-radius:var(--ds-r-full);background:var(--ds-fill-strong);object-fit:cover;display:block}
+.rail{display:flex;flex-direction:column;align-items:center}
+.rail::after{content:"";flex:1;width:var(--ds-sp-0h);background:var(--ds-border);margin-top:var(--ds-sp-1)} /* X のスレッドの縦の線 */
+.row.last .rail::after{display:none}
+.who{display:flex;align-items:baseline;gap:var(--ds-sp-1);min-width:0;white-space:nowrap}
+.name{font-weight:700;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.handle{color:var(--ds-text-muted);flex:none}
+.text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:var(--ds-lh-body);margin-top:var(--ds-sp-0h)}
+.text .sep{display:block;color:var(--ds-text-secondary);margin:var(--ds-sp-2) 0}
+.text mark{background:none;color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.text mark.red{text-decoration-color:var(--ds-danger)}
+.text mark.der{text-decoration-color:var(--ds-warning);text-decoration-style:dotted} /* 色だけで分けない */
+.reply-url{color:var(--ds-accent-text);overflow-wrap:anywhere}
+.card-link{margin-top:var(--ds-sp-2);border:var(--ds-line-w) solid var(--ds-border);border-radius:var(--ds-r-card);padding:var(--ds-sp-2) var(--ds-sp-3);display:flex;flex-direction:column;gap:var(--ds-sp-0h)}
+.card-host{color:var(--ds-text-secondary);font-size:var(--ds-fs-meta)}
+.card-title{overflow-wrap:anywhere}
+.bar-meta{display:flex;align-items:center;justify-content:space-between;gap:var(--ds-sp-3);padding-left:var(--xc-indent);margin-bottom:var(--ds-sp-2)}
+.bar-meta > .count{margin-left:auto;flex:none} /* 文字数は右寄せ、左に札（2026-12-03 清水さん） */
+.bar{display:flex;align-items:center;justify-content:space-between;gap:var(--ds-sp-3);padding-left:var(--xc-indent);flex-wrap:wrap}
+.bar .ds-row{flex-wrap:wrap;margin-left:auto} /* 折り返しても操作は右に寄せる */
+.count{color:var(--ds-text-secondary);font-size:var(--ds-fs-meta)}
+.count.over{color:var(--ds-danger)}
+.editor{display:flex;flex-direction:column;gap:var(--ds-sp-2);padding-left:var(--xc-indent)}
+.check{--ds-row-gap:var(--ds-sp-1);font-size:var(--ds-fs-meta)}
+.tl-none summary{color:var(--ds-text-secondary);font-size:var(--ds-fs-meta);cursor:pointer}
+.tl-none ul{margin:var(--ds-sp-2) 0 0;padding-left:1.2em;color:var(--ds-text-secondary);font-size:var(--ds-fs-meta)}
+@media (max-width:760px){.ctx,.bar,.bar-meta,.editor{padding-left:0}}
+.row-main{min-width:0}
+.c-wrap{display:flex;flex-direction:column;gap:var(--ds-sp-1);margin-top:var(--ds-sp-1)}
+.c-text{min-height:22em}
+.c-reply{min-height:3.5em}
+.c-wrap .count{align-self:flex-end}
+
+.banners{display:flex;flex-direction:column;gap:var(--ds-sp-2)}
+.banners:empty{display:none}
+.bar-left{display:flex;align-items:center;gap:var(--ds-sp-2);flex-wrap:wrap}
+.editor .check{margin-top:var(--ds-sp-1)}
+/* 押せる範囲（web-ui-baseline：24px 以上、760px 以下は 44px 以上） */
+.tl-none summary{min-height:24px;display:flex;align-items:center}
+/* 返信の URL は折り返した最後の語の後ろに印を続ける（inline-flex だと印が右端へ離れた。2026-12-01 清水さん） */
+.reply-url{display:block;min-height:24px}
+@media (max-width:760px){
+  .tl-none summary,.reply-url,.ds-icon-btn,.ds-tabs > button,.li{min-height:var(--ds-touch-min)} /* ボタンの見た目は 36px のまま、押せる範囲は DS の ::before が 44px にする（2026-11-26） */
+  .ds-icon-btn{min-width:var(--ds-touch-min)}
+}
+.check{min-height:24px;align-items:center;cursor:pointer}
+@media (max-width:760px){.check{min-height:var(--ds-touch-min)}}
+.tl-none summary:focus-visible,.reply-url:focus-visible{outline:var(--ds-focus-outline);outline-offset:2px}
+.li-pick{margin:0;align-self:center;width:var(--ds-check-box);height:var(--ds-check-box);flex:none;accent-color:var(--ds-accent)}
+.bulk{display:flex;align-items:center;justify-content:space-between;gap:var(--ds-sp-2)}
+.bulk[hidden]{display:none}
+.slots-open{align-self:flex-start;font-size:var(--ds-fs-meta)}
+.bulk-row{display:flex;align-items:center;gap:var(--ds-sp-3);padding:var(--ds-sp-2) 0;border-bottom:var(--ds-line-w) solid var(--ds-border);flex-wrap:wrap}
+.bulk-hit{flex:none}
+.bulk-slot{width:auto}
+.bulk-head{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bulk-err{flex-basis:100%}
+.slot-row{display:flex;gap:var(--ds-sp-3);flex-wrap:wrap}
+.slot-field{display:flex;flex-direction:column;gap:var(--ds-sp-1)}
+.slot-chips{margin-top:var(--ds-sp-3)}
+.modal-foot{display:flex;justify-content:flex-end;gap:var(--ds-sp-2);margin:0;padding:var(--ds-sp-3) var(--ds-sp-6) var(--ds-sp-5)}
+@media (max-width:760px){.bulk-row{flex-direction:column;align-items:stretch}.bulk-head{white-space:normal}}
+.li-pick-hit{display:flex;align-items:center;justify-content:center;flex:none;min-width:var(--ds-touch-min);min-height:var(--ds-touch-min);cursor:pointer}
+.li-pick-hit .li-pick{margin:0}
+.bulk .check{min-height:var(--ds-touch-min);padding-right:var(--ds-sp-2);cursor:pointer}
+.slots-open{min-height:24px}
+@media (max-width:760px){.slots-open{min-height:var(--ds-touch-min)}}
+.li-rejected .li{opacity:.4} /* 却下した候補はグレーアウト（取り消し線は付けない）。使えない状態の表示なので文字の対比の基準の対象外として、清水さんの指定どおり薄くする */
+.post-rejected .row{opacity:.4}
+@media (min-width:761px) and (max-width:1024px){.split{grid-template-columns:340px minmax(0,1fr)}}
+.side-top .ds-tabs{align-self:stretch;overflow:visible}
+.side-top .ds-tabs > button{flex:1 1 auto;min-width:0;justify-content:center;padding-inline:var(--ds-sp-1h);white-space:nowrap} /* 4 つのタブを左の列の幅に収める（横に送らせない） */
+/* スマートフォンの幅: 上の段 → 今の候補 → 一覧 の順に並べ、候補をスワイプで判断する */
+@media (max-width:760px){
+  /* 上から積む。PC の 2 列を中央に寄せる justify-content:center が縦並びでは上下の中央揃えになり、
+     中身が短いとヘッダーが下にずれ、長いと上がはみ出していた（2026-12-04 清水さん「ヘッダー位置は常に上部固定で、上揃えで」） */
+  .split{display:flex;flex-direction:column;justify-content:flex-start}
+  .side{display:contents}
+  .side-top{order:0;padding:0 var(--ds-sp-4) var(--ds-sp-3);margin:0}
+  .pane{order:1;padding:var(--ds-sp-3) var(--ds-sp-4) var(--ds-sp-4);border-bottom:1px solid var(--ds-border);overflow:visible;overflow-x:clip}
+  .side-list{order:2;padding:var(--ds-sp-2) var(--ds-sp-2) 0} /* 上の線と選んだ行の色の間を空ける（2026-12-01 清水さん） */
+  .tl-none{order:3;margin:0 var(--ds-sp-4)}
+  .pane .post{padding-bottom:0} /* 下の帯と一覧の間を空けすぎない */
+  .post.swipe{position:relative;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;background:var(--ds-surface)}
+}
+.post.swipe.dragging{box-shadow:var(--ds-shadow-float);border-radius:var(--ds-r-md)}
+.swipe-tint{position:absolute;inset:0;z-index:1;opacity:0;pointer-events:none;border-radius:inherit}
+.swipe-tint[data-dir="adopt"]{background:var(--ds-success)}
+.swipe-tint[data-dir="reject"]{background:var(--ds-danger)}
+.swipe-stamp{position:absolute;top:var(--ds-sp-6);z-index:2;padding:var(--ds-sp-1) var(--ds-sp-3);border:4px solid currentColor;border-radius:var(--ds-r-md);font-size:2rem;font-weight:800;letter-spacing:.12em;line-height:1.2;opacity:0;pointer-events:none;background:color-mix(in srgb,var(--ds-surface) 70%,transparent)}
+.swipe-adopt{left:var(--ds-sp-4);color:var(--ds-success);transform:rotate(-14deg) scale(.8)}
+.swipe-reject{right:var(--ds-sp-4);color:var(--ds-danger);transform:rotate(14deg) scale(.8)}
+@media (prefers-reduced-motion:reduce){.post.swipe,.swipe-stamp,.swipe-tint{transition:none !important}}
+/* スマートフォンの登録（SPEC 3.6.1） */
+.pair{min-height:100dvh;box-sizing:border-box;max-width:28em;margin:0 auto;display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:var(--ds-sp-4);padding:var(--ds-sp-6) var(--ds-sp-4)}
+.pair-title{margin:0;font-size:var(--ds-fs-head);font-weight:700}
+.pair-code{text-align:center;font-size:40px;font-weight:700;letter-spacing:.2em;font-variant-numeric:tabular-nums;min-height:1.2em}
+.pair-msg{margin:0;color:var(--ds-text-secondary);max-width:22em}
+.pair-ask{display:flex;align-items:center;justify-content:space-between;gap:var(--ds-sp-2)}
+
+/* 知らせは既定（24px）より少し下に出す（2026-12-01 清水さん） */
+:root{--ds-toast-bottom:var(--ds-sp-3)}
+/* 指で触る端末の入力欄は 16px。fc-theme.css が --ds-touch-input-size を 14px にしており、iOS の Safari が欄を押すたびに画面を拡大していた（2026-12-01 清水さん） */
+@media (max-width:760px),(pointer:coarse){:root{--ds-touch-input-size:16px}}
+
+/* ── 2026-12-01 UI/UX の決まりを当てた分（WORKS/ux-audit/LEDGER.md） ── */
+:root{--xc-avatar:40px;--xc-indent:calc(var(--xc-avatar) + var(--ds-sp-3))}
+/* 読ませる文は左寄せ（G33）。DS の .ds-empty は中央なのでここで上書きする */
+.ds-empty{align-items:flex-start;text-align:left}
+.load-fail p{margin:0}
+.pane > .ds-spinner{margin:var(--ds-sp-6) 0}
+/* 確認の面のボタンは右寄せ（U53） */
+.dialog-acts{justify-content:flex-end}
+/* 閉じた知らせは押せない（DS の約束。操作のボタンも閉じるときに外す） */
+.ds-toast:not([data-open="true"]),.ds-toast:not([data-open="true"]) *{pointer-events:none}
+/* 別のタブで開く印（G15） */
+.ext-icon{display:inline-block;vertical-align:-1px;width:12px;height:12px;margin-left:var(--ds-sp-1);fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.bar-left .when{color:var(--ds-text-secondary)}
+/* 編集の「キャンセル｜保存」は面の下端に留める。iPhone ではキーボードの高さ（--xc-kb）だけ持ち上げる（ちびサポ T387・G38） */
+.edit-bar{position:sticky;bottom:var(--xc-kb,0px);z-index:3;background:var(--ds-surface);border-top:var(--ds-line-w) solid var(--ds-border-subtle);padding-top:var(--ds-sp-3);padding-bottom:var(--ds-sp-3)}
+@media (max-width:760px){.edit-bar{padding-bottom:calc(var(--ds-sp-3) + env(safe-area-inset-bottom,0px))}}
+.kb-open .edit-bar{padding-bottom:var(--ds-sp-3)} /* キーボードが開いている間は帯の下にホームのバーの分を空けない */
+.slot-field .ds-select{width:auto;min-width:7em}
+/* 読み込み中は回る印だけを出す（枠線だけが見えないように。2026-12-01 清水さん） */
+.split.loading{display:flex;align-items:center;justify-content:center;height:100dvh}
+.split.loading .side{display:none}
+.split.loading .pane{border:0;overflow:visible;padding:0}
+.split.loading .pane > .ds-spinner{margin:0}
+/* 左上の日付はカレンダーを開くボタン（2026-12-02 清水さん） */
+.day-wrap{display:flex;align-items:center;gap:var(--ds-sp-1)}
+.day-btn{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;gap:var(--ds-sp-1);cursor:pointer;border-radius:var(--ds-r-md);padding:var(--ds-sp-0h) var(--ds-sp-1);margin-left:calc(-1 * var(--ds-sp-1));min-height:36px}
+@media (hover:hover){.day-btn:hover{background:var(--ds-fill)}}
+.day-btn:focus-visible{outline:var(--ds-focus-outline);outline-offset:2px}
+.day-chev{width:16px;height:16px;fill:none;stroke:var(--ds-text-secondary);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cal-dlg{--ds-modal-w:420px}
+.ds-modal-head .cal-nav{display:flex;align-items:center;gap:var(--ds-sp-1);margin-left:auto}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:var(--ds-sp-1)}
+.cal-wd{text-align:center;font-size:var(--ds-fs-meta);color:var(--ds-text-secondary);padding:var(--ds-sp-1) 0}
+.cal-day{all:unset;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:var(--ds-sp-0h);min-height:52px;padding:var(--ds-sp-1) 0;border-radius:var(--ds-r-md);cursor:pointer;font-variant-numeric:tabular-nums}
+.cal-day:disabled{cursor:default;color:var(--ds-text-muted)}
+@media (hover:hover){.cal-day:not(:disabled):hover{background:var(--ds-fill)}}
+.cal-day:focus-visible{outline:var(--ds-focus-outline);outline-offset:-2px}
+.cal-day[data-today="true"] .cal-num{font-weight:700;color:var(--ds-accent-text)}
+.cal-day[aria-current="date"]{background:var(--ds-accent-subtle)}
+.cal-pill{min-width:22px;padding:0 var(--ds-sp-1h);border-radius:var(--ds-r-full);background:var(--ds-accent);color:var(--ds-on-accent);font-size:var(--ds-fs-meta);font-weight:700;line-height:20px;text-align:center}
+/* カレンダーは中身が小さいので、スマートフォンでも画面いっぱいに広げず中央の札にする */
+@media (max-width:760px){.ds-modal.cal-dlg{width:calc(100vw - 2 * var(--ds-sp-4));height:fit-content;margin:auto;border:var(--ds-line-w) solid var(--ds-card-border);border-radius:var(--ds-r-card)}}
+
+/* ── 段階 3（SPEC_stage3 3.7）：札・止める・照合の面 ── */
+.li-tags{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;flex:none}
+.send-row{display:flex;justify-content:flex-end}
+.ds-dialog-note{margin:0;color:var(--ds-text-secondary);font-size:var(--ds-fs-meta)}
+.x-link{font-size:var(--ds-fs-meta)}
+.resolve{display:flex;flex-direction:column;gap:var(--ds-sp-3);margin-top:var(--ds-sp-6)}
+.resolve-h{margin:0;font-size:var(--ds-fs-meta);color:var(--ds-text-secondary);font-weight:var(--ds-fw-bold)}
+.resolve .ds-table-wrap{overflow-x:auto}
+.resolve .ds-table td,.resolve .ds-table th{white-space:nowrap}
+.resolve .ds-table td.td-head{white-space:normal;min-width:12em;overflow-wrap:anywhere}
+@media (max-width:760px){.resolve .ds-table td.td-head{min-width:0}} /* スマートフォンの幅では本文の先頭を折り返し、表を横に送らせない（2026-12-05 照合をスマートフォンにも開いた） */
+.resolve-bar{flex-wrap:wrap;gap:var(--ds-sp-2);border-top:var(--ds-line-w) solid var(--ds-border);padding-top:var(--ds-sp-3)}
+.resolve .ds-table a,.x-link{display:inline-flex;align-items:center;min-height:44px} /* 文字のリンクも押せる高さを取る */
+.resolve .ds-table a.ds-link{color:var(--ds-accent-text);text-decoration:underline} /* .ds-table a の継ぎ（墨・下線なし）より文中のリンクの見た目を優先する */
+
+/* スマートフォンの幅ではまとめて予約を出さない（採用済みはスワイプで 1 本ずつ予約する。2026-12-02 清水さん） */
+@media (max-width:760px){#bulk,.li-pick-hit{display:none !important}}
+
+/* 記事の URL を渡して候補に足す（2026-12-03 清水さん） */
+.add-row{display:flex;gap:var(--ds-sp-2);align-items:flex-end}
+.add-row[hidden]{display:none}
+.add-row .ds-field{flex:1 1 auto;min-width:0}
+
+/* スマートフォンの実機の上下（2026-12-03 清水さん：上部がぼやけ、下部に余白がない）。viewport-fit=cover で画面の端まで描き、
+   上は状態の帯（時刻・電波）の下を白で埋めて本文が透けないようにし、下はホームのバーの分と 1 行分の余白を空ける */
+@media (max-width:760px){
+  /* ページ全体をスクロールさせると、iOS が状態の帯の下を通る本文をぼかして上がにじむ（2026-12-03 16:28 清水さん「pwaだとまだ上がぼけてる」）。
+     アナリティクスの全画面（固定の箱の中でスクロール）ではぼけないので、ふだんの画面も同じ形にする。
+     iOS 26 は上端に付いた固定の箱の地の色で状態の帯の下を塗り、地が透明だと上をぼかす。.dash は地が白でぼけず、
+     .split は地が透明でぼけ続けた（2026-12-03 17:12 清水さん「まだぼけてるね」）ので、地の色を付ける */
+  html,body{height:100%;overflow:hidden}
+  .split{position:fixed;inset:0;overflow-y:auto;background:var(--ds-surface);-webkit-overflow-scrolling:touch;overscroll-behavior:contain;
+    padding-top:env(safe-area-inset-top,0px);padding-bottom:calc(var(--ds-sp-8) + env(safe-area-inset-bottom,0px))}
+  #tabs{scroll-margin-top:env(safe-area-inset-top,0px)} /* タブの行へ送るときは状態の帯の下に止める */
+  .split > *,.side > *{flex-shrink:0} /* 高さを画面に固定した箱の中で、右の面や一覧を縮めない（縮むと本文が下の一覧に重なる） */
+}
+
+/* 投稿済みは一覧だけ（2026-12-03 清水さん）。右の面を隠し、PC では一覧の列を広げる */
+.split.list-only{grid-template-columns:minmax(0,720px)}
+.split.list-only .pane{display:none}
+.li-static{cursor:default}
+.li-x{align-self:flex-start;font-size:var(--ds-fs-meta)}
+@media (hover:hover){.li-row:has(.li-static):hover{background:transparent}} /* 押せない行は指やマウスを重ねても色を変えない */
+
+/* 右上のメニュー（2026-12-03 清水さん：投稿を止める・URL を追加をここへ） */
+.side-top .tl-head{justify-content:flex-start}
+.tl-head .tl-meta{margin-left:auto}
+.menu-wrap{position:relative;flex:none;align-self:center}
+.menu-pop{right:0;left:auto;min-width:200px;width:max-content}
+.add-dlg .add-row{margin-bottom:var(--ds-sp-3)}
+.add-dlg{width:min(480px,calc(100vw - 2 * var(--ds-sp-4)))}
+
+/* カレンダーの札：投稿済みは青、候補（未確認）は緑。凡例を下に置く（2026-12-03 13:33 清水さん） */
+.cal-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:2px}
+.cal-pill.cal-posted{background:var(--ds-info);color:var(--ds-on-accent)}
+.cal-pill.cal-open{background:var(--ds-success);color:var(--ds-on-accent)}
+.cal-legend{display:flex;gap:var(--ds-sp-4);justify-content:flex-end;margin-top:var(--ds-sp-3);font-size:var(--ds-fs-meta);color:var(--ds-text-secondary)}
+.cal-key{display:inline-flex;align-items:center;gap:var(--ds-sp-1)}
+.cal-dot{width:10px;height:10px;border-radius:var(--ds-r-full)}
+.cal-dot.cal-posted{background:var(--ds-info)}
+.cal-dot.cal-open{background:var(--ds-success)}
+
+/* 投稿済みの行の数字（X の投稿の下と同じく、アイコンと数字だけ。2026-12-03 清水さん） */
+.li-nums{display:flex;flex-wrap:wrap;gap:var(--ds-sp-1) var(--ds-sp-4);font-size:var(--ds-fs-meta);color:var(--ds-text-secondary);font-variant-numeric:tabular-nums}
+.li-num{display:inline-flex;align-items:center;gap:4px}
+.num-icon{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+/* アナリティクス（全画面） */
+.dash{position:fixed;inset:0;z-index:20;overflow-y:auto;background:var(--ds-surface);padding:env(safe-area-inset-top,0px) var(--ds-sp-4) calc(var(--ds-sp-8) + env(safe-area-inset-bottom,0px))}
+.dash[hidden]{display:none}
+body.dash-open{overflow:hidden}
+.dash > *{max-width:960px;margin-left:auto;margin-right:auto}
+.dash-head{display:flex;align-items:center;gap:var(--ds-sp-2);height:56px;border-bottom:var(--ds-line-w) solid var(--ds-border)}
+.dash-head h1{margin:0;font-size:var(--ds-fs-title);font-weight:700}
+.dash-meta{margin-left:auto;color:var(--ds-text-secondary);font-size:var(--ds-fs-meta)}
+.dash-bar{display:flex;justify-content:space-between;align-items:center;gap:var(--ds-sp-3);margin:var(--ds-sp-3) 0;flex-wrap:wrap}
+.dash-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--ds-sp-3);margin:var(--ds-sp-3) 0}
+.dash-stats .ds-card{padding:var(--ds-sp-3)}
+.dash-chart-h{display:flex;align-items:center;gap:var(--ds-sp-1);margin:var(--ds-sp-5) 0 var(--ds-sp-6);font-size:var(--ds-fs-sm);font-weight:700}
+.dash-tip{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;border:1px solid var(--ds-border);font-size:11px;font-weight:400;color:var(--ds-text-secondary);cursor:help}
+.dash-bars{display:flex;align-items:flex-end;gap:4px;height:160px;border-bottom:1px solid var(--ds-border)}
+.dash-b{flex:1;min-width:0;background:var(--ds-info);border-radius:3px 3px 0 0;position:relative}
+.dash-b span{position:absolute;top:-18px;left:50%;transform:translateX(-50%);font-size:11px;color:var(--ds-text-secondary);white-space:nowrap}
+.dash-xlab{display:flex;gap:4px;padding-top:4px;font-size:11px;color:var(--ds-text-muted)}
+.dash-xlab span{flex:1;min-width:0;text-align:center;white-space:nowrap;overflow:visible}
+.dash-table-wrap{overflow-x:auto}
+.dash-table{width:100%;border-collapse:collapse;font-size:var(--ds-fs-sm);font-variant-numeric:tabular-nums}
+.dash-table th,.dash-table td{padding:var(--ds-sp-2);border-bottom:1px solid var(--ds-border-subtle);text-align:right;white-space:nowrap}
+.dash-table th:first-child,.dash-table td:first-child{text-align:left;white-space:normal;min-width:220px}
+.dash-sort{all:unset;cursor:pointer;color:var(--ds-text-secondary);font-weight:500}
+.dash-table th[aria-sort] .dash-sort{color:var(--ds-text)}
+.dash-sort:focus-visible{outline:var(--ds-focus-outline)}
+.dash-when{display:block;color:var(--ds-text-muted);font-size:var(--ds-fs-meta)}
+.dash-off{padding:var(--ds-sp-10) 0;text-align:center}
+.dash-off code{display:inline-block;margin:var(--ds-sp-2) 0 0;padding:2px 6px;background:var(--ds-fill);border-radius:4px}
+.dash-off-note{margin-top:var(--ds-sp-1);color:var(--ds-text-secondary)}
+.dash-xlab span{display:flex;justify-content:center;position:relative}
+.dash-xlab .x-first{justify-content:flex-start}
+.dash-xlab b{font-weight:400}
+.dash-xlab .x-last b{position:absolute;right:0} /* 最後の目盛りは右端にそろえる（外へはみ出させない） */
+
+/* アナリティクスの投稿の表：本文の頭は本文の色で下線を付けず、外へのアイコンで X の投稿が開くことを示す（2026-12-03 清水さん） */
+.dash-head-link{color:var(--ds-text);text-decoration:none}
+.dash-head-link .ext-icon{color:var(--ds-text-muted)}
+@media (hover:hover){.dash-head-link:hover{color:var(--ds-accent-text)}}
+.dash-head-link:focus-visible{outline:var(--ds-focus-outline);outline-offset:2px;border-radius:2px}
+.dash-sortsel{display:flex;justify-content:flex-end;margin:0 0 var(--ds-sp-2)}
+.dash-sortsel .ds-select{width:auto}
+
+/* アナリティクスの棒の単位（日・週・月）とフォロワー（2026-12-04 清水さん） */
+.dash-bar2{display:flex;justify-content:flex-end;margin:calc(-1 * var(--ds-sp-1)) 0 var(--ds-sp-3)}
+.ds-stat-delta{font-size:var(--ds-fs-meta);color:var(--ds-success);font-variant-numeric:tabular-nums}
+.ds-stat-delta.neg{color:var(--ds-danger)}
+.dash-b.f{background:var(--ds-success)}
+.dash-b.f.neg{background:var(--ds-danger)}
+
+/* 引いて更新の印（2026-12-04 17:21 清水さん）。文字は置かず回る印だけ。状態の帯の下から、指に合わせて下りてくる。
+   .split の外に重ね、.split には何も足さない。しきい値に届くと色が濃くなり、読み直している間は回り続ける */
+.pull-mark{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) - 28px);z-index:15;display:flex;align-items:center;justify-content:center;
+  width:36px;height:36px;border-radius:50%;background:var(--ds-surface);box-shadow:var(--ds-shadow-float);
+  opacity:0;transform:translate(-50%,0);pointer-events:none}
+.pull-mark .ds-spinner{width:18px;height:18px;animation:none}
+.pull-mark.ready .ds-spinner{border-color:var(--ds-text);border-right-color:transparent}
+.pull-mark.spin{transition:transform .2s ease-out}
+.pull-mark.spin .ds-spinner{animation:ds-spin .8s linear infinite}
+@media (min-width:761px){.pull-mark{display:none}}
+@media (prefers-reduced-motion: reduce){.pull-mark.spin{transition:none}}

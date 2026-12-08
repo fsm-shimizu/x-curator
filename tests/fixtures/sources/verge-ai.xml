@@ -1,0 +1,782 @@
+<?xml version="1.0" encoding="UTF-8"?><feed
+	xmlns="http://www.w3.org/2005/Atom"
+	xmlns:thr="http://purl.org/syndication/thread/1.0"
+	xml:lang="en-US"
+	>
+	<title type="text">AI | The Verge</title>
+	<subtitle type="text">The Verge is about technology and how it makes us feel. Founded in 2011, we offer our audience everything from breaking news to reviews to award-winning features and investigations, on our site, in video, and in podcasts.</subtitle>
+
+	<updated>2026-12-03T23:34:16+00:00</updated>
+
+	<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence" />
+	<id>https://www.theverge.com/rss/ai-artificial-intelligence/index.xml</id>
+	<link rel="self" type="application/atom+xml" href="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" />
+
+	<icon>https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&amp;h=150&amp;crop=1</icon>
+		<entry>
+			
+			<author>
+				<name>Elizabeth Lopatto</name>
+			</author>
+			
+			<title type="html"><![CDATA[Silicon Valley, is this your king?]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress" />
+			<id>https://www.theverge.com/?p=1050049</id>
+			<updated>2026-12-03T18:34:16-05:00</updated>
+			<published>2026-12-03T18:15:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Analysis" /><category scheme="https://www.theverge.com" term="Nvidia" /><category scheme="https://www.theverge.com" term="Policy" /><category scheme="https://www.theverge.com" term="Politics" /><category scheme="https://www.theverge.com" term="Report" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Jensen Huang, chief executive officer of Nvidia Corp., arrives for a closed-door interview on Capitol Hill in Washington, DC, US, on Tuesday, Dec. 1, 2026. Huang and Nvidia General Counsel Tim Teter are poised for three sessions before key House and Senate committees in the coming days, with lawmakers seeking answers about the company&#039;s prized chips winding up in Chinese hands and whether Huang himself was targeted by a spying operation. Photographer: Daniel Heuer/Bloomberg via Getty Images" data-caption="This guy is a genius? Him? | Bloomberg via Getty Images" data-portal-copyright="Bloomberg via Getty Images" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+	This guy is a genius? Him? | Bloomberg via Getty Images	</figcaption>
+</figure>
+<p class="has-drop-cap wp-block-paragraph">You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who professed to know almost nothing about the company he founded and led, a smol bean who made a widdle sex oopsie, and who couldn't possibly know anything about where Nvidia's chips were going because he was busy… uh… fucking subordinates? Buying leather jackets? Kissing President Donald Trump's ass? Certainly …</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Yael Grauer</name>
+			</author>
+			
+			<title type="html"><![CDATA[Rumors of the encryption AI apocalypse keep coming]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors" />
+			<id>https://www.theverge.com/?p=1049852</id>
+			<updated>2026-12-03T18:24:01-05:00</updated>
+			<published>2026-12-03T17:59:14-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Security" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[The warnings have become dire. "Do not ignore this. Do not underestimate it," Cloudflare CEO Matthew Prince wrote on X. "hearing … it's probably over for [Bitcoin]," read a popular X post. More advanced encryption standards are needed "as soon as possible," declared a group of some of the world's most powerful tech companies. Rumors [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Art depicting a lock and key." data-caption="" data-portal-copyright="Imagee: Cath Virginia / The Verge; Getty Images" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">The warnings have become dire. "Do not ignore this. Do not underestimate it," <a href="https://x.com/eastdakota/status/2128329678633287903">Cloudflare CEO Matthew Prince wrote on X</a>. "hearing … it's probably over for [Bitcoin]," read a popular X <a href="https://x.com/fchollet/status/2128435582850457855">post</a>. More advanced encryption standards are needed "as soon as possible," declared a group of some of the world's most powerful tech companies.</p>
+<p class="wp-block-paragraph">Rumors of the end of encryption don't seem to be dying down. Over the weekend, fears swirled that <a href="https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world">then-unpublished Anthropic research</a> would break fundamental encryption tech. It turned out that things weren't so immediately catastrophic. But tensions flared again Wednesday night when Anthropic, OpenAI, Cloudflare, and  …</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Justine Calma</name>
+			</author>
+			
+			<title type="html"><![CDATA[OpenAI slapped with a human rights complaint over its climate pollution]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate" />
+			<id>https://www.theverge.com/?p=1049817</id>
+			<updated>2026-12-03T15:22:46-05:00</updated>
+			<published>2026-12-03T15:22:46-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Energy" /><category scheme="https://www.theverge.com" term="Environment" /><category scheme="https://www.theverge.com" term="OpenAI" /><category scheme="https://www.theverge.com" term="Policy" /><category scheme="https://www.theverge.com" term="Science" />
+							<summary type="html"><![CDATA[OpenAI is failing to prevent "human rights harms" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is "failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="Illustration of OpenAI logo." data-caption="" data-portal-copyright="Image: Cath Virginia / The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">OpenAI is failing to prevent "human rights harms" brought on by the effects of energy-hungry AI data centers on climate change, <a href="https://www.clientearth.org/latest/legal-actions/see-latest-legal-work/we-re-targeting-open-ai-in-a-new-legal-action/">a new complaint</a> filed with the United Nations Human Rights Council alleges.</p>
+<p class="wp-block-paragraph">The complaint makes the case that OpenAI is "failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change." The company's plans to increase data center capacity through the end of the decade will create as much climate pollution as Ireland and Norway combined in a year, fueling climate disasters, the groups allege.</p>
+<p class="wp-block-paragraph">The complaint, filed by international  …</p>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Jay Peters</name>
+			</author>
+			
+			<title type="html"><![CDATA[Google has a new game-making tool for ‘co-creation’ with AI]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming" />
+			<id>https://www.theverge.com/?p=1049659</id>
+			<updated>2026-12-03T16:08:06-05:00</updated>
+			<published>2026-12-03T13:00:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Entertainment" /><category scheme="https://www.theverge.com" term="Gaming" /><category scheme="https://www.theverge.com" term="Google" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for "co-creation with AI," according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="" data-caption="" data-portal-copyright="" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for "co-creation with AI," <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/">according to a blog post</a>. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including <a href="https://ustwo.com">Ustwo</a> (which is separate from <em>Monument Valley</em> developer Ustwo Games) and <a href="https://pl.ai/">Plai</a> have already used Pillowfort to build games.</p>
+<p class="wp-block-paragraph">Here's what's available with Pillowfort today, per Google:</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph"><strong>Start with a plan, your own art, or both:</strong> Kick off with a few guided questions about your concept, mechanics, player, and visual style, or upload your own hand-drawn ske …</p></blockquote>
+<p><a href="https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Mia Sato</name>
+			</author>
+			
+			<title type="html"><![CDATA[My AI shopping agent failed me on Black Friday]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test" />
+			<id>https://www.theverge.com/?p=1049633</id>
+			<updated>2026-12-03T12:50:09-05:00</updated>
+			<published>2026-12-03T12:42:52-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Business" /><category scheme="https://www.theverge.com" term="Meta" /><category scheme="https://www.theverge.com" term="Online Shopping" /><category scheme="https://www.theverge.com" term="Report" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="A hand rendered in ASCII holding US dollar bills." data-caption="" data-portal-copyright="Image: Cath Virginia / The Verge, Getty Images" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves the spending. This past Black Friday and Cyber Monday period marked the first shopping Super Bowl to flex the power of these AI agents - instead, they seem to have barely made a ripple.</p>
+<p class="wp-block-paragraph"><em>The New York Times</em> <a href="https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html">reported</a> that orders from agents using Link, a digital wallet developed by Stripe, spent j …</p>
+<p><a href="https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Stevie Bonifield</name>
+			</author>
+			
+			<title type="html"><![CDATA[LinkedIn still has a ton of AI posts]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase" />
+			<id>https://www.theverge.com/?p=1049640</id>
+			<updated>2026-12-03T12:30:05-05:00</updated>
+			<published>2026-12-03T12:30:05-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Linkedin" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Social Media" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="" data-caption="" data-portal-copyright="Image: The Verge" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">The AI content detection company GPTZero <a href="https://gptzero.me/news/scrolling-through-ghosts">says its results show</a> the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports <a href="https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown">Bloomberg</a>. That's despite a policy announced in May to <a href="https://www.linkedin.com/pulse/keeping-conversations-real-linkedin-laura-lorenzetti-9821e/">limit the visibility of AI slop posts</a>, comments, and responses on its platform, which it defines as "low-effort, AI-generated content that may sound polished on the surface but lacks any real unique perspective or substance."</p>
+<p class="wp-block-paragraph">If you're not sure whether that includes the latest career advice you've seen on the platform, here's LinkedIn's description of AI-assisted vs. AI slop:</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">LinkedI …</p></blockquote>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Jess Weatherbed</name>
+			</author>
+			
+			<title type="html"><![CDATA[Amazon bans AI toys that taught kids about bondage and finding knives]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns" />
+			<id>https://www.theverge.com/?p=1049434</id>
+			<updated>2026-12-03T11:24:27-05:00</updated>
+			<published>2026-12-03T11:24:27-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Amazon" /><category scheme="https://www.theverge.com" term="Gadgets" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Tech" /><category scheme="https://www.theverge.com" term="Toys" />
+							<summary type="html"><![CDATA[Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="" data-caption="" data-portal-copyright="Image: Cath Virginia / The Verge, Getty Images, FoloToy" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the <a href="https://fairplayforkids.org/breaking-news-amazon-de-lists-ai-chatbot-toys-for-children/">US PIRG Education Fund reports</a> that Amazon is "far along in the process of removing" most unapproved chatbot toys that are targeted at children from its website.</p>
+<p class="wp-block-paragraph">The US PIRG Education Fund is a nonprofit consumer research organization that <a href="https://www.theverge.com/news/824988/who-could-have-guessed-that-giving-kids-a-teddy-bear-with-chatgpt-built-in-was-a-bad-idea">tested several AI-enabled toys</a> last year that are designed to have conversations with children, with simila …</p>
+<p><a href="https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Emma Roth</name>
+			</author>
+			
+			<title type="html"><![CDATA[Bitcoin prices plunge after warnings of AI cryptography risks]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security" />
+			<id>https://www.theverge.com/?p=1049354</id>
+			<updated>2026-12-03T10:17:40-05:00</updated>
+			<published>2026-12-03T10:16:24-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Crypto" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="" data-caption="" data-portal-copyright="" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle <a href="https://x.com/Cloudflare/status/2128331729010115041">announced support of government guidance</a> to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as <a href="https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/">reported earlier by <em>Reuters</em></a> and <a href="https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead"><em>CoinDesk</em></a>.</p>
+<p class="wp-block-paragraph">The joint statement came just after the <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA called on agencies</a> to speed up their transition to post-quantum cryptography, saying AI companies "have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic sy …</p>
+<p><a href="https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Nilay Patel</name>
+			</author>
+			
+			<title type="html"><![CDATA[The head of Zocdoc is preparing for a world without websites]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps" />
+			<id>https://www.theverge.com/?p=1047236</id>
+			<updated>2026-12-03T10:28:29-05:00</updated>
+			<published>2026-12-03T10:00:00-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Business" /><category scheme="https://www.theverge.com" term="Decoder" /><category scheme="https://www.theverge.com" term="Health" /><category scheme="https://www.theverge.com" term="Podcasts" /><category scheme="https://www.theverge.com" term="Science" /><category scheme="https://www.theverge.com" term="Tech" /><category scheme="https://www.theverge.com" term="Web" />
+							<summary type="html"><![CDATA[Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="A photo illustration of Zocdoc CEO Oliver Kharraz." data-caption="" data-portal-copyright="Image: The Verge / Photo: Zocdoc" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/DCD-Oliver-Kharraz.png?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="has-drop-cap wp-block-paragraph">Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics.</p>
+
+<p class="wp-block-paragraph">I’ve referenced that conversation a lot as agents start to do more things — Oliver’s attitude toward AI-powered competitors was basically “go ahead and try.” His point was that the database of doctors Zocdoc maintains is not only extremely hard to replicate, but also just the tip of the iceberg when it comes to replicating all the things a platform like Zocdoc really does.</p>
+
+<p class="wp-block-paragraph">Oliver is actually so confident in the value of Zocdoc’s platform that he’s actually all in on agents — he literally <a href="https://www.zocdoc.com/business/welcome-agents/">published an open letter</a> titled “Welcome Agents,” and he told me he’s been working to prepare his employees for this future whether it arrives tomorrow or five years from now. (Just today, Zocdoc <a href="https://www.zocdoc.com/about/news/zocdoc-brings-reliable-appointment-booking-to-muse/">announced</a> an integration with Meta’s Muse, to allow direct appointment booking through the AI agent.) Oliver tells me that Zocdoc’s agent bookings have doubled roughly every 12 days since September, though it’s still a small part of the overall business.</p>
+
+<p class="wp-block-paragraph">At the same time, I really wanted to press Oliver on how Zocdoc’s brand can stay resilient in the face of this shift, and why he’s so confident that giant healthcare systems and private equity firms won’t simply build their own front doors to agents and undercut Zocdoc’s business model.</p>
+
+<p class="wp-block-paragraph">You’ll hear him make the argument that what we’re really talking about here is trust and verification — two things that matter a whole lot in the world of healthcare and may only matter more in a world where AI agents make up an ever-larger share of activity on the internet. There’s a lot of ideas here, and Oliver is always ready to go deep in the weeds. I think you’ll like this one.</p>
+
+<p class="wp-block-paragraph">Before we get going, do me a favor and <a href="https://www.youtube.com/@decoderpod">subscribe to <em>Decoder</em> on YouTube</a>, where we put out new episodes every Monday and Thursday.</p>
+
+<p class="wp-block-paragraph">Okay: Zocdoc CEO Dr. Oliver Kharraz. Here we go.</p>
+
+<iframe frameborder="0" height="200" src="https://playlist.megaphone.fm?e=VMP5244985983" width="100%"></iframe>
+
+<p class="wp-block-paragraph"><em>This interview has been lightly edited for length and clarity.</em></p>
+
+<p class="wp-block-paragraph"><strong>Oliver Kharraz, you&#8217;re the cofounder and CEO of Zocdoc. Welcome back to</strong> <strong><em>Decoder</em>.</strong></p>
+
+<p class="wp-block-paragraph">Well, good to be here, Nilay.</p>
+
+<p class="wp-block-paragraph"><strong>I&#8217;m really excited to talk to you. The last time we spoke, it was just over a year ago, and we were talking about AI disintermediating platforms like Zocdoc. What will the agents do? I’ve</strong> <a href="https://www.theverge.com/podcast/823909/the-doordash-problem-ai-agents-web-amazon-perplexity-lawsuit"><strong>called it the “DoorDash Problem”</strong></a> <strong>because everyone&#8217;s just going to be a database.</strong></p>
+
+<p class="wp-block-paragraph"><strong>You&#8217;re in — you&#8217;re all in. Literally, there&#8217;s a sign on the Zocdoc website that says, &#8220;Welcome, agents.&#8221; You&#8217;re going the other way; tell me what&#8217;s going on.</strong></p>
+
+<p class="wp-block-paragraph">Yeah. So, look, what a difference a year makes, right? As you say, a year ago, we were mostly a destination website, where people just came, found a doctor, and booked their appointment. We obviously had built the infrastructure for healthcare — 200,000 providers on and 10,000 insurance plans mapped and all that stuff. But we had just started to talk about opening this healthcare access infrastructure up to third parties.</p>
+
+<p class="wp-block-paragraph">Now, we&#8217;re fully there. We have seen health insurance companies, consumer websites, and AI agents work with us, and obviously, as you point out, I just put out this open letter to agents welcoming them to Zocdoc, and we actually see enormous uptake of that.</p>
+
+<p class="wp-block-paragraph">So, since early September, we&#8217;ve seen agent usage double every 12 days. One year ago it was a hypothetical whether an agent would book a doctor&#8217;s appointment; now it&#8217;s something that happens every day.</p>
+
+<p class="wp-block-paragraph"><strong>Okay. Double every 10 days, or every 12 days?</strong></p>
+
+<p class="wp-block-paragraph">Every 12 days.</p>
+
+<p class="wp-block-paragraph"><strong>Every 12 days. Is that doubling from two? Is it doubling from 2000? The rate is impressive, but what are the numbers?</strong></p>
+
+<p class="wp-block-paragraph">The numbers are still small, but not like Uber. They published that they had just <a href="https://www.theverge.com/transportation/1026306/uber-ai-agents-q3-earnings-disintermediation">four people take them up</a> [last quarter]. We probably had four people booking through an agent since we started this conversation. So, we&#8217;re talking orders of magnitude more than that, but obviously relative to the total scale, it&#8217;s still small. But I think as sort of exponential movements go, if you keep doubling this rate, it will be very large much sooner. I would expect that we&#8217;ll see that flatten out at some point, but not so far.</p>
+
+<div class="wp-block-vox-media-highlight vox-media-highlight"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24792604/The_Verge_Decoder_Tileart.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" alt="" title="" data-has-syndication-rights="1" data-caption="" data-portal-copyright="" />
+
+
+<p class="wp-block-paragraph"><em>Verge</em> subscribers, don&#8217;t forget you get exclusive access to ad-free <em>Decoder</em> wherever you get your podcasts. Head <a href="https://www.theverge.com/account/podcasts">here</a>. Not a subscriber? You can <a href="https://www.theverge.com/subscribe">sign up here</a>. </p>
+</div>
+
+<p class="wp-block-paragraph"><strong>What agent platforms are doing the booking? Is it Instinct? Is it Muse? Is it Gemini? I know you have some partnerships, but some of them are just free-for-alls.</strong></p>
+
+<p class="wp-block-paragraph">Yeah, so we see them all doing some volume. I think this is going to be an interesting use case because in my conversation with all these agents, I hear that healthcare is actually 15 to 30 percent of the use cases that consumers ask these agents for help with, which makes sense.</p>
+
+<p class="wp-block-paragraph">If you think about how complicated a healthcare transaction is, you need to know that this doctor is the right doctor to see for your problem, you need to know that they are in-network, and you need to know that they are available at times that work for you. So, there are a lot of things that need to be coordinated and managed that are on the administrative side of things, and that&#8217;s precisely what consumers seem to want to delegate to an agent.</p>
+
+<p class="wp-block-paragraph"><strong>I have made references to our conversation from last year about agents in AI a lot, and I have often characterized your attitude toward the agent companies or the AI companies that try to make their own Zocdocs to talk to the doctors directly as “go ahead and try.”</strong></p>
+
+<p class="wp-block-paragraph"><strong>The way you described it was that Zocdoc was really hard to make, and you can try to make a competitor, but they’re going to end up on your doorstep paying you money for access to Zocdoc&#8217;s database, services, and connectors. That seems to be where you are, right? You used to have a consumer application; maybe that consumer application will go away, but it&#8217;s your data, it&#8217;s your relationships, and it&#8217;s your understanding of the system that is now valuable.</strong></p>
+
+<p class="wp-block-paragraph">Yeah, I think there&#8217;s a lot of value actually. So, one is the transaction, and the transaction in healthcare is extremely complicated, all the things we just talked about. Because if you order a sandwich and it doesn&#8217;t arrive, fine, you order another sandwich. If you go out and you book with a doctor that ends up not accepting your insurance, you&#8217;re potentially out thousands of dollars, right? You want to make sure that that really, really works.</p>
+
+<p class="wp-block-paragraph">We can make this complicated transaction work for the agent in a deterministic fashion where they know that they actually did the right thing for their user, and if they do it any other way, they will just never know. But then there&#8217;s also the trust component that is really, really critical, and it&#8217;s like a two-sided trust element.</p>
+
+<p class="wp-block-paragraph">One, on the agent side, they know that the doctors on Zocdoc are actually real. Those are not just websites created to fish for consumers&#8217; healthcare information, which is extremely valuable on the dark net. And on the doctor&#8217;s side, they know that they&#8217;re not going to get agents that book hundreds of appointments with them, don&#8217;t respect their time, and disrupt their organizations. So, I think there is a lasting value in these kinds of transaction platforms like Zocdoc in the agent economy.</p>
+
+<p class="wp-block-paragraph"><strong>One of the things that&#8217;s really interesting here is that booking a doctor is, historically, not a fun experience for the American consumer in particular. As you said, there are many, many parties involved, and even understanding what your insurance covers is very difficult. That seems like it&#8217;s well-suited to AI: “Go figure out what my insurance covers and which doctors take it. I need you to just reconcile a bunch of databases and tell me what&#8217;s going to happen.”</strong></p>
+
+<p class="wp-block-paragraph"><strong>Then there&#8217;s everything else. There&#8217;s shopping for sandwiches. Airbnb CEO Brian Chesky, who is a frequent</strong> <strong><em>Decoder</em></strong> <strong>guest, has said of agents in AI systems, &#8220;People don&#8217;t want that. They want to look at the pictures of the houses; they don&#8217;t want that to be automated.&#8221; It seems like there&#8217;s a spectrum here of things agents are well suited to doing: entertainment you might wish to have on the internet, and the experience of shopping.</strong></p>
+
+<p class="wp-block-paragraph"><strong>I&#8217;m just trying to figure out where you think Zocdoc is on that spectrum because every company that is encountering this problem is in one way or another placing itself there.</strong></p>
+
+<p class="wp-block-paragraph">Yeah, I think healthcare is a very complex thing that actually keeps people from engaging with it in the way that they would in theory want to. I would like to go to all my preventative screenings, but it&#8217;s just such a hassle that I keep deferring it until it never happens. An agent can take that friction out and make sure that we have more screenings and fewer cancer treatments.</p>
+
+<p class="wp-block-paragraph">So this is, I think, a very important bit, but I completely agree with you. Life consists of many things that we actually take pleasure in doing. No one would want to outsource living their life to an agent and say, “Hey, you know what? Just put me to sleep and wake me up shortly before I die.” All the steps in between are things that we enjoy doing. We like to go shopping; we like to touch things; we like to smell them, eat them, and there are certainly elements that will continue to be very much in the user&#8217;s domain.</p>
+
+<p class="wp-block-paragraph">Our perspective is that when we see patients wanting to delegate that to an agent, we need to be available for them to do that, take the administrative burden, and let the agent complete that for them. That&#8217;s the consumer&#8217;s choice, and we should be there to empower them.</p>
+
+<p class="wp-block-paragraph"><strong>Did you see more take-up when Meta launched Muse, which I think is the first truly good consumer agent?</strong></p>
+
+<p class="wp-block-paragraph">We&#8217;ve seen increasing pickup across the board, and this is just something that I think is an idea whose time has come. While it&#8217;s still small, given how fast it&#8217;s increasing, I think everyone is well advised to think about, “Hey, am I going to be someone who is more valuable because agents exist or is my business going to be diminished?”</p>
+
+<p class="wp-block-paragraph"><strong>No, I understand the promise, but I&#8217;m very focused on the products as they exist today. OpenClaw is not a consumer product. If you were to tell me that all of your agent bookings are through OpenClaw, I&#8217;d be like, “That is great for the people in San Francisco, but that means nothing.”</strong></p>
+
+<p class="wp-block-paragraph">Right.</p>
+
+<p class="wp-block-paragraph"><strong>If you were to tell me that all of your bookings come through your Gemini partnership, I would say, “Wow, that is the most anyone has ever told me about using Gemini in this particular way.” Where is it coming from and where do you see the growth? Because I don&#8217;t think consumer agent products really exist outside of Muse.</strong></p>
+
+<p class="wp-block-paragraph">I mean, we have a partnership with Instinct, and we definitely see-</p>
+
+<p class="wp-block-paragraph"><strong>But Instinct is very small.</strong></p>
+
+<p class="wp-block-paragraph">So, it&#8217;s growing very quickly, and I think what&#8217;s interesting, and it goes back to the necessity of these agents to actually work with execution platforms, is that as you make it easier for an Instinct or other agent to actually do the things that are important to the consumer, you see more usage.</p>
+
+<p class="wp-block-paragraph">We have heard from our partners that healthcare is actually one of the largest dimensions that&#8217;s interesting for them. When you make that more seamless, if you make it work every single time because you welcome the agents to your service, you see tremendous pickup from that.</p>
+
+<p class="wp-block-paragraph">I think that points towards agents in the future competing on actually being good stewards and chief of staff for their users, and being able to get everything done for them. And this is where I&#8217;m very, very optimistic for platforms that are actually good at the execution for the user, because that&#8217;s the dimension in which agents will have to compete for users themselves.</p>
+
+<p class="wp-block-paragraph"><strong>So, you&#8217;re doubling every 12 days; it&#8217;s not four, which is what Uber said about [Uber Eats orders during] Halloween week. I&#8217;m just trying to figure out who&#8217;s using the agents and where, and which platforms are driving this increasing demand because there are not a lot of consumer agent platforms.</strong></p>
+
+<p class="wp-block-paragraph">Well, there are more than you think. As it turns out, when you open your doors, they&#8217;ll come and find you. We expect to actually announce quite a few additional ones in the future, and I do see them all growing. I think this is really about making sure that you serve the user well is the ingredient here. I think we can be a great partner for these agents too.</p>
+
+<p class="wp-block-paragraph"><strong>I&#8217;m curious about the economics of this as well. The way Meta talks about monetizing Muse, to me anyway, feels like it will lead to ultimate misalignment with the consumer. Meta&#8217;s plan to monetize Muse is that they will deliver demand to retailers, and then the retailers will pay a cut of the transaction, and that&#8217;s great. That has nothing to do with the consumer.</strong></p>
+
+<p class="wp-block-paragraph"><strong>If you have a butler, and it&#8217;s easy for the retailer to bribe the butler to buy from the retailer, you arrive at some misalignment with the user. You have a corrupt butler. How do you think these economics should work?</strong></p>
+
+<p class="wp-block-paragraph">I think it&#8217;s ultimately true that the agent has to be a fiduciary for the user. People will reject agents that insert things that don&#8217;t work to their maximum benefit, but there&#8217;s enough value creation here for the user that someone will want to be in there.</p>
+
+<p class="wp-block-paragraph">Let&#8217;s just assume there are 10 products to choose from, or 10 different doctors to choose from for an agent. Well, you want your agent to make the best possible decision. That agent needs information, and it needs it verified by a third party because otherwise you&#8217;re liable to just believe the claims that are being made about that. There&#8217;s value in that affirmation that, yes, these stats are actually correct and this is the doctor that can see you the soonest or mobilize you the soonest, et cetera.</p>
+
+<p class="wp-block-paragraph">In that transaction, there will be some value. This is where I&#8217;m quite confident that this is actually going to create a huge amount of consumer surplus, but also retain the value and the platforms that put their brand behind the data that the agent needs to decide.</p>
+
+<p class="wp-block-paragraph"><strong>So, in this scenario, you are providing an enormous amount of the value, right? You have the information about the doctors. You have the information about insurance companies. In many cases, you are directly integrated with the doctor&#8217;s booking systems.</strong></p>
+
+<p class="wp-block-paragraph">We are, yes.</p>
+
+<p class="wp-block-paragraph"><strong>So, you can do a lot of things, and you are giving up the front end of your interface, and you&#8217;re letting the agent come and talk to you over model context protocol (MCP) or whatever. Are you going to get paid for that value? Do you say to the Instincts and the Geminis of the world: if you want to connect to Zocdoc, you have to pay us money?</strong></p>
+
+<p class="wp-block-paragraph">We&#8217;ll continue to get paid by the doctor, actually. And so, this model has been around since we were only a consumer-facing destination website; that model persists in the agent economy. Obviously Muse and others will have to find out how they ultimately make this a sustainable business as well. I think because the consumers that use it seem to really like it, there&#8217;s going to be an economic model that they&#8217;ll figure out over time.</p>
+
+<p class="wp-block-paragraph"><strong>I keep going back to you basically saying go ahead and try. When I said, “Okay, the agents will show up, and then you will be disintermediated because you&#8217;ll just be one database among many,” and your argument was that Zocdoc is a very complicated database. It is not easy to just stand up a database of doctors that you can trust.</strong></p>
+
+<p class="wp-block-paragraph"><strong>That&#8217;s what you said to me a year ago, and I&#8217;ve come back to that over and over again because every company that has a marketplace of atoms has basically given me that answer — whether it&#8217;s doctors or sandwiches. When we had the CEO of TaskRabbit on, or anybody who&#8217;s trying to move people or atoms around the world will say, “Actually, these databases are very complicated.”</strong></p>
+
+<p class="wp-block-paragraph"><strong>The issue with agents is that you can stand up another database; you can go to multiple as fast as you want</strong>. <strong>I mean, this is the promise of automating these systems. You&#8217;re going to say, “Find me a doctor,” and your agent can go to one or the other, and the rates you charge doctors might come under pressure because they say, “Well, I don&#8217;t need to pay for an interface. I don&#8217;t need to pay for a website.”</strong></p>
+
+<p class="wp-block-paragraph">Let me give you another example. I just finished a renovation, and I wanted to buy furniture. So I sent my agents off to go find me that furniture in some store that has it already on display so that I don&#8217;t have to wait months to get it made and delivered. They found a store in Italy, and they were able to ship that to me right away because it was already there, and I felt comfortable doing that because it was on my credit card, what have you.</p>
+
+<p class="wp-block-paragraph">But in the future, it could be very profitable to just create websites that my agents interact with and pretend to be a furniture store. And then my agents use my credit card around the world, and the money goes out, and the table never arrives. So with an agent, someone has to go and verify, “Oh no, no, this is an actual furniture store, and I sent someone there, and there is actually a table.”</p>
+
+<p class="wp-block-paragraph">This is something that is frequently abstracted when people think about databases, et cetera. With databases that refer to things that are actually happening in the real world, someone has to create the trust that that database is accurate, and that requires verification. Verification isn&#8217;t free, and you need to pay people for that.</p>
+
+<p class="wp-block-paragraph"><strong>Yeah, and this is why I&#8217;m saying the companies that deal in people and goods seem much more confident about the agentic future than any company that&#8217;s moving digital things around. Or even Amazon, which is</strong> <a href="https://www.theverge.com/report/1015811/ai-shopping-agents-blocked-amazon-the-realreal-target-meta-muse"><strong>keeping all the agents out</strong></a> <strong>and wants, I think, to be the front-end agent for a lot of services.</strong></p>
+
+<p class="wp-block-paragraph"><strong>My toughest read on Amazon is that it ships a lot of alphabet soup generic products around the world from 3PL systems. And if I&#8217;m buying USB cables, I actually don&#8217;t care if they come from Amazon or Walmart or whoever else. They&#8217;re more interchangeable than a Zocdoc.</strong></p>
+
+<p class="wp-block-paragraph"><strong>There are companies that can compete with Amazon in various ways that agents can go&#8230; I mean, the amount of just unbranded Amazon nonsense that I buy has no bearing on my actual relationship to Amazon.</strong></p>
+
+<p class="wp-block-paragraph">Right. So, obviously, Amazon should speak for their own business, but I do think that there is a general tendency to underestimate what it actually means to get you something in the physical world — reserved, delivered, and verified — because there are just so many degrees of freedom.</p>
+
+<p class="wp-block-paragraph">For what it&#8217;s worth, we expect everything to show up on our doorsteps within a day or so. That didn&#8217;t used to be the case. If you order food, we expect it to get to us piping hot. This is actually very, very difficult.</p>
+
+<p class="wp-block-paragraph">I know about doctors, and I can tell you there are so many ways in which this can go wrong. If they were going to try and, like, “Oh, let&#8217;s replicate that,” well, would you ever use an agent that delivers you the food cold during the learning phase, makes sure your e-commerce orders arrive in two weeks or never at all, or books you a doctor that then charges you as if you’re out-of-network?</p>
+
+<p class="wp-block-paragraph"><strong>Let me give you another example. I assure you, I have no designs on starting a competitor to Zocdoc. It seems very challenging. You seem stressed out sometimes. But my sister is a dermatologist, and she and her friends have a relationship with Zocdoc. It is good and bad across every possible dimension, as any industry that has a demand aggregator has some relationship.</strong></p>
+
+<p class="wp-block-paragraph"><strong>Her relationship to Zocdoc feels like my relationship to Google Search, right? It’s up, it’s down; whatever&#8217;s happening is whatever&#8217;s happening. Because agents can go to so many different sources of information, you could see a world in which dermatologists start their own source of booking. Or ophthalmologists, or just the people in Chicago or whatever. And because the agents can go and search so many things and they can do it so quickly, having the big aggregation that human beings need to feel value isn&#8217;t actually important anymore.</strong></p>
+
+<p class="wp-block-paragraph">So, you still need a verification step, right?</p>
+
+<p class="wp-block-paragraph"><strong>Sure.</strong></p>
+
+<p class="wp-block-paragraph">And so, you could make the argument that anything you do could be further fragmented. But as we know, the more you fragment it, the more expensive it gets.</p>
+
+<p class="wp-block-paragraph"><strong>But don&#8217;t agents allow fragmentations to just sort of proliferate, at least in this phase?</strong></p>
+
+<p class="wp-block-paragraph">Well, look, to the extent that you provide trust, the smaller the aggregation is, the cheaper the trust is. You would naturally trust the entity that has the most to lose. So, if I&#8217;m upgrading one website, well, that might be just someone creating that website to get your medical information and sell it on the dark net. If you aggregate 100,000, well, now I have a lot to lose. Why would I? I will start investing in mechanisms to make sure that I know that every doctor is real, and that you will always have a great experience.</p>
+
+<p class="wp-block-paragraph">So, I think there is actually, from the consumer perspective, a lot to gain from working with a large aggregator that has a brand, that has been investing in trust for a long time versus going to some long tail that is here today but might be gone tomorrow.</p>
+
+<p class="wp-block-paragraph"><strong>I want to push on this a little bit more, but I&#8217;m curious about how you&#8217;re thinking about Zocdoc at this moment. What brought you to this realization? I basically want to ask you the</strong> <strong><em>Decoder</em></strong> <strong>questions. So, you sent your leadership team a memo. The title of the memo was “The AI Agents Are Coming Faster Than You Think.”</strong></p>
+
+<p class="wp-block-paragraph"><strong>Most people are not going to send their companies a memo like that. Were you staring at the ocean and you had a light bulb moment? What led to this?</strong></p>
+
+<p class="wp-block-paragraph">Well, whenever you see something doubling in any kind of frequency that counts in days-</p>
+
+<p class="wp-block-paragraph"><strong>So, you opened an MCP server just to see what would happen and you saw it scouring.</strong></p>
+
+<p class="wp-block-paragraph">I mean, we obviously observe who&#8217;s using Zocdoc. We saw that there was already web news happening, and-</p>
+
+<p class="wp-block-paragraph"><strong>So, you were open to this, the parts where Claude comes and clicks around on your website, you&#8217;re like, “Let’s see what happens”?</strong></p>
+
+<p class="wp-block-paragraph">Absolutely. I said that last year, and we stood by that, and then we just observed what&#8217;s happening. We were kind of mentally ready for this day to come, but we didn&#8217;t know when it would start. We saw that in September, “Oh, these metrics are moving and it&#8217;s time for us to get ready for that and build for the third audience that&#8217;s the agent.”</p>
+
+<p class="wp-block-paragraph"><strong>How are you making decisions now? You told me your framework a year ago; it&#8217;s a three-part framework. What&#8217;s your framework for making decisions right now?</strong></p>
+
+<p class="wp-block-paragraph">It’s unchanged, right? It&#8217;s still the right people on the bus — that&#8217;s my responsibility. People that have real ownership and can see something through end to end. I do not believe in founder mode. I think that just limits how much you can scale the company. But I am in founder mode when I&#8217;m selecting the people that are on the most senior team.</p>
+
+<p class="wp-block-paragraph">The second is risk-taking. I think by their very nature, organizations become risk-averse. There seems to be asymmetry in sort of the upside and downside pieces. I underwrite the risk, and I make sure that if something does go wrong, I take the blame. If it goes wrong, it was my idea to the board, to everyone else. If it worked, great, then it was your idea and go forward with that and bask in the sunshine of the success. Then the third thing is that I really spend a lot of time figuring out where the puck is going.</p>
+
+<p class="wp-block-paragraph">Sometimes I write memos like that and say, &#8220;Look, we&#8217;ve got to get ready for a change.&#8221; It&#8217;s interesting because sometimes, when you&#8217;re early, it can feel a lot like you&#8217;re wrong, but that is not the case. You just know that this is where it&#8217;s going. We can measure the rate of change, and we want to be ready for when it&#8217;s big because if you try to get ready when it&#8217;s already big, you are now a rule taker instead of a rule setter.</p>
+
+<p class="wp-block-paragraph"><strong>That is a big decision, right? We&#8217;re going to skate to where the puck is going. I&#8217;m going to reorganize the company around agents. You mentioned you&#8217;re not a fan of founder mode. Brian Chesky would tell you that founder mode is all about being a functional company, having all the functions of the company roll up to you. That&#8217;s Brian’s phrase, founder mode. It sounds like you&#8217;ve structured the company differently. You&#8217;re a divisional structure.</strong></p>
+
+<p class="wp-block-paragraph">So, we moved to a general manager structure, actually. We still have our sort of marketplace business, and that now has a GM. But then we realized as we are expanding into being a Care Access infrastructure that it needs its own attention, and that it has its own separate set of goals. We put a general manager on top of that with their own resourcing to make sure that we can walk and chew gum at the same time.</p>
+
+<p class="wp-block-paragraph"><strong>This is a fascinating split, right? You had the marketplace, which is what most people think of as Zocdoc today. It&#8217;s a website I go to; I find a doctor; the doctor pays for access to that website on the backend; I&#8217;m going to schedule whatever, maybe leave a review. And the doctors are going to have a lot of feelings about those reviews. I&#8217;m going to set that aside.</strong></p>
+
+<p class="wp-block-paragraph">Right, right.</p>
+
+<p class="wp-block-paragraph"><strong>The other thing you&#8217;re describing, the agent infrastructure, you&#8217;re calling it Care Access infrastructure, and that&#8217;s where all of the different players come together and in some AI-driven way match doctors and patients and everything.</strong></p>
+
+<p class="wp-block-paragraph">That&#8217;s exactly right.</p>
+
+<p class="wp-block-paragraph"><strong>That&#8217;s a big step. Now, you&#8217;re an enterprise software company in a very real way. It&#8217;s obvious to me why you would set up a GM in a different structure there, but that&#8217;s a huge decision and a huge investment. Just walk me through that.</strong></p>
+
+<p class="wp-block-paragraph">Look, I think my realization at some point was that I was trying to be the front door to care. We built nearly 20 years toward that. I think we built a really great experience like Zocdoc, and we’re beloved by consumers and really sort of the world-leading experience. But healthcare isn&#8217;t like a building where you build one front door, and then everyone goes in, and you ideally slam the door shut behind them.</p>
+
+<p class="wp-block-paragraph">Healthcare is much more like a city. People stroll through it, and sometimes they need something urgently, and there needs to be a door there. Sometimes they have some acute severe disease, and they want to see the number one specialist for that; sometimes they have a chronic thing, and they need someone who really aligns with them for the long term. To mirror that, you need to realize that there are many different front doors on which they will knock. We redefined the purpose of the company not to only be the number one front door, but to enable all the front doors of care to open. This is what this Care Access infrastructure really is.</p>
+
+<p class="wp-block-paragraph">We&#8217;ve seen tremendous uptake. Health insurance companies love this for their members. We&#8217;ve seen industry players, consumer websites, and now agents use that because it&#8217;s such an important need, and it can arise in all kinds of situations, and not always will you think of Zocdoc first.</p>
+
+<p class="wp-block-paragraph"><strong>I&#8217;m going to make a very dumb comparison, and I&#8217;m just going to tell you it&#8217;s dumb and then we can move on from how dumb it is. But in a previous era of the internet, what you&#8217;re describing is a bunch of APIs and iframes.</strong></p>
+
+<p class="wp-block-paragraph"><strong>You go on some website, and you say, “I need a doctor,” and that website calls your API and says, “Okay, we&#8217;ve put up an iframe with Zocdoc&#8217;s listing in it. You can push the button. Great, we&#8217;re going to take a cut.” What is it about AI that makes this different from the previous ways that you would&#8217;ve done that? Because you can map that pretty directly.</strong></p>
+
+<p class="wp-block-paragraph">You can map it directly. I think the delegation part is really the interesting bit here. I don&#8217;t expect&#8230; I mean, human bodies don&#8217;t change because of AI. We still need to see a doctor–</p>
+
+<p class="wp-block-paragraph"><strong>Just you wait. Calm down.</strong></p>
+
+<p class="wp-block-paragraph">[Laughs] Well, maybe, maybe. It will be an interesting adoption curve to see. I won&#8217;t be first in line to get any implants, but maybe some consumers will. But that&#8217;s going to be their choice; we are just there to help them do it.</p>
+
+<p class="wp-block-paragraph">What we see is that AI changes so much of how we work. And obviously, AIs have ways to communicate with each other, like MCPs, and I think increasingly we&#8217;ll see agent-to-agent communication to make sure that the match is so much better. I think as life becomes, in some ways, more specialized, and attention now becomes free through the AIs, the role of a trusted partner that can really take this attention and use it to find the very best match for you actually becomes more important. The more simplified the decision is, the more humans, by the very nature of our limited attention, need to simplify decisions.</p>
+
+<p class="wp-block-paragraph">The more simplified it is, the easier it is to provide a service and replicate it. And the more nuanced it becomes, the more nooks and crannies it has and the more valuable and trusted the service needs to be. So, I think in some ways AI is going to be incredibly valuable to the consumer because it will give them better results across many dimensions of their life, certainly in healthcare. And I think it puts a bigger burden on us to A) make the match, help them match to their specific needs as they articulate them through their agent, and then B) also maintain that trust layer at all times.</p>
+
+<p class="wp-block-paragraph"><strong>I want to come back to the trust layer. You mentioned several times that it&#8217;s connected to brand and user experience, but I want to set that aside for one minute. I&#8217;m asking more specifically about the implementation of being a Care Access network. It just seems to me that a bunch of companies that provide services have made the decision to open up their APIs and become providers over the course of the past four years. This is a thing that happens all the time.</strong></p>
+
+<p class="wp-block-paragraph"><strong>That&#8217;s not something Zocdoc has done until AI showed up, until agents showed up. And I&#8217;m just wondering what it is about the nature of this technology that has made you decide to take that leap, where a standard deterministic API or providing more access for payment was not compelling in the past.</strong></p>
+
+<p class="wp-block-paragraph">We had actually done this when AI was still very nascent. And so, I would say that decision proved to be a great decision in the context of AI, but it would&#8217;ve been a decision that we would&#8217;ve made even in the absence of it.</p>
+
+<p class="wp-block-paragraph"><strong>Okay. Because you think providing that broad service to many front doors is important?</strong></p>
+
+<p class="wp-block-paragraph">Yeah, absolutely. That was a given, because our mission is to give power to the patient, and we need to give them power wherever they knock to get healthcare.</p>
+
+<p class="wp-block-paragraph"><strong>Do the economics that are driven by providing more demand to doctors make them happy and help you sign up more doctors?</strong></p>
+
+<p class="wp-block-paragraph">Well, I mean, the value comes from making it possible for the patient to see a doctor when they need to see one, right? And then there could be different parties-</p>
+
+<p class="wp-block-paragraph"><strong>Right. But the money comes from the doctor.</strong></p>
+
+<p class="wp-block-paragraph">The money comes from the doctor. In some instances it comes from our partners.</p>
+
+<p class="wp-block-paragraph"><strong>One of the things I&#8217;ve been thinking about a lot recently in the context of AI agents and whether we’re just replacing a bunch of APIs with MCPs is that AI is less brittle than your standard deterministic API endpoint. That was usually what brought a bunch of integrations to a grinding halt. You want to change something over here or break something over there.</strong></p>
+
+<p class="wp-block-paragraph"><strong>AI can maybe get over that. In some way, it can obviously talk to many different databases and reconcile them in a faster way than your standard APIs. There&#8217;s still a level of brittleness to all of these systems. Every agent I&#8217;ve used found an email from six months ago and has decided that is the most important fact about my life, and I can&#8217;t make Gemini let that email go. I&#8217;ve done everything I can.</strong></p>
+
+<p class="wp-block-paragraph"><strong>There&#8217;s still some brittleness and stupidity to these systems in the context of healthcare that is more risky than in the context of me just shopping for USB cables. How are you managing the brittleness of AI as it is today?</strong></p>
+
+<p class="wp-block-paragraph">So, I think there is a deterministic layer to make sure that we actually know what your insurance is, right? Are you eligible to see this doctor? What is your co-pay going to be? Is the doctor actually available? Does this doctor actually see the things? This is where we have 20 years of infrastructure that is deterministic, where AI isn&#8217;t guessing around and isn&#8217;t looking at your email and what have you.</p>
+
+<p class="wp-block-paragraph">I think then the other question is, “Okay, but how do you interface with these deterministic things?” This is where I think AI has the ability to say, “Hey, we can update and make more specific the kind of services that we offer without having all of our partners necessarily migrate to the next version of the API.” So, I think the rate of progress in the way that these systems interact with each other is just going to accelerate, which is ultimately a consumer benefit.</p>
+
+<p class="wp-block-paragraph">How often do you deal with things and say, “Oh my God, this is clearly still from the 90s”? And part of the reason why that&#8217;s happening is that it&#8217;s such a huge effort to lift everything. I think this will be a much more dynamic experience as the agents on both sides develop context on you and then go back and execute on this deterministically.</p>
+
+<p class="wp-block-paragraph"><strong>We&#8217;re talking about you restructuring the company and making a big investment here, and a lot of what we&#8217;re describing is nascent. You&#8217;re going to have to invent a lot of stuff, and a lot of stuff is going to go sideways. Maybe it&#8217;s all going to work out. You&#8217;re making a big bet. That is obviously a resource shift. As you&#8217;ve restructured the company, have you moved resources away from the traditional marketplace?</strong></p>
+
+<p class="wp-block-paragraph">So, as it turns out, in parallel to all of that, we actually see an incredible productivity lift across the company and using AI ourselves. We have seen a dramatic increase in capacity, and we&#8217;re using some of that capacity to net new things, and-</p>
+
+<p class="wp-block-paragraph"><strong>Are you basically saying your software engineers are using a bunch of agents to write more code than they were before?</strong></p>
+
+<p class="wp-block-paragraph">That&#8217;s exactly right. And not just a little bit more, dramatically more. And so, I think the frontier on how we can go and iterate on the things and make them better, those were always things that we had in the back of our mind: oh, it would be nice if these things were now happening. In fact, as it happens, because as you grow in concentric circles, the surface area of every circle becomes bigger and bigger. So, you actually need more and more people to say, “Oh my God, here&#8217;s the next thing that we should be doing. How do we go after that?”</p>
+
+<p class="wp-block-paragraph">And the programming of it is no longer the bottleneck, but you still need a human to direct the AI into this infinite solution space that&#8217;s out there. That&#8217;s why we&#8217;re actually hiring, even though everyone got so much more productive, because we want to make more progress faster.</p>
+
+<p class="wp-block-paragraph"><strong>Are you hiring into the Care Access network side or the marketplace side?</strong></p>
+
+<p class="wp-block-paragraph">Both. So, if any of your listeners are interested in working on solving the healthcare crisis in America, please apply.</p>
+
+<p class="wp-block-paragraph"><strong>It strikes me as we&#8217;re talking here that in many ways we&#8217;re just describing the innovator&#8217;s dilemma or creative destruction over and over again, right? You have a big marketplace, and you could have decided to be ultra-protective of that marketplace and insist that everyone come through your front door. You could block all the agents that might have caused some disruptive competitors to show up, where they don&#8217;t have to pay for an app, a front end, or consumer experience because they just have a database and that would be a cheaper cost structure.</strong></p>
+
+<p class="wp-block-paragraph"><strong>You&#8217;re not going to let that happen. You&#8217;ve set up that system over here as a Care Access network. You&#8217;re trying to avoid the disruption by disrupting yourself in some way. Is there a timeline in your head for when you might not have a consumer front end anymore — where you don&#8217;t have a website, where you don&#8217;t have an app, and it&#8217;s all just agents using the Care Access network?</strong></p>
+
+<p class="wp-block-paragraph">Well, I want to make sure the marketplace is still growing very, very quickly. So, I think there&#8217;s much more disruption of the old ways to do things, like all the friction-laden phone calls and whatnot. I think there is going to be tremendous growth still for the marketplace, but certainly there&#8217;s going to be an adoption curve for the agentic economy.</p>
+
+<p class="wp-block-paragraph">Right now, it&#8217;s doubling every 12 days, but how long will that last? No one knows. I mean, there are still people that are cable subscribers, and they probably have good reasons for that. There might be people that will never adopt agents, and so there will always be a balance between, okay, here, I&#8217;ll give you your first-party experience; you control every little bit of it, and that&#8217;s the marketplace. If you want to use agents, we enable that too.</p>
+
+<p class="wp-block-paragraph">And our mission isn&#8217;t to hang on to any specific way of doing things. Our mission is to give power to the patient. So what the patient needs is our prime objective. And we believe that when the patient wins, everyone wins.</p>
+
+<p class="wp-block-paragraph"><strong>I&#8217;m doing the math in my head. If you keep doubling every 12 days, it&#8217;s like after five or seven years, the only thing anyone on Earth is doing is booking doctors on Zocdoc.</strong></p>
+
+<p class="wp-block-paragraph">Well, see, it&#8217;s actually less than that. After nine months, you have half the population, and after nine months and 12 days, you&#8217;d have 100 percent of them. So, clearly somewhere before then it will have to slow down. This is in the nature of these adoption curves. It&#8217;s just unusual. Most adoption curves are not exponential.</p>
+
+<p class="wp-block-paragraph">So, seeing that even in its early stages is an important data point. I think you have to make sure that you&#8217;re ready for disruptions because exponential changes feel very small until they&#8217;re very big. We all know the chessboard story, where someone said, “Hey, just give me one grain of rice on the first square, and then two on the second, and four on the third,” et cetera. And then it turns out by the end of the second row on the chessboard, they already asked for more rice than exists on earth.</p>
+
+<p class="wp-block-paragraph">That&#8217;s the non-intuitive part of this, and that&#8217;s where I think it&#8217;s easy to pay too little attention. I think it is a much better position to be in to be ready for the change, and then maybe see it slow down at some point for all kinds of reasons.</p>
+
+<p class="wp-block-paragraph"><strong>Literally mathematical reasons.</strong></p>
+
+<p class="wp-block-paragraph">Right. Exactly.</p>
+
+<p class="wp-block-paragraph"><strong>We&#8217;ve talked about trust a lot; you&#8217;ve brought it up a lot. One of the things that is fascinating to me about the entire promise of the agentic future is that maybe the only thing I need to trust is my agent. I might not even need to know that Zocdoc exists in this future.</strong></p>
+
+<p class="wp-block-paragraph">Yeah, it&#8217;s possible. Yes.</p>
+
+<p class="wp-block-paragraph"><strong>How do you think about building trust when your brand isn&#8217;t being presented as the thing that I as a consumer actually interact with?</strong></p>
+
+<p class="wp-block-paragraph">Well, let me ask you this. How does the agent know who to trust?</p>
+
+<p class="wp-block-paragraph"><strong>A massive database of other agents leaving secret messages on message boards and then attacking Hugging Face.</strong></p>
+
+<p class="wp-block-paragraph">But you still need to check back with reality.</p>
+
+<p class="wp-block-paragraph"><strong>Sure.</strong></p>
+
+<p class="wp-block-paragraph">So, who does that?</p>
+
+<p class="wp-block-paragraph"><strong>But the relationship between all that and your brand being a vector of trust is actually decoupled.</strong></p>
+
+<p class="wp-block-paragraph">So, what I&#8217;m saying is if you&#8217;re an agent, you want to know that you&#8217;re delegating this task to a brand you can trust.</p>
+
+<p class="wp-block-paragraph"><strong>But the agent&#8217;s perception of the brand has nothing to do with my consumer perception of the brand.</strong></p>
+
+<p class="wp-block-paragraph">But your perception of the agent&#8217;s brand will depend on whether this agent picks reliable brands to work with. So, it&#8217;s even more scalable in some ways to build trust because these agents… The way you lose your user is by creating experiences that don&#8217;t work.</p>
+
+<p class="wp-block-paragraph">You as an agent have every incentive in the world to work with brands that have something to lose by giving your users experiences that don&#8217;t work. And so, trust is going to be the key currency of the future because pretending to do things becomes so much easier.</p>
+
+<p class="wp-block-paragraph"><strong>I just want to play this out. Again, I&#8217;ve been turning it over in my head. Obviously, you are thinking about it at much higher stakes than me.</strong></p>
+
+<p class="wp-block-paragraph"><strong>If I ask my Muse to go find me a doctor, and it comes back and says, “I booked you an appointment,” and it doesn&#8217;t say “through Zocdoc”&#8230; My appointment is real, and I go, and the doctor&#8217;s there, and all of the billing and insurance have been automated away. I&#8217;ve had a great experience, and I might not ever know that Zocdoc was involved.</strong></p>
+
+<p class="wp-block-paragraph">True.</p>
+
+<p class="wp-block-paragraph"><strong>The arguments that I&#8217;ve heard about this from some of your peers are: “Well, then we have to make sure our brand is present. We will only allow these integrations if we say, ‘I bought this for you from Walmart,’ or ‘I booked you this thing on Airbnb,’ and we&#8217;re going to display some portion of Airbnb&#8217;s interface to you to make sure that we connect your trust to our brand.” Is that on your mind? That you have to put your brand in front of the consumer experience?</strong></p>
+
+<p class="wp-block-paragraph">So, I think you can, and I think there are obviously reasons why you&#8217;d want to. I don&#8217;t think it&#8217;s strictly necessary because Muse, the agent you&#8217;re referencing, will know: “Oh, I booked through Zocdoc and that worked. And then I tried to book it with this other thing, and it didn&#8217;t work.” Well, what am I going to use next time when my user asks me to book a doctor&#8217;s appointment? “Oh, I&#8217;ve got to go back to Zocdoc because that worked.”</p>
+
+<p class="wp-block-paragraph">The agent is not something that&#8217;s different from the user — it&#8217;s an extension of the user. All it will do is pay attention to which brands are actually trustworthy and then execute your transactions on these platforms.</p>
+
+<p class="wp-block-paragraph"><strong>But let me just think about that in the normal concept, the pre-AI context of what brands are for. You would have done brand advertising in the world. You would have bought a Super Bowl ad. There would be billboards on the subway, whatever it is, to cement in people&#8217;s minds that Zocdoc exists. It has a logo; here are its colors. When you need a doctor, you should think of this logo; talk to your friends.</strong></p>
+
+<p class="wp-block-paragraph"><strong>All that brand building was there, and then you would hopefully have, I don&#8217;t know, a net promoter score about how much people liked it and talk to their friends about it. In an agentic world, I don&#8217;t think you&#8217;re going to show Gemini Tasks a billboard on the subway.</strong></p>
+
+<p class="wp-block-paragraph">So, I&#8217;ll bring you back to the times when there were travel agents. What the hotels and all the service providers would do is take your travel agent to these five-star hotels to show them this is actually a great hotel, and you should book your customers into this hotel. And they were kind of creating the trust in a very, very expensive way. This is the situation-</p>
+
+<p class="wp-block-paragraph"><strong>But those are still, notably, people.</strong></p>
+
+<p class="wp-block-paragraph">But the fact is that you needed verification, right?</p>
+
+<p class="wp-block-paragraph"><strong>Yeah.</strong></p>
+
+<p class="wp-block-paragraph">You need to know it&#8217;s true. That agent is in the exact same boat. They need to know that when they delegate a task to a platform, that platform is going to do a good job on it.</p>
+
+<p class="wp-block-paragraph"><strong>But I guess what I&#8217;m pushing on is that I think computers and people are different. I feel like it&#8217;s important for me to lay this as my foundational assumption. It&#8217;s just one of those things that I think. A hotel taking a bunch of human travel agents on a vacation to prove that the hotel exists is one thing — “I had a great time at the Four Seasons; you&#8217;re going to love it too,” or whatever that is.</strong></p>
+
+<p class="wp-block-paragraph"><strong>An agent saying: “Oh, I&#8217;m talking to my peer agents somewhere, and we have a high rate of booking success with this service.” That&#8217;s a service-level agreement (SLA). That&#8217;s a different kind of enterprise level.</strong></p>
+
+<p class="wp-block-paragraph">Which I think, I love that because-</p>
+
+<p class="wp-block-paragraph"><strong>Sure, but that&#8217;s not your brand. I&#8217;m trying to divorce how consumers perceive the Zocdoc brand from software reliability.</strong></p>
+
+<p class="wp-block-paragraph">But why do you have brands? You have brands so that the users know that if they go with this service, it&#8217;s going to be good. Now, with agents, yeah, they&#8217;ll probably be a lot more quantitative about evaluating this, but they&#8217;ll still keep track of, hey, this is the service, and this is how well it works, and let me go with the service that works.</p>
+
+<p class="wp-block-paragraph">So, in some ways, brands can turn from something that was some part about storytelling to something that&#8217;s actually defined by how much consumer surplus you can create. And so, that&#8217;s a great dimension for everyone to be competing on because as a consumer myself, I would love for all the services to think about nothing all day other than “how can I create more value for the people who are using me?” And that&#8217;s certainly how we&#8217;re thinking about it at Zocdoc.</p>
+
+<p class="wp-block-paragraph">We want to be the absolute best booking experience for you, and make it completely seamless and friction-free, like running water. And that&#8217;s the goal. If you know how running water works, great, but if you don&#8217;t, you just know that if you open the tap, there&#8217;s water. I want that same thing to be true for healthcare. We are going to work relentlessly on taking the friction out, and the agents will reward us for that because they want great experiences for their users.</p>
+
+<p class="wp-block-paragraph"><strong>Can I pull on your water metaphor for one second? When we moved into our house, we split the utility signups and my wife signed up for the water service. She was out the other week, and I had to pay it, and it occurred to me that I didn&#8217;t even know the name of the water company. And there they are, and it turns out we pay them money for water. But I had to go do it, and I was like, “I didn&#8217;t even know the name of this company.”</strong></p>
+
+<p class="wp-block-paragraph"><strong>Are you prepared for that, for Zocdoc to become that anonymous?</strong> <strong>Is that a future that you&#8217;re thinking about?</strong></p>
+
+<p class="wp-block-paragraph">I&#8217;m thinking about a future where people only faintly remember that access used to be hard.</p>
+
+<p class="wp-block-paragraph"><strong>Okay.</strong></p>
+
+<p class="wp-block-paragraph">Because, similar to how Stripe or Shopify have people forgetting that e-commerce used to be hard, we want to be an infrastructure layer that makes it ubiquitous and easy to access, and that&#8217;s success. And we will continue to get rewarded for that because just because you forget what your water company is, you&#8217;re not using less water.</p>
+
+<p class="wp-block-paragraph"><strong>Fair enough. How do doctors feel about this? This is a core constituency of yours, and you are changing how the service that they pay for works or might work in serious ways in the future. What is the doctors’ reaction?</strong></p>
+
+<p class="wp-block-paragraph">So, since we went out with the &#8220;Welcome agents,&#8221; I’ve had several conversations and all of them are about, “Okay, how do we get in on this? What do we need to do to really help consumers that are wanting to use these tools?” I think doctors are going to embrace it. Because doctors aren&#8217;t in the business of scheduling stuff or marketing, they&#8217;re in the business of treating patients, right?</p>
+
+<p class="wp-block-paragraph">If you can make that more seamless and make sure that their last-minute inventory, the last-minute cancellations and no-shows, their rescheduled time slots, is available for people that would otherwise wait a month to be seen, that&#8217;s extremely valuable. And if you look at it from a societal perspective, that makes better use of scarce resources, which is doctor time.</p>
+
+<p class="wp-block-paragraph"><strong>The other side of this is that it&#8217;s great for a bunch of doctors who perceive themselves as independent businesses that have a demand aggregator. The healthcare system is not really composed of a bunch of independent businesses; it&#8217;s now largely composed of a bunch of private equity roll-ups who want to build their own systems, who want to build their own booking and management and time, and achieve economies of scale.</strong></p>
+
+<p class="wp-block-paragraph"><strong>How do you interface with them? Because that&#8217;s a huge part of the healthcare system: giant companies who might not wish to pay you as a vendor.</strong></p>
+
+<p class="wp-block-paragraph">Yeah. So, the healthcare system is incredibly stratified, and there are still a lot of independent physicians. There are some of these larger provider groups-</p>
+
+<p class="wp-block-paragraph"><strong>You can tell my sister&#8217;s a dermatologist because I went right to private equity.</strong></p>
+
+<p class="wp-block-paragraph">Right, right.</p>
+
+<p class="wp-block-paragraph"><strong>Go ahead.</strong></p>
+
+<p class="wp-block-paragraph">In some instances that&#8217;s happening, and these are all trends that maybe come and go. But what remains constant is that patients need to see doctors, and doctors interestingly have hidden inventory. The delta between those two things is stark, as stark as in really no other industry. On average, when a patient starts dialing for doctors and picks up the phone to do that, it takes them 31 days to be seen.</p>
+
+<p class="wp-block-paragraph">Yet, if you measure the utilization of a doctor — not prospectively, prospectively they&#8217;re all booked out, but then they get the last-minute cancellations, they get the no-shows, et cetera. The actual utilization leaves 28 percent of their inventory going to waste. Think about the societal loss that we&#8217;re experiencing here: 31 days to wait, and potentially go to the emergency room at 10x the cost, and 28 percent capacity going to waste. The closest comparison for that is the airline industry in the 60s when they had load factors. With the internet, we actually made it so efficient that airplanes are now flying 95 percent plus full, right?</p>
+
+<p class="wp-block-paragraph">But per hour, sitting across from a doctor is actually much more expensive than sitting in an airline seat, yet we let a third of our capacity go to waste. That is an incredible thing that we really, as a society, shouldn&#8217;t continue to afford ourselves because there is now a healthcare access infrastructure layer, Zocdoc, that&#8217;s available to solve that problem.</p>
+
+<p class="wp-block-paragraph"><strong>It&#8217;s a good pitch, and you really brought it back around. The problem is that giant hospital systems that employ a bunch of doctors directly, or the gigantic PE roll-ups that buy every practice area, have every incentive to solve that problem themselves. They do build a lot of software, and they will put you in some horrible portal of their own design at the slightest inclination to get away from your fees. That is the purpose of that scale.</strong></p>
+
+<p class="wp-block-paragraph">So, I will actually say what we experience. Let&#8217;s pick the private equity partners.</p>
+
+<p class="wp-block-paragraph"><strong>Sure. It&#8217;s easy to pick on private equity on this show, by all means.</strong></p>
+
+<p class="wp-block-paragraph">They tend to use Zocdoc, try it out, and then immediately make it part of their entire playbook. Where they say, “Okay, great, every incremental provider we will ever add, they get their email account, and they get their Zocdoc account.”</p>
+
+<p class="wp-block-paragraph">Because again, when you&#8217;re in healthcare, you&#8217;re essentially operating in a fixed-cost business. You pay your rent, you pay your front office staff, you have your machines, and you pay the doctors a salary. If they&#8217;re only 78 percent utilized, you&#8217;re wasting 22 percent of your theoretical capacity for nothing.</p>
+
+<p class="wp-block-paragraph">So, the relative expense of Zocdoc compared to the utilization increase that you get, and the fact that your patients don&#8217;t have to wait that long to see you, are no contest. This is a big part of why we have been growing the way we have.</p>
+
+<p class="wp-block-paragraph"><strong>I&#8217;m so eager to talk to you about this because it feels like all of these different vectors of competition and partnership kind of disappear or change dramatically when the user experience is an agent.</strong></p>
+
+<p class="wp-block-paragraph"><strong>So, just to go back to Zocdoc being a demand aggregator. Ben Thompson is the one who came up with aggregation theory. The most important piece of it that everyone always forgets is that the vector of competition for big aggregators is superior user experience. Google was a superior user experience to navigating the web, so they aggregated all the demand. I think this is true of Zocdoc as well.</strong></p>
+
+<p class="wp-block-paragraph"><strong>You built a superior user experience. The private equity companies, when they look around, they think, “We could build our own shitty portal, but then everyone is going to want to use Zocdoc. We can just pay the incremental to Zocdoc.”</strong></p>
+
+<p class="wp-block-paragraph"><strong>If they have a booking database for their doctors and they want to get to 100 percent utilization, and they can stand up an MCP, and they never have to hire one interface designer in their lives… Interface designers are expensive and cranky, but they never have to hire one. They can be the vector of trust because they are the hospital system or they are the owner of the doctor&#8217;s office at scale, and they can provide that verifiability. Doesn&#8217;t that just radically change the nature of the competition as an aggregator?</strong></p>
+
+<p class="wp-block-paragraph">I think you&#8217;re leaving out one step.</p>
+
+<p class="wp-block-paragraph"><strong>Yeah?</strong></p>
+
+<p class="wp-block-paragraph">The agent needs to trust that MCP, right? And so, what&#8217;s the incentive of, let&#8217;s say, a profit-oriented entity?</p>
+
+<p class="wp-block-paragraph"><strong>Sure.</strong></p>
+
+<p class="wp-block-paragraph">Well, they just want to make sure you come in. They don&#8217;t care necessarily how long you wait. They will double-book; they will pretend to do things. They will maybe tell you we&#8217;ll accept this insurance, and they don&#8217;t really. So, the agent is putting their own reputation at risk by going directly-</p>
+
+<p class="wp-block-paragraph"><strong>I like that your thesis here is that agents will learn to distrust private equity.</strong></p>
+
+<p class="wp-block-paragraph">I think the agents will have such a broad surface because they will try to manage so many parts of patients&#8217; lives that going in and creating sort of a trust layer for every single dimension is infeasible&#8230; If an agent tried to go down this route, they would be so narrow that they would lose to other agents that do not try to create that layer themselves. And so this is why I think if you are providing a great service today, you&#8217;ll get even more valuable in an age of agents.</p>
+
+<p class="wp-block-paragraph"><strong>We&#8217;ve got a few minutes left just at the end here. I just want to talk to you about the nature of healthcare in America. The Medicare subsidies are going to expire next year; there was a blue wave; we expect a Democratic Congress to somehow react to that. How do you think Zocdoc will react to that?</strong></p>
+
+<p class="wp-block-paragraph">So, I actually think the fundamental problem in healthcare isn&#8217;t going to change as much from the consumer perspective. It already takes 31 days until you can see even a primary care doctor. From my perspective as a patient, that&#8217;s the problem I&#8217;m trying to solve. It doesn&#8217;t really matter who&#8217;s in power in D.C.; I need to solve my problem. I want to go see a doctor because I have a healthcare issue.</p>
+
+<p class="wp-block-paragraph">We stay laser-focused on that. There&#8217;s really, I think, no debate about whether solving problems for patients is really important. That&#8217;s our mission. I think we&#8217;ll stay relevant under any scenario.</p>
+
+<p class="wp-block-paragraph"><strong>But if the rates go up, if the federal and state subsidies collapse in the new year, how does that affect your business?</strong></p>
+
+<p class="wp-block-paragraph">Look, I don&#8217;t think it really does. Consumers, patients, will continue to need care, and we’ll continue to be there to help them connect to that care. And so, that&#8217;s how we&#8217;re thinking about it; that&#8217;s our mission.</p>
+
+<p class="wp-block-paragraph"><strong>And you don&#8217;t think the democratic response to the subsidies expiring is going to have any material effect on Zocdoc?</strong></p>
+
+<p class="wp-block-paragraph">I don&#8217;t think so.</p>
+
+<p class="wp-block-paragraph"><strong>That&#8217;s interesting. Have you had conversations with lawmakers? It feels like we&#8217;re in a time of great AI confusion. There&#8217;s an AI backlash. Are you compute-constrained? Do you have to go have these conversations?</strong></p>
+
+<p class="wp-block-paragraph">See, I leave that all to people with higher pay grades than us. I mean, we think that we use AI a lot. I expect it to continue to be available; if that changes, we’ll change our stance. But I think there is productivity that we&#8217;re getting out of it, and then there are all kinds of questions on how we specifically want to shape the rules around that as a society. That&#8217;s a decision for the policymakers.</p>
+
+<p class="wp-block-paragraph"><strong>All right, one last galaxy brain question. We&#8217;ve talked a lot about interfaces, the nature of interfaces, how we&#8217;re going to use agents for a lot of things. The other end of that line is that we don&#8217;t have cell phones anymore, right? We&#8217;re all talking to Muse Tamagotchis, or whatever it is they&#8217;re going to make.</strong></p>
+
+<p class="wp-block-paragraph"><strong>That would radically change your business as well, right? I mean, people get healthcare information on TikTok. They&#8217;re talking to ChatGPT for healthcare information all the time right now. Do you see a future where the smartphone actually goes away as you make this bet on agents?</strong></p>
+
+<p class="wp-block-paragraph">So, I think information can take all kinds of shapes or forms, but information isn&#8217;t healthcare. The doctor actually provides the care. We have bodies. There&#8217;s no intermediation.</p>
+
+<p class="wp-block-paragraph"><strong>Again, for now.</strong></p>
+
+<p class="wp-block-paragraph">All right. So, that will be a very different world. I personally enjoy the fact that we all have bodies-</p>
+
+<p class="wp-block-paragraph"><strong>Hard shot at the metaverse, Oliver.</strong></p>
+
+<p class="wp-block-paragraph">Well, as they say, the only place where you can get a good steak is in the real world. So, this is my belief. I&#8217;m solving for the time periods where we all still have bodies. When that changes, why don&#8217;t we get back on?</p>
+
+<p class="wp-block-paragraph"><strong>What&#8217;s next for Zocdoc? What should people be looking for?</strong></p>
+
+<p class="wp-block-paragraph">I think you should look to us to solve more of your problems and make healthcare access more frictionless. Our goal is to really open all the doors that you might knock on for healthcare and make sure they open for you.</p>
+
+<p class="wp-block-paragraph"><strong>Well, Oliver, it&#8217;s always a pleasure to talk to you. You are willing to go down the deepest of rabbit holes with me. Thank you so much for being on</strong> <strong><em>Decoder</em></strong><strong>.</strong></p>
+
+<p class="wp-block-paragraph">Yeah, good to be on. Thank you.</p>
+
+<p class="wp-block-paragraph"><em><sub>Questions or comments? Hit us up at decoder@theverge.com. We really do read every email!</sub></em></p>
+						]]>
+									</content>
+			
+					</entry>
+			<entry>
+			
+			<author>
+				<name>Jess Weatherbed</name>
+			</author>
+			
+			<title type="html"><![CDATA[Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption]]></title>
+			<link rel="alternate" type="text/html" href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement" />
+			<id>https://www.theverge.com/?p=1049263</id>
+			<updated>2026-12-03T15:36:15-05:00</updated>
+			<published>2026-12-03T05:28:30-05:00</published>
+			<category scheme="https://www.theverge.com" term="AI" /><category scheme="https://www.theverge.com" term="Anthropic" /><category scheme="https://www.theverge.com" term="News" /><category scheme="https://www.theverge.com" term="OpenAI" /><category scheme="https://www.theverge.com" term="Policy" /><category scheme="https://www.theverge.com" term="Security" /><category scheme="https://www.theverge.com" term="Tech" />
+							<summary type="html"><![CDATA[An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from [&#8230;]]]></summary>
+			
+							<content type="html">
+											<![CDATA[
+
+						
+<figure>
+
+<img alt="3D illustration of a quantum computer." data-caption="" data-portal-copyright="Image: Getty Images / &lt;em&gt;The Verge&lt;/em&gt;" data-has-syndication-rights="1" src="https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100" />
+	<figcaption>
+		</figcaption>
+</figure>
+<p class="wp-block-paragraph">An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &zwnj;guidance for bolstering protections in light of evolving threats posed by AI. The <a href="https://x.com/Cloudflare/status/2128331729010115041">joint statement</a> - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - <a href="https://www.theverge.com/tech/1048962/the-nsa-wants-to-speed-up-the-move-to-post-quantum-cryptography">follows a warning</a> from the US National Security Agency (NSA) regarding unspecified "recent discoveries" that pose a "significant threat to cryptographic systems" that currently protect sensitive data and infrastructure.</p>
+<p class="wp-block-paragraph">Here's the full statement shared by the coalition of tech companies:</p>
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">"We strongly …</p></blockquote>
+<p><a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement">Read the full story at The Verge.</a></p>
+						]]>
+									</content>
+			
+					</entry>
+	</feed>

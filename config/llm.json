@@ -1,0 +1,6 @@
+{
+  "provider": "claude",
+  "bin": "~/.grok/bin/grok",
+  "models": {"select": "sonnet", "draft": "opus"},
+  "_grok_models": {"select": "grok-4.7", "draft": "grok-4.7"}
+}

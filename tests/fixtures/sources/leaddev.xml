@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:media="http://search.yahoo.com/mrss/"
+>
+
+<channel>
+	<title>LeadDev</title>
+	<atom:link href="https://leaddev.com/feed" rel="self" type="application/rss+xml" />
+	<link>https://leaddev.com/</link>
+	<description>The home of engineering leadership</description>
+	<lastBuildDate>Mon, 30 Nov 2026 10:59:07 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+	<item>
+		<title>AI agents have production access but no manager</title>
+		<link>https://leaddev.com/management/ai-agents-have-production-access-but-no-manager?utm_source=leaddev&#038;utm_medium=RSS</link>
+		
+				<pubDate>Mon, 30 Nov 2026 10:59:03 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Management]]></category>
+		<guid isPermaLink="false">https://leaddev.com/?p=37882</guid>
+
+					<description><![CDATA[<p>Treat your AI agents like new hires.</p>
+<p>The post <a href="https://leaddev.com/management/ai-agents-have-production-access-but-no-manager?utm_source=leaddev&#038;utm_medium=RSS">AI agents have production access but no manager</a> appeared first on <a href="https://leaddev.com">LeadDev</a>.</p>
+]]></description>
+		
+		
+		
+		<media:content url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/09/ai-head-01.png" width="1920" height="1080" medium="image" type="image/png" />
+<media:thumbnail url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/09/ai-head-01.png" width="1920" height="1080" />
+<dc:creator><![CDATA[Garima Agarwal]]></dc:creator>	</item>
+		<item>
+		<title>No one cares about DevEx anymore</title>
+		<link>https://leaddev.com/culture/no-one-cares-about-devex-anymore?utm_source=leaddev&#038;utm_medium=RSS</link>
+		
+				<pubDate>Mon, 30 Nov 2026 08:32:58 +0000</pubDate>
+				<category><![CDATA[Culture]]></category>
+		<category><![CDATA[Leadership]]></category>
+		<guid isPermaLink="false">https://leaddev.com/?p=37829</guid>
+
+					<description><![CDATA[<p>Why are companies skipping DevEx?</p>
+<p>The post <a href="https://leaddev.com/culture/no-one-cares-about-devex-anymore?utm_source=leaddev&#038;utm_medium=RSS">No one cares about DevEx anymore</a> appeared first on <a href="https://leaddev.com">LeadDev</a>.</p>
+]]></description>
+		
+		
+		
+		<media:content url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/07/rollercoaster-08.jpg" width="1920" height="1080" medium="image" type="image/jpg" />
+<media:thumbnail url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/07/rollercoaster-08.jpg" width="1920" height="1080" />
+<dc:creator><![CDATA[Ankit Jain]]></dc:creator>	</item>
+		<item>
+		<title>Engineering leaders can’t prove AI is paying off</title>
+		<link>https://leaddev.com/leadership/engineering-leaders-cant-prove-ai-is-paying-off?utm_source=leaddev&#038;utm_medium=RSS</link>
+		
+				<pubDate>Thu, 26 Nov 2026 07:52:11 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Leadership]]></category>
+		<guid isPermaLink="false">https://leaddev.com/?p=37855</guid>
+
+					<description><![CDATA[<p>What 165 engineering leaders told us at LeadDev Berlin 2026.</p>
+<p>The post <a href="https://leaddev.com/leadership/engineering-leaders-cant-prove-ai-is-paying-off?utm_source=leaddev&#038;utm_medium=RSS">Engineering leaders can’t prove AI is paying off</a> appeared first on <a href="https://leaddev.com">LeadDev</a>.</p>
+]]></description>
+		
+		
+		
+		<media:content url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1280,h_853/next/2024/08/Reporting3-1.png" width="1280" height="853" medium="image" type="image/png" />
+<media:thumbnail url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1280,h_853/next/2024/08/Reporting3-1.png" width="1280" height="853" />
+<dc:creator><![CDATA[Nathen Harvey]]></dc:creator>	</item>
+		<item>
+		<title>Code ownership is eroding</title>
+		<link>https://leaddev.com/software-quality/code-ownership-is-eroding?utm_source=leaddev&#038;utm_medium=RSS</link>
+		
+				<pubDate>Wed, 25 Nov 2026 12:02:08 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Software quality]]></category>
+		<guid isPermaLink="false">https://leaddev.com/?p=37832</guid>
+
+					<description><![CDATA[<p>Less experienced developers trust AI more.</p>
+<p>The post <a href="https://leaddev.com/software-quality/code-ownership-is-eroding?utm_source=leaddev&#038;utm_medium=RSS">Code ownership is eroding</a> appeared first on <a href="https://leaddev.com">LeadDev</a>.</p>
+]]></description>
+		
+		
+		
+		<media:content url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2026/09/statue.png" width="1920" height="1080" medium="image" type="image/png" />
+<media:thumbnail url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2026/09/statue.png" width="1920" height="1080" />
+<dc:creator><![CDATA[Michael Hill]]></dc:creator>	</item>
+		<item>
+		<title>Inside Capital One’s multi-agent system</title>
+		<link>https://leaddev.com/ai/inside-capital-ones-multi-agent-system?utm_source=leaddev&#038;utm_medium=RSS</link>
+		
+				<pubDate>Wed, 25 Nov 2026 08:20:44 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Technical direction]]></category>
+		<guid isPermaLink="false">https://leaddev.com/?p=37811</guid>
+
+					<description><![CDATA[<p>Multi-agent AI is a platform problem.</p>
+<p>The post <a href="https://leaddev.com/ai/inside-capital-ones-multi-agent-system?utm_source=leaddev&#038;utm_medium=RSS">Inside Capital One’s multi-agent system</a> appeared first on <a href="https://leaddev.com">LeadDev</a>.</p>
+]]></description>
+		
+		
+		
+		<media:content url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2026/08/brain-puzzle-2.png" width="1920" height="1080" medium="image" type="image/png" />
+<media:thumbnail url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2026/08/brain-puzzle-2.png" width="1920" height="1080" />
+<dc:creator><![CDATA[Bill Doerrfeld]]></dc:creator>	</item>
+		<item>
+		<title>Your AI coding agent lacks context</title>
+		<link>https://leaddev.com/ai/your-ai-coding-agent-lacks-context?utm_source=leaddev&#038;utm_medium=RSS</link>
+		
+				<pubDate>Tue, 24 Nov 2026 07:53:22 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Software quality]]></category>
+		<guid isPermaLink="false">https://leaddev.com/?p=37753</guid>
+
+					<description><![CDATA[<p>Context is where the hours go.</p>
+<p>The post <a href="https://leaddev.com/ai/your-ai-coding-agent-lacks-context?utm_source=leaddev&#038;utm_medium=RSS">Your AI coding agent lacks context</a> appeared first on <a href="https://leaddev.com">LeadDev</a>.</p>
+]]></description>
+		
+		
+		
+		<media:content url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1536,h_864/next/2026/05/ai-04-1.webp" width="1536" height="864" medium="image" type="image/webp" />
+<media:thumbnail url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1536,h_864/next/2026/05/ai-04-1.webp" width="1536" height="864" />
+<dc:creator><![CDATA[Michael Hill]]></dc:creator>	</item>
+		<item>
+		<title>Lies our engineering metrics tell us</title>
+		<link>https://leaddev.com/reporting/lies-our-engineering-metrics-tell-us?utm_source=leaddev&#038;utm_medium=RSS</link>
+		
+				<pubDate>Mon, 23 Nov 2026 10:50:49 +0000</pubDate>
+				<category><![CDATA[Metrics]]></category>
+		<category><![CDATA[Velocity]]></category>
+		<guid isPermaLink="false">https://leaddev.com/?p=37645</guid>
+
+					<description><![CDATA[<p>The metrics aren’t the problem. How you use them is.</p>
+<p>The post <a href="https://leaddev.com/reporting/lies-our-engineering-metrics-tell-us?utm_source=leaddev&#038;utm_medium=RSS">Lies our engineering metrics tell us</a> appeared first on <a href="https://leaddev.com">LeadDev</a>.</p>
+]]></description>
+		
+		
+		
+		<media:content url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2026/02/moving-target.jpg" width="1920" height="1080" medium="image" type="image/jpg" />
+<media:thumbnail url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2026/02/moving-target.jpg" width="1920" height="1080" />
+<dc:creator><![CDATA[Ryan Latta]]></dc:creator>	</item>
+		<item>
+		<title>The end of manual code review?</title>
+		<link>https://leaddev.com/software-quality/the-end-of-manual-code-review?utm_source=leaddev&#038;utm_medium=RSS</link>
+		
+				<pubDate>Mon, 23 Nov 2026 08:27:45 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Software quality]]></category>
+		<guid isPermaLink="false">https://leaddev.com/?p=37614</guid>
+
+					<description><![CDATA[<p>JetBrains CEO gives it two years.</p>
+<p>The post <a href="https://leaddev.com/software-quality/the-end-of-manual-code-review?utm_source=leaddev&#038;utm_medium=RSS">The end of manual code review?</a> appeared first on <a href="https://leaddev.com">LeadDev</a>.</p>
+]]></description>
+		
+		
+		
+		<media:content url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2024/10/quality-assurance-03.jpg" width="1920" height="1080" medium="image" type="image/jpg" />
+<media:thumbnail url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2024/10/quality-assurance-03.jpg" width="1920" height="1080" />
+<dc:creator><![CDATA[Chris Stokel-Walker]]></dc:creator>	</item>
+		<item>
+		<title>How to coach engineers from different backgrounds</title>
+		<link>https://leaddev.com/career-development/how-to-coach-engineers-from-different-backgrounds?utm_source=leaddev&#038;utm_medium=RSS</link>
+		
+				<pubDate>Thu, 19 Nov 2026 07:56:11 +0000</pubDate>
+				<category><![CDATA[Career development]]></category>
+		<category><![CDATA[Leadership]]></category>
+		<guid isPermaLink="false">https://leaddev.com/?p=37588</guid>
+
+					<description><![CDATA[<p>Great work doesn’t speak for itself.</p>
+<p>The post <a href="https://leaddev.com/career-development/how-to-coach-engineers-from-different-backgrounds?utm_source=leaddev&#038;utm_medium=RSS">How to coach engineers from different backgrounds</a> appeared first on <a href="https://leaddev.com">LeadDev</a>.</p>
+]]></description>
+		
+		
+		
+		<media:content url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2024/10/article-hero-leadership.png" width="1920" height="1080" medium="image" type="image/png" />
+<media:thumbnail url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2024/10/article-hero-leadership.png" width="1920" height="1080" />
+<dc:creator><![CDATA[Muralidharan Lakshmanan]]></dc:creator>	</item>
+		<item>
+		<title>AI coding rules matter more than your model</title>
+		<link>https://leaddev.com/software-quality/ai-coding-rules-matter-more-than-your-model?utm_source=leaddev&#038;utm_medium=RSS</link>
+		
+				<pubDate>Wed, 18 Nov 2026 08:40:58 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[Software quality]]></category>
+		<guid isPermaLink="false">https://leaddev.com/?p=37256</guid>
+
+					<description><![CDATA[<p>Treat your AI rules like code.</p>
+<p>The post <a href="https://leaddev.com/software-quality/ai-coding-rules-matter-more-than-your-model?utm_source=leaddev&#038;utm_medium=RSS">AI coding rules matter more than your model</a> appeared first on <a href="https://leaddev.com">LeadDev</a>.</p>
+]]></description>
+		
+		
+		
+		<media:content url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/04/mandate-brink-02.jpg" width="1920" height="1080" medium="image" type="image/jpg" />
+<media:thumbnail url="https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/04/mandate-brink-02.jpg" width="1920" height="1080" />
+<dc:creator><![CDATA[Michael Hill]]></dc:creator>	</item>
+	</channel>
+</rss>
+
+<!-- plugin=object-cache-pro client=phpredis metric#hits=6263 metric#misses=12 metric#hit-ratio=99.8 metric#bytes=1281279 metric#prefetches=188 metric#store-reads=108 metric#store-writes=8 metric#store-hits=273 metric#store-misses=9 metric#sql-queries=22 metric#ms-total=548.63 metric#ms-cache=110.02 metric#ms-cache-avg=0.9567 metric#ms-cache-ratio=20.1 -->

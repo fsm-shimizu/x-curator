@@ -1,0 +1,34 @@
+{
+ "query": "query($i: DailyPostingLimitsInput!) { dailyPostingLimits(input: $i) { channelId isAtLimit limit scheduled sent } }",
+ "variables": {
+  "i": {
+   "channelIds": [
+    "6b0f74ba8541f09ecb144e1e"
+   ]
+  }
+ },
+ "http": 200,
+ "headers": {
+  "content-type": "application/json; charset=utf-8",
+  "ratelimit": "\"30d\"; r=984; t=2582178",
+  "ratelimit-policy": "\"30d\"; q=1000; w=2592000; pk=:YTU4OTVjYmZjNmQw:"
+ },
+ "ratelimit_lines": [
+  "\"15m\"; r=145; t=899",
+  "\"24h\"; r=584; t=76578",
+  "\"30d\"; r=984; t=2582178"
+ ],
+ "body": {
+  "data": {
+   "dailyPostingLimits": [
+    {
+     "channelId": "6b0f74ba8541f09ecb144e1e",
+     "isAtLimit": false,
+     "limit": 100,
+     "scheduled": 0,
+     "sent": 1
+    }
+   ]
+  }
+ }
+}

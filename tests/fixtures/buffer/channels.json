@@ -1,0 +1,32 @@
+{
+ "query": "query($i: ChannelsInput!) { channels(input: $i) { id service descriptor isDisconnected isLocked } }",
+ "variables": {
+  "i": {
+   "organizationId": "6b0f7240a60bac4d08df823d"
+  }
+ },
+ "http": 200,
+ "headers": {
+  "content-type": "application/json; charset=utf-8",
+  "ratelimit": "\"30d\"; r=987; t=2582179",
+  "ratelimit-policy": "\"30d\"; q=1000; w=2592000; pk=:YTU4OTVjYmZjNmQw:"
+ },
+ "ratelimit_lines": [
+  "\"15m\"; r=148; t=900",
+  "\"24h\"; r=587; t=76579",
+  "\"30d\"; r=987; t=2582179"
+ ],
+ "body": {
+  "data": {
+   "channels": [
+    {
+     "id": "6b0f74ba8541f09ecb144e1e",
+     "service": "twitter",
+     "descriptor": "X Premium Profile",
+     "isDisconnected": false,
+     "isLocked": false
+    }
+   ]
+  }
+ }
+}
